@@ -1,0 +1,16 @@
+project.manifest = manifest.xml
+// Exemplo de como deve ser a seção de recursos no monkey.jungle
+resource.drawables = [
+    "resources/drawables.xml"
+]
+
+// Se você tiver outros recursos, como layouts, eles também devem estar lá:
+resource.layouts = [
+    "resources/layouts/layout.xml"
+]
+sourcePath = [
+    "source"
+]
+resource.fonts = [
+    "resources/fonts.xml"
+]

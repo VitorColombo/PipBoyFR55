@@ -1,0 +1,229 @@
+[ @file = "C:\Users\vitor\Desktop\wppGarmin\WppGarminTest\source\BitmapIconDrawable.mc"; @line = 1; @symbol_importdef<0> = [Toybox,1,7,13]; @symbol_importdef<1> = [WatchUi,1,14,21]; ]
+import Toybox.WatchUi;
+[ @file = "C:\Users\vitor\Desktop\wppGarmin\WppGarminTest\source\BitmapIconDrawable.mc"; @line = 2; @symbol_importdef<0> = [Toybox,2,7,13]; @symbol_importdef<1> = [Graphics,2,14,22]; ]
+import Toybox.Graphics;
+[ @file = "C:\Users\vitor\Desktop\wppGarmin\WppGarminTest\source\BitmapIconDrawable.mc"; @line = 3; @symbol_importdef<0> = [Toybox,3,7,13]; @symbol_importdef<1> = [Lang,3,14,18]; ]
+import Toybox.Lang;
+[ @file = "C:\Users\vitor\Desktop\wppGarmin\WppGarminTest\source\BitmapIconDrawable.mc"; @line = 5; @symbol_classdef = [BitmapIconDrawable,5,6,24]; @symbol_extends<0> = [WatchUi,5,33,40]; @symbol_extends<1> = [Drawable,5,41,49]; ]
+class BitmapIconDrawable extends WatchUi.Drawable {
+    [ @file = "C:\Users\vitor\Desktop\wppGarmin\WppGarminTest\source\BitmapIconDrawable.mc"; @line = 5; ]
+    <init> {
+    }
+    [ @file = "C:\Users\vitor\Desktop\wppGarmin\WppGarminTest\source\BitmapIconDrawable.mc"; @line = 5; ]
+    static
+    <init> {
+    }
+    [ @file = "C:\Users\vitor\Desktop\wppGarmin\WppGarminTest\source\BitmapIconDrawable.mc"; @line = 6; @position = 8; @symbol_vardef = [mFrames,6,8,15]; ]
+    var mFrames;
+    [ @file = "C:\Users\vitor\Desktop\wppGarmin\WppGarminTest\source\BitmapIconDrawable.mc"; @line = 7; @position = 8; @symbol_vardef = [mCurrentFrame,7,8,21]; ]
+    var mCurrentFrame;
+    [ @file = "C:\Users\vitor\Desktop\wppGarmin\WppGarminTest\source\BitmapIconDrawable.mc"; @line = 8; @position = 8; @symbol_vardef = [mX,8,8,10]; ]
+    var mX;
+    [ @file = "C:\Users\vitor\Desktop\wppGarmin\WppGarminTest\source\BitmapIconDrawable.mc"; @line = 8; @position = 12; @symbol_vardef = [mY,8,12,14]; ]
+    var mY;
+    [ @file = "C:\Users\vitor\Desktop\wppGarmin\WppGarminTest\source\BitmapIconDrawable.mc"; @line = 10; @symbol_functiondef = [initialize,10,13,23]; @symbol_param<0> = [params,10,24,30]; ]
+    function initialize(params) as Void {
+C__Users_vitor_Desktop_wppGarmin_WppGarminTest_source_BitmapIconDrawable_mc_10_32_25_4_start:
+[ "C:\Users\vitor\Desktop\wppGarmin\WppGarminTest\source\BitmapIconDrawable.mc" 11 8 ]
+        %tmp.1 = lgetv %params;
+        symbol [ params %tmp.1 11 13 19 ];
+        %tmp.3 = const :x;
+        symbol [ x %tmp.3 11 21 22 const ];
+        %tmp.4 = agetv %tmp.1 %tmp.3;
+        symbol [ mX ? 11 8 10 ];
+        putv self :mX %tmp.4;
+[ "C:\Users\vitor\Desktop\wppGarmin\WppGarminTest\source\BitmapIconDrawable.mc" 12 8 ]
+        %tmp.5 = lgetv %params;
+        symbol [ params %tmp.5 12 13 19 ];
+        %tmp.7 = const :y;
+        symbol [ y %tmp.7 12 21 22 const ];
+        %tmp.8 = agetv %tmp.5 %tmp.7;
+        symbol [ mY ? 12 8 10 ];
+        putv self :mY %tmp.8;
+[ "C:\Users\vitor\Desktop\wppGarmin\WppGarminTest\source\BitmapIconDrawable.mc" 13 8 ]
+        %tmp.9 = 0;
+        symbol [ mCurrentFrame ? 13 8 21 ];
+        putv self :mCurrentFrame %tmp.9;
+[ "C:\Users\vitor\Desktop\wppGarmin\WppGarminTest\source\BitmapIconDrawable.mc" 17 8 ]
+        %tmp.10 = newa 4;
+        symbol [ WatchUi %tmp.11 18 12 19 ];
+        %tmp.11 = getm $.Toybox.WatchUi;
+        symbol [ loadResource %tmp.12 18 20 32 ];
+        %tmp.12 = getv function %tmp.11 :loadResource;
+        symbol [ Rez %tmp.14 18 33 36 ];
+        %tmp.14 = getv ? :Rez;
+        symbol [ Drawables %tmp.15 18 37 46 ];
+        %tmp.15 = getv %tmp.14 :Drawables;
+        symbol [ Vault0 %tmp.16 18 47 53 ];
+        %tmp.16 = getv %tmp.15 :Vault0;
+        %tmp.17 = invoke %tmp.11 %tmp.12(%tmp.16);
+        %tmp.18 = dup %tmp.10;
+        %tmp.19 = aputv %tmp.18 0 %tmp.17;
+        symbol [ WatchUi %tmp.20 19 12 19 ];
+        %tmp.20 = getm $.Toybox.WatchUi;
+        symbol [ loadResource %tmp.21 19 20 32 ];
+        %tmp.21 = getv function %tmp.20 :loadResource;
+        symbol [ Rez %tmp.23 19 33 36 ];
+        %tmp.23 = getv ? :Rez;
+        symbol [ Drawables %tmp.24 19 37 46 ];
+        %tmp.24 = getv %tmp.23 :Drawables;
+        symbol [ Vault1 %tmp.25 19 47 53 ];
+        %tmp.25 = getv %tmp.24 :Vault1;
+        %tmp.26 = invoke %tmp.20 %tmp.21(%tmp.25);
+        %tmp.27 = dup %tmp.19;
+        %tmp.28 = aputv %tmp.27 1 %tmp.26;
+        symbol [ WatchUi %tmp.29 20 12 19 ];
+        %tmp.29 = getm $.Toybox.WatchUi;
+        symbol [ loadResource %tmp.30 20 20 32 ];
+        %tmp.30 = getv function %tmp.29 :loadResource;
+        symbol [ Rez %tmp.32 20 33 36 ];
+        %tmp.32 = getv ? :Rez;
+        symbol [ Drawables %tmp.33 20 37 46 ];
+        %tmp.33 = getv %tmp.32 :Drawables;
+        symbol [ Vault2 %tmp.34 20 47 53 ];
+        %tmp.34 = getv %tmp.33 :Vault2;
+        %tmp.35 = invoke %tmp.29 %tmp.30(%tmp.34);
+        %tmp.36 = dup %tmp.28;
+        %tmp.37 = aputv %tmp.36 2 %tmp.35;
+        symbol [ WatchUi %tmp.38 21 12 19 ];
+        %tmp.38 = getm $.Toybox.WatchUi;
+        symbol [ loadResource %tmp.39 21 20 32 ];
+        %tmp.39 = getv function %tmp.38 :loadResource;
+        symbol [ Rez %tmp.41 21 33 36 ];
+        %tmp.41 = getv ? :Rez;
+        symbol [ Drawables %tmp.42 21 37 46 ];
+        %tmp.42 = getv %tmp.41 :Drawables;
+        symbol [ Vault3 %tmp.43 21 47 53 ];
+        %tmp.43 = getv %tmp.42 :Vault3;
+        %tmp.44 = invoke %tmp.38 %tmp.39(%tmp.43);
+        %tmp.45 = dup %tmp.37;
+        %tmp.46 = aputv %tmp.45 3 %tmp.44;
+        symbol [ mFrames ? 17 8 15 ];
+        putv self :mFrames %tmp.46;
+[ "C:\Users\vitor\Desktop\wppGarmin\WppGarminTest\source\BitmapIconDrawable.mc" 24 8 ]
+        symbol [ Drawable %tmp.48 24 8 16 ];
+        %tmp.48 = getv ? :Drawable;
+        symbol [ initialize %tmp.49 24 17 27 ];
+        %tmp.49 = getv function %tmp.48 :initialize;
+        %tmp.50 = lgetv %params;
+        symbol [ params %tmp.50 24 28 34 ];
+        invoke %tmp.48 %tmp.49(%tmp.50);
+C__Users_vitor_Desktop_wppGarmin_WppGarminTest_source_BitmapIconDrawable_mc_10_32_25_4_stop:
+    }
+    [ @file = "C:\Users\vitor\Desktop\wppGarmin\WppGarminTest\source\BitmapIconDrawable.mc"; @line = 28; @symbol_functiondef = [nextFrame,28,13,22]; ]
+    function nextFrame() {
+C__Users_vitor_Desktop_wppGarmin_WppGarminTest_source_BitmapIconDrawable_mc_28_25_35_4_start:
+[ "C:\Users\vitor\Desktop\wppGarmin\WppGarminTest\source\BitmapIconDrawable.mc" 29 8 ]
+C__Users_vitor_Desktop_wppGarmin_WppGarminTest_source_BitmapIconDrawable_mc_29_8_34_8_if_stmt:
+C__Users_vitor_Desktop_wppGarmin_WppGarminTest_source_BitmapIconDrawable_mc_29_12_29_48_begin:
+        symbol [ mFrames %tmp.2 29 12 19 ];
+        %tmp.2 = getv ? :mFrames;
+        %tmp.3 = null;
+        %tmp.4 = ne %tmp.2 %tmp.3;
+        bf %tmp.4 @C__Users_vitor_Desktop_wppGarmin_WppGarminTest_source_BitmapIconDrawable_mc_29_8_34_8_if_end;
+C__Users_vitor_Desktop_wppGarmin_WppGarminTest_source_BitmapIconDrawable_mc_29_31_29_48_true:
+        symbol [ mFrames %tmp.6 29 31 38 ];
+        %tmp.6 = getv ? :mFrames;
+        %tmp.7 = as %tmp.6 { (!Null) };
+        symbol [ size %tmp.8 29 39 43 ];
+        %tmp.8 = getv function %tmp.7 :size;
+        %tmp.9 = invoke %tmp.7 %tmp.8();
+        %tmp.10 = 1;
+        %tmp.11 = gt %tmp.9 %tmp.10;
+        push %tmp.11;
+C__Users_vitor_Desktop_wppGarmin_WppGarminTest_source_BitmapIconDrawable_mc_29_31_29_48_end:
+        %tmp.12 = phi [%tmp.4 @C__Users_vitor_Desktop_wppGarmin_WppGarminTest_source_BitmapIconDrawable_mc_29_12_29_48_begin] [%tmp.11 @C__Users_vitor_Desktop_wppGarmin_WppGarminTest_source_BitmapIconDrawable_mc_29_31_29_48_true] [%tmp.12 @C__Users_vitor_Desktop_wppGarmin_WppGarminTest_source_BitmapIconDrawable_mc_29_31_29_48_end];
+        bf %tmp.12 @C__Users_vitor_Desktop_wppGarmin_WppGarminTest_source_BitmapIconDrawable_mc_29_8_34_8_if_end;
+C__Users_vitor_Desktop_wppGarmin_WppGarminTest_source_BitmapIconDrawable_mc_29_8_34_8_if_true:
+C__Users_vitor_Desktop_wppGarmin_WppGarminTest_source_BitmapIconDrawable_mc_29_51_34_8_start:
+[ "C:\Users\vitor\Desktop\wppGarmin\WppGarminTest\source\BitmapIconDrawable.mc" 30 12 ]
+        symbol [ mCurrentFrame %tmp.14 30 28 41 ];
+        %tmp.14 = getv ? :mCurrentFrame;
+        %tmp.15 = 1;
+        %tmp.16 = add %tmp.14 %tmp.15;
+        symbol [ mCurrentFrame ? 30 12 25 ];
+        putv self :mCurrentFrame %tmp.16;
+[ "C:\Users\vitor\Desktop\wppGarmin\WppGarminTest\source\BitmapIconDrawable.mc" 31 12 ]
+C__Users_vitor_Desktop_wppGarmin_WppGarminTest_source_BitmapIconDrawable_mc_31_12_33_12_if_stmt:
+        symbol [ mCurrentFrame %tmp.18 31 16 29 ];
+        %tmp.18 = getv ? :mCurrentFrame;
+        symbol [ mFrames %tmp.20 31 33 40 ];
+        %tmp.20 = getv ? :mFrames;
+        symbol [ size %tmp.21 31 41 45 ];
+        %tmp.21 = getv function %tmp.20 :size;
+        %tmp.22 = invoke %tmp.20 %tmp.21();
+        %tmp.23 = gte %tmp.18 %tmp.22;
+        bf %tmp.23 @C__Users_vitor_Desktop_wppGarmin_WppGarminTest_source_BitmapIconDrawable_mc_31_12_33_12_if_end;
+C__Users_vitor_Desktop_wppGarmin_WppGarminTest_source_BitmapIconDrawable_mc_31_12_33_12_if_true:
+C__Users_vitor_Desktop_wppGarmin_WppGarminTest_source_BitmapIconDrawable_mc_31_49_33_12_start:
+[ "C:\Users\vitor\Desktop\wppGarmin\WppGarminTest\source\BitmapIconDrawable.mc" 32 16 ]
+        %tmp.24 = 0;
+        symbol [ mCurrentFrame ? 32 16 29 ];
+        putv self :mCurrentFrame %tmp.24;
+C__Users_vitor_Desktop_wppGarmin_WppGarminTest_source_BitmapIconDrawable_mc_31_49_33_12_stop:
+        goto @C__Users_vitor_Desktop_wppGarmin_WppGarminTest_source_BitmapIconDrawable_mc_31_12_33_12_if_end;
+C__Users_vitor_Desktop_wppGarmin_WppGarminTest_source_BitmapIconDrawable_mc_31_12_33_12_if_end:
+C__Users_vitor_Desktop_wppGarmin_WppGarminTest_source_BitmapIconDrawable_mc_29_51_34_8_stop:
+        goto @C__Users_vitor_Desktop_wppGarmin_WppGarminTest_source_BitmapIconDrawable_mc_29_8_34_8_if_end;
+C__Users_vitor_Desktop_wppGarmin_WppGarminTest_source_BitmapIconDrawable_mc_29_8_34_8_if_end:
+C__Users_vitor_Desktop_wppGarmin_WppGarminTest_source_BitmapIconDrawable_mc_28_25_35_4_stop:
+    }
+    [ @file = "C:\Users\vitor\Desktop\wppGarmin\WppGarminTest\source\BitmapIconDrawable.mc"; @line = 37; @symbol_functiondef = [draw,37,13,17]; @symbol_param<0> = [dc,37,18,20]; @symbol_param<0>_type<0> = [Graphics,37,24,32]; @symbol_param<0>_type<1> = [Dc,37,33,35]; ]
+    function draw(dc as Graphics.Dc) as Void {
+C__Users_vitor_Desktop_wppGarmin_WppGarminTest_source_BitmapIconDrawable_mc_37_45_45_4_start:
+[ "C:\Users\vitor\Desktop\wppGarmin\WppGarminTest\source\BitmapIconDrawable.mc" 39 8 ]
+C__Users_vitor_Desktop_wppGarmin_WppGarminTest_source_BitmapIconDrawable_mc_39_8_39_39_if_stmt:
+        symbol [ mFrames %tmp.2 39 12 19 ];
+        %tmp.2 = getv ? :mFrames;
+        %tmp.3 = null;
+        %tmp.4 = eq %tmp.2 %tmp.3;
+        bf %tmp.4 @C__Users_vitor_Desktop_wppGarmin_WppGarminTest_source_BitmapIconDrawable_mc_39_8_39_39_if_end;
+C__Users_vitor_Desktop_wppGarmin_WppGarminTest_source_BitmapIconDrawable_mc_39_8_39_39_if_true:
+C__Users_vitor_Desktop_wppGarmin_WppGarminTest_source_BitmapIconDrawable_mc_39_29_39_39_start:
+[ "C:\Users\vitor\Desktop\wppGarmin\WppGarminTest\source\BitmapIconDrawable.mc" 39 31 ]
+        ret ?;
+C__Users_vitor_Desktop_wppGarmin_WppGarminTest_source_BitmapIconDrawable_mc_39_29_39_39_stop:
+        goto @C__Users_vitor_Desktop_wppGarmin_WppGarminTest_source_BitmapIconDrawable_mc_39_8_39_39_if_end;
+C__Users_vitor_Desktop_wppGarmin_WppGarminTest_source_BitmapIconDrawable_mc_39_8_39_39_if_end:
+[ "C:\Users\vitor\Desktop\wppGarmin\WppGarminTest\source\BitmapIconDrawable.mc" 41 8 ]
+        [ "C__Users_vitor_Desktop_wppGarmin_WppGarminTest_source_BitmapIconDrawable_mc_37_45_45_4_start" "C__Users_vitor_Desktop_wppGarmin_WppGarminTest_source_BitmapIconDrawable_mc_37_45_45_4_stop" ]
+        %img.1 = local;
+        symbol [ img %img.1 41 12 15 ];
+        symbol [ mFrames %tmp.6 41 18 25 ];
+        %tmp.6 = getv ? :mFrames;
+        symbol [ mCurrentFrame %tmp.8 41 26 39 ];
+        %tmp.8 = getv ? :mCurrentFrame;
+        %tmp.9 = agetv %tmp.6 %tmp.8;
+        lputv %img.1 %tmp.9;
+        symbol [ img %img.1 41 12 15 ];
+[ "C:\Users\vitor\Desktop\wppGarmin\WppGarminTest\source\BitmapIconDrawable.mc" 42 8 ]
+C__Users_vitor_Desktop_wppGarmin_WppGarminTest_source_BitmapIconDrawable_mc_42_8_44_8_if_stmt:
+        %tmp.10 = lgetv %img.1;
+        symbol [ img %tmp.10 42 12 15 ];
+        %tmp.11 = null;
+        %tmp.12 = ne %tmp.10 %tmp.11;
+        bf %tmp.12 @C__Users_vitor_Desktop_wppGarmin_WppGarminTest_source_BitmapIconDrawable_mc_42_8_44_8_if_end;
+C__Users_vitor_Desktop_wppGarmin_WppGarminTest_source_BitmapIconDrawable_mc_42_8_44_8_if_true:
+C__Users_vitor_Desktop_wppGarmin_WppGarminTest_source_BitmapIconDrawable_mc_42_25_44_8_start:
+[ "C:\Users\vitor\Desktop\wppGarmin\WppGarminTest\source\BitmapIconDrawable.mc" 43 12 ]
+        %tmp.13 = lgetv %dc;
+        symbol [ dc %tmp.13 43 12 14 ];
+        symbol [ drawBitmap %tmp.14 43 15 25 ];
+        %tmp.14 = getv function %tmp.13 :drawBitmap;
+        symbol [ mX %tmp.16 43 26 28 ];
+        %tmp.16 = getv ? :mX;
+        symbol [ mY %tmp.18 43 30 32 ];
+        %tmp.18 = getv ? :mY;
+        %tmp.19 = lgetv %img.1;
+        symbol [ img %tmp.19 43 34 37 ];
+        %tmp.20 = as %tmp.19 { (!Null) };
+        invoke %tmp.13 %tmp.14(%tmp.16, %tmp.18, %tmp.20);
+C__Users_vitor_Desktop_wppGarmin_WppGarminTest_source_BitmapIconDrawable_mc_42_25_44_8_stop:
+        goto @C__Users_vitor_Desktop_wppGarmin_WppGarminTest_source_BitmapIconDrawable_mc_42_8_44_8_if_end;
+C__Users_vitor_Desktop_wppGarmin_WppGarminTest_source_BitmapIconDrawable_mc_42_8_44_8_if_end:
+C__Users_vitor_Desktop_wppGarmin_WppGarminTest_source_BitmapIconDrawable_mc_37_45_45_4_stop:
+    }
+}
+[ @file = "C:\Users\vitor\Desktop\wppGarmin\WppGarminTest\source\BitmapIconDrawable.mc"; @line = 1; ]
+<init> {
+}

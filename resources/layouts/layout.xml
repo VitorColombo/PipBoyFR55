@@ -1,0 +1,27 @@
+<layout id="WatchFace" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://developer.garmin.com/downloads/connect-iq/resources.xsd">
+    <drawable class="Background" />
+
+    <label id="LblLeft" x="50" y="20" font="Graphics.FONT_XTINY" justification="Graphics.TEXT_JUSTIFY_CENTER" color="Graphics.COLOR_GREEN" text="PWR" />
+    <label id="ValLeft" x="50" y="40" font="Graphics.FONT_XTINY" justification="Graphics.TEXT_JUSTIFY_CENTER" color="Graphics.COLOR_GREEN" text="--" />
+
+    <label id="LblCenter" x="104" y="10" font="Graphics.FONT_XTINY" justification="Graphics.TEXT_JUSTIFY_CENTER" color="Graphics.COLOR_GREEN" text="STEPS" />
+    <label id="ValCenter" x="104" y="30" font="Graphics.FONT_XTINY" justification="Graphics.TEXT_JUSTIFY_CENTER" color="Graphics.COLOR_GREEN" text="0" />
+
+    <label id="LblRight" x="158" y="20" font="Graphics.FONT_XTINY" justification="Graphics.TEXT_JUSTIFY_CENTER" color="Graphics.COLOR_GREEN" text="KCAL" />
+    <label id="ValRight" x="158" y="40" font="Graphics.FONT_XTINY" justification="Graphics.TEXT_JUSTIFY_CENTER" color="Graphics.COLOR_GREEN" text="--" />
+
+    <label id="ValTemp" x="25" y="85" font="Graphics.FONT_TINY" justification="Graphics.TEXT_JUSTIFY_CENTER" color="Graphics.COLOR_GREEN" text="--" />
+
+    <label id="ValDate" x="30" y="120" font="Graphics.FONT_XTINY" justification="Graphics.TEXT_JUSTIFY_CENTER" color="Graphics.COLOR_GREEN" text="--" />
+
+    <label id="HoursLabel" x="115" y="65" font="@Fonts.MonofontoLarge" justification="Graphics.TEXT_JUSTIFY_RIGHT" color="Graphics.COLOR_GREEN" text="22" />
+    <label id="MinutesLabel" x="115" y="115" font="@Fonts.MonofontoLarge" justification="Graphics.TEXT_JUSTIFY_RIGHT" color="Graphics.COLOR_GREEN" text="08" />
+
+    <drawable class="BitmapIconDrawable" id="VaultBoyDrawable">
+        <param name="x">110</param>
+        <param name="y">60</param>
+    </drawable>
+    
+    <label id="HeartRateLabel" x="center" y="174" font="Graphics.FONT_TINY" justification="Graphics.TEXT_JUSTIFY_CENTER" color="Graphics.COLOR_GREEN" text="HP --/--" />
+
+</layout>

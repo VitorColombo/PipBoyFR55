@@ -1,0 +1,77 @@
+[ @file = "C:\Users\vitor\Desktop\wppGarmin\WppGarminTest\source\WppGarminTestBackground.mc"; @line = 1; @symbol_importdef<0> = [Toybox,1,7,13]; @symbol_importdef<1> = [Application,1,14,25]; ]
+import Toybox.Application;
+[ @file = "C:\Users\vitor\Desktop\wppGarmin\WppGarminTest\source\WppGarminTestBackground.mc"; @line = 2; @symbol_importdef<0> = [Toybox,2,7,13]; @symbol_importdef<1> = [Graphics,2,14,22]; ]
+import Toybox.Graphics;
+[ @file = "C:\Users\vitor\Desktop\wppGarmin\WppGarminTest\source\WppGarminTestBackground.mc"; @line = 3; @symbol_importdef<0> = [Toybox,3,7,13]; @symbol_importdef<1> = [Lang,3,14,18]; ]
+import Toybox.Lang;
+[ @file = "C:\Users\vitor\Desktop\wppGarmin\WppGarminTest\source\WppGarminTestBackground.mc"; @line = 4; @symbol_importdef<0> = [Toybox,4,7,13]; @symbol_importdef<1> = [WatchUi,4,14,21]; ]
+import Toybox.WatchUi;
+[ @file = "C:\Users\vitor\Desktop\wppGarmin\WppGarminTest\source\WppGarminTestBackground.mc"; @line = 6; @symbol_classdef = [Background,6,6,16]; @symbol_extends<0> = [WatchUi,6,25,32]; @symbol_extends<1> = [Drawable,6,33,41]; ]
+class Background extends WatchUi.Drawable {
+    [ @file = "C:\Users\vitor\Desktop\wppGarmin\WppGarminTest\source\WppGarminTestBackground.mc"; @line = 6; ]
+    <init> {
+    }
+    [ @file = "C:\Users\vitor\Desktop\wppGarmin\WppGarminTest\source\WppGarminTestBackground.mc"; @line = 6; ]
+    static
+    <init> {
+    }
+    [ @file = "C:\Users\vitor\Desktop\wppGarmin\WppGarminTest\source\WppGarminTestBackground.mc"; @line = 8; @symbol_functiondef = [initialize,8,13,23]; ]
+    function initialize() as Void {
+C__Users_vitor_Desktop_wppGarmin_WppGarminTest_source_WppGarminTestBackground_mc_8_26_14_4_start:
+[ "C:\Users\vitor\Desktop\wppGarmin\WppGarminTest\source\WppGarminTestBackground.mc" 9 8 ]
+        [ "C__Users_vitor_Desktop_wppGarmin_WppGarminTest_source_WppGarminTestBackground_mc_8_26_14_4_start" "C__Users_vitor_Desktop_wppGarmin_WppGarminTest_source_WppGarminTestBackground_mc_8_26_14_4_stop" ]
+        %dictionary.1 = local;
+        symbol [ dictionary %dictionary.1 9 12 22 ];
+        %tmp.1 = newd 1;
+        %tmp.3 = const :identifier;
+        symbol [ identifier %tmp.3 10 13 23 const ];
+        %tmp.4 = "Background";
+        %tmp.5 = dup %tmp.1;
+        %tmp.6 = aputv %tmp.5 %tmp.3 %tmp.4;
+        lputv %dictionary.1 %tmp.6;
+        symbol [ dictionary %dictionary.1 9 12 22 ];
+[ "C:\Users\vitor\Desktop\wppGarmin\WppGarminTest\source\WppGarminTestBackground.mc" 13 8 ]
+        symbol [ Drawable %tmp.8 13 8 16 ];
+        %tmp.8 = getv ? :Drawable;
+        symbol [ initialize %tmp.9 13 17 27 ];
+        %tmp.9 = getv function %tmp.8 :initialize;
+        %tmp.10 = lgetv %dictionary.1;
+        symbol [ dictionary %tmp.10 13 28 38 ];
+        invoke %tmp.8 %tmp.9(%tmp.10);
+C__Users_vitor_Desktop_wppGarmin_WppGarminTest_source_WppGarminTestBackground_mc_8_26_14_4_stop:
+    }
+    [ @file = "C:\Users\vitor\Desktop\wppGarmin\WppGarminTest\source\WppGarminTestBackground.mc"; @line = 16; @symbol_functiondef = [draw,16,13,17]; @symbol_param<0> = [dc,16,18,20]; @symbol_param<0>_type<0> = [Dc,16,24,26]; ]
+    function draw(dc as Dc) as Void {
+C__Users_vitor_Desktop_wppGarmin_WppGarminTest_source_WppGarminTestBackground_mc_16_36_20_4_start:
+[ "C:\Users\vitor\Desktop\wppGarmin\WppGarminTest\source\WppGarminTestBackground.mc" 18 8 ]
+        %tmp.1 = lgetv %dc;
+        symbol [ dc %tmp.1 18 8 10 ];
+        symbol [ setColor %tmp.2 18 11 19 ];
+        %tmp.2 = getv function %tmp.1 :setColor;
+        symbol [ Graphics %tmp.3 18 20 28 ];
+        %tmp.3 = getm $.Toybox.Graphics;
+        symbol [ COLOR_TRANSPARENT %tmp.4 18 29 46 ];
+        %tmp.4 = getv %tmp.3 :COLOR_TRANSPARENT;
+        %tmp.5 = self;
+        symbol [ getApp %tmp.6 18 48 54 ];
+        %tmp.6 = getv function %tmp.5 :getApp;
+        %tmp.7 = invoke %tmp.5 %tmp.6();
+        symbol [ getProperty %tmp.8 18 57 68 ];
+        %tmp.8 = getv function %tmp.7 :getProperty;
+        %tmp.9 = "BackgroundColor";
+        %tmp.10 = invoke %tmp.7 %tmp.8(%tmp.9);
+        %tmp.11 = as %tmp.10 Number;
+        symbol [ Number %tmp.11 18 91 97 ];
+        invoke %tmp.1 %tmp.2(%tmp.4, %tmp.11);
+[ "C:\Users\vitor\Desktop\wppGarmin\WppGarminTest\source\WppGarminTestBackground.mc" 19 8 ]
+        %tmp.12 = lgetv %dc;
+        symbol [ dc %tmp.12 19 8 10 ];
+        symbol [ clear %tmp.13 19 11 16 ];
+        %tmp.13 = getv function %tmp.12 :clear;
+        invoke %tmp.12 %tmp.13();
+C__Users_vitor_Desktop_wppGarmin_WppGarminTest_source_WppGarminTestBackground_mc_16_36_20_4_stop:
+    }
+}
+[ @file = "C:\Users\vitor\Desktop\wppGarmin\WppGarminTest\source\WppGarminTestBackground.mc"; @line = 1; ]
+<init> {
+}

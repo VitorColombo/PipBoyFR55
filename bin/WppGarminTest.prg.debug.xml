@@ -1,0 +1,385 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<debugInfo>
+    <manifest filename="C:\Users\vitor\Desktop\wppGarmin\WppGarminTest\manifest.xml"/>
+    <pcToLineNum>
+        <entry filename="C:\\Users\\vitor\\Desktop\\wppGarmin\\WppGarminTest\\source\\WppGarminTestApp.mc" id="1" lineNum="5" parent="globals/WppGarminTestApp" pc="268435460" symbol="&lt;init&gt;"/>
+        <entry filename="C:\\Users\\vitor\\Desktop\\wppGarmin\\WppGarminTest\\source\\WppGarminTestApp.mc" id="2" lineNum="31" parent="globals" pc="268435479" symbol="getApp"/>
+        <entry filename="C:\\Users\\vitor\\Desktop\\wppGarmin\\WppGarminTest\\source\\WppGarminTestApp.mc" id="2" lineNum="32" parent="globals" pc="268435489" symbol="getApp"/>
+        <entry filename="C:\\Users\\vitor\\Desktop\\wppGarmin\\WppGarminTest\\source\\WppGarminTestBackground.mc" id="3" lineNum="6" parent="globals/Background" pc="268435505" symbol="&lt;init&gt;"/>
+        <entry filename="c:\\Users\\vitor\\Desktop\\wppGarmin\\WppGarminTest\\bin\\gen\\006-B3869-00\\source\\Rez.mcgen" id="4" lineNum="7" parent="globals/Rez" pc="268435524" symbol="&lt;init&gt;"/>
+        <entry filename="C:\\Users\\vitor\\Desktop\\wppGarmin\\WppGarminTest\\source\\WppGarminTestView.mc" id="5" lineNum="12" parent="globals/WppGarminTestView" pc="268435548" symbol="&lt;init&gt;"/>
+        <entry filename="C:\\Users\\vitor\\Desktop\\wppGarmin\\WppGarminTest\\source\\BitmapIconDrawable.mc" id="6" lineNum="5" parent="globals/BitmapIconDrawable" pc="268435567" symbol="&lt;init&gt;"/>
+        <entry filename="C:\\Users\\vitor\\Desktop\\wppGarmin\\WppGarminTest\\source\\WppGarminTestApp.mc" id="7" lineNum="12" parent="globals/WppGarminTestApp" pc="268435586" symbol="onStart"/>
+        <entry filename="C:\\Users\\vitor\\Desktop\\wppGarmin\\WppGarminTest\\source\\WppGarminTestApp.mc" id="8" lineNum="25" parent="globals/WppGarminTestApp" pc="268435589" symbol="onSettingsChanged"/>
+        <entry filename="C:\\Users\\vitor\\Desktop\\wppGarmin\\WppGarminTest\\source\\WppGarminTestApp.mc" id="8" lineNum="26" parent="globals/WppGarminTestApp" pc="268435591" symbol="onSettingsChanged"/>
+        <entry filename="C:\\Users\\vitor\\Desktop\\wppGarmin\\WppGarminTest\\source\\WppGarminTestApp.mc" id="9" lineNum="20" parent="globals/WppGarminTestApp" pc="268435608" symbol="getInitialView"/>
+        <entry filename="C:\\Users\\vitor\\Desktop\\wppGarmin\\WppGarminTest\\source\\WppGarminTestApp.mc" id="9" lineNum="21" parent="globals/WppGarminTestApp" pc="268435610" symbol="getInitialView"/>
+        <entry filename="C:\\Users\\vitor\\Desktop\\wppGarmin\\WppGarminTest\\source\\WppGarminTestApp.mc" id="10" lineNum="7" parent="globals/WppGarminTestApp" pc="268435647" symbol="initialize"/>
+        <entry filename="C:\\Users\\vitor\\Desktop\\wppGarmin\\WppGarminTest\\source\\WppGarminTestApp.mc" id="10" lineNum="8" parent="globals/WppGarminTestApp" pc="268435649" symbol="initialize"/>
+        <entry filename="C:\\Users\\vitor\\Desktop\\wppGarmin\\WppGarminTest\\source\\WppGarminTestApp.mc" id="11" lineNum="16" parent="globals/WppGarminTestApp" pc="268435668" symbol="onStop"/>
+        <entry filename="C:\\Users\\vitor\\Desktop\\wppGarmin\\WppGarminTest\\source\\WppGarminTestBackground.mc" id="12" lineNum="8" parent="globals/Background" pc="268435671" symbol="initialize"/>
+        <entry filename="C:\\Users\\vitor\\Desktop\\wppGarmin\\WppGarminTest\\source\\WppGarminTestBackground.mc" id="12" lineNum="9" parent="globals/Background" pc="268435675" symbol="initialize"/>
+        <entry filename="C:\\Users\\vitor\\Desktop\\wppGarmin\\WppGarminTest\\source\\WppGarminTestBackground.mc" id="12" lineNum="13" parent="globals/Background" pc="268435696" symbol="initialize"/>
+        <entry filename="C:\\Users\\vitor\\Desktop\\wppGarmin\\WppGarminTest\\source\\WppGarminTestBackground.mc" id="13" lineNum="16" parent="globals/Background" pc="268435717" symbol="draw"/>
+        <entry filename="C:\\Users\\vitor\\Desktop\\wppGarmin\\WppGarminTest\\source\\WppGarminTestBackground.mc" id="13" lineNum="18" parent="globals/Background" pc="268435719" symbol="draw"/>
+        <entry filename="C:\\Users\\vitor\\Desktop\\wppGarmin\\WppGarminTest\\source\\WppGarminTestBackground.mc" id="13" lineNum="19" parent="globals/Background" pc="268435761" symbol="draw"/>
+        <entry filename="C:\\Users\\vitor\\Desktop\\wppGarmin\\WppGarminTest\\source\\WppGarminTestView.mc" id="14" lineNum="24" parent="globals/WppGarminTestView" pc="268435774" symbol="onExitSleep"/>
+        <entry filename="C:\\Users\\vitor\\Desktop\\wppGarmin\\WppGarminTest\\source\\WppGarminTestView.mc" id="14" lineNum="25" parent="globals/WppGarminTestView" pc="268435776" symbol="onExitSleep"/>
+        <entry filename="C:\\Users\\vitor\\Desktop\\wppGarmin\\WppGarminTest\\source\\WppGarminTestView.mc" id="14" lineNum="26" parent="globals/WppGarminTestView" pc="268435786" symbol="onExitSleep"/>
+        <entry filename="C:\\Users\\vitor\\Desktop\\wppGarmin\\WppGarminTest\\source\\WppGarminTestView.mc" id="15" lineNum="20" parent="globals/WppGarminTestView" pc="268435803" symbol="onLayout"/>
+        <entry filename="C:\\Users\\vitor\\Desktop\\wppGarmin\\WppGarminTest\\source\\WppGarminTestView.mc" id="15" lineNum="21" parent="globals/WppGarminTestView" pc="268435805" symbol="onLayout"/>
+        <entry filename="C:\\Users\\vitor\\Desktop\\wppGarmin\\WppGarminTest\\source\\WppGarminTestView.mc" id="16" lineNum="138" parent="globals/WppGarminTestView" pc="268435847" symbol="updateLabel"/>
+        <entry filename="C:\\Users\\vitor\\Desktop\\wppGarmin\\WppGarminTest\\source\\WppGarminTestView.mc" id="16" lineNum="139" parent="globals/WppGarminTestView" pc="268435851" symbol="updateLabel"/>
+        <entry filename="C:\\Users\\vitor\\Desktop\\wppGarmin\\WppGarminTest\\source\\WppGarminTestView.mc" id="16" lineNum="140" parent="globals/WppGarminTestView" pc="268435876" symbol="updateLabel"/>
+        <entry filename="C:\\Users\\vitor\\Desktop\\wppGarmin\\WppGarminTest\\source\\WppGarminTestView.mc" id="16" lineNum="141" parent="globals/WppGarminTestView" pc="268435883" symbol="updateLabel"/>
+        <entry filename="C:\\Users\\vitor\\Desktop\\wppGarmin\\WppGarminTest\\source\\WppGarminTestView.mc" id="17" lineNum="29" parent="globals/WppGarminTestView" pc="268435901" symbol="onEnterSleep"/>
+        <entry filename="C:\\Users\\vitor\\Desktop\\wppGarmin\\WppGarminTest\\source\\WppGarminTestView.mc" id="17" lineNum="30" parent="globals/WppGarminTestView" pc="268435903" symbol="onEnterSleep"/>
+        <entry filename="C:\\Users\\vitor\\Desktop\\wppGarmin\\WppGarminTest\\source\\WppGarminTestView.mc" id="17" lineNum="31" parent="globals/WppGarminTestView" pc="268435913" symbol="onEnterSleep"/>
+        <entry filename="C:\\Users\\vitor\\Desktop\\wppGarmin\\WppGarminTest\\source\\WppGarminTestView.mc" id="18" lineNum="16" parent="globals/WppGarminTestView" pc="268435930" symbol="initialize"/>
+        <entry filename="C:\\Users\\vitor\\Desktop\\wppGarmin\\WppGarminTest\\source\\WppGarminTestView.mc" id="18" lineNum="17" parent="globals/WppGarminTestView" pc="268435932" symbol="initialize"/>
+        <entry filename="C:\\Users\\vitor\\Desktop\\wppGarmin\\WppGarminTest\\source\\WppGarminTestView.mc" id="19" lineNum="34" parent="globals/WppGarminTestView" pc="268435951" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\vitor\\Desktop\\wppGarmin\\WppGarminTest\\source\\WppGarminTestView.mc" id="19" lineNum="36" parent="globals/WppGarminTestView" pc="268435955" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\vitor\\Desktop\\wppGarmin\\WppGarminTest\\source\\WppGarminTestView.mc" id="19" lineNum="37" parent="globals/WppGarminTestView" pc="268435977" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\vitor\\Desktop\\wppGarmin\\WppGarminTest\\source\\WppGarminTestView.mc" id="19" lineNum="40" parent="globals/WppGarminTestView" pc="268435989" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\vitor\\Desktop\\wppGarmin\\WppGarminTest\\source\\WppGarminTestView.mc" id="19" lineNum="41" parent="globals/WppGarminTestView" pc="268436011" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\vitor\\Desktop\\wppGarmin\\WppGarminTest\\source\\WppGarminTestView.mc" id="19" lineNum="43" parent="globals/WppGarminTestView" pc="268436028" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\vitor\\Desktop\\wppGarmin\\WppGarminTest\\source\\WppGarminTestView.mc" id="19" lineNum="46" parent="globals/WppGarminTestView" pc="268436041" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\vitor\\Desktop\\wppGarmin\\WppGarminTest\\source\\WppGarminTestView.mc" id="19" lineNum="47" parent="globals/WppGarminTestView" pc="268436073" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\vitor\\Desktop\\wppGarmin\\WppGarminTest\\source\\WppGarminTestView.mc" id="19" lineNum="49" parent="globals/WppGarminTestView" pc="268436105" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\vitor\\Desktop\\wppGarmin\\WppGarminTest\\source\\WppGarminTestView.mc" id="19" lineNum="52" parent="globals/WppGarminTestView" pc="268436140" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\vitor\\Desktop\\wppGarmin\\WppGarminTest\\source\\WppGarminTestView.mc" id="19" lineNum="57" parent="globals/WppGarminTestView" pc="268436172" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\vitor\\Desktop\\wppGarmin\\WppGarminTest\\source\\WppGarminTestView.mc" id="19" lineNum="58" parent="globals/WppGarminTestView" pc="268436189" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\vitor\\Desktop\\wppGarmin\\WppGarminTest\\source\\WppGarminTestView.mc" id="19" lineNum="59" parent="globals/WppGarminTestView" pc="268436199" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\vitor\\Desktop\\wppGarmin\\WppGarminTest\\source\\WppGarminTestView.mc" id="19" lineNum="62" parent="globals/WppGarminTestView" pc="268436223" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\vitor\\Desktop\\wppGarmin\\WppGarminTest\\source\\WppGarminTestView.mc" id="19" lineNum="63" parent="globals/WppGarminTestView" pc="268436240" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\vitor\\Desktop\\wppGarmin\\WppGarminTest\\source\\WppGarminTestView.mc" id="19" lineNum="64" parent="globals/WppGarminTestView" pc="268436265" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\vitor\\Desktop\\wppGarmin\\WppGarminTest\\source\\WppGarminTestView.mc" id="19" lineNum="67" parent="globals/WppGarminTestView" pc="268436278" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\vitor\\Desktop\\wppGarmin\\WppGarminTest\\source\\WppGarminTestView.mc" id="19" lineNum="68" parent="globals/WppGarminTestView" pc="268436303" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\vitor\\Desktop\\wppGarmin\\WppGarminTest\\source\\WppGarminTestView.mc" id="19" lineNum="71" parent="globals/WppGarminTestView" pc="268436316" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\vitor\\Desktop\\wppGarmin\\WppGarminTest\\source\\WppGarminTestView.mc" id="19" lineNum="72" parent="globals/WppGarminTestView" pc="268436323" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\vitor\\Desktop\\wppGarmin\\WppGarminTest\\source\\WppGarminTestView.mc" id="19" lineNum="73" parent="globals/WppGarminTestView" pc="268436340" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\vitor\\Desktop\\wppGarmin\\WppGarminTest\\source\\WppGarminTestView.mc" id="19" lineNum="74" parent="globals/WppGarminTestView" pc="268436360" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\vitor\\Desktop\\wppGarmin\\WppGarminTest\\source\\WppGarminTestView.mc" id="19" lineNum="78" parent="globals/WppGarminTestView" pc="268436393" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\vitor\\Desktop\\wppGarmin\\WppGarminTest\\source\\WppGarminTestView.mc" id="19" lineNum="80" parent="globals/WppGarminTestView" pc="268436410" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\vitor\\Desktop\\wppGarmin\\WppGarminTest\\source\\WppGarminTestView.mc" id="19" lineNum="83" parent="globals/WppGarminTestView" pc="268436434" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\vitor\\Desktop\\wppGarmin\\WppGarminTest\\source\\WppGarminTestView.mc" id="19" lineNum="87" parent="globals/WppGarminTestView" pc="268436533" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\vitor\\Desktop\\wppGarmin\\WppGarminTest\\source\\WppGarminTestView.mc" id="19" lineNum="90" parent="globals/WppGarminTestView" pc="268436552" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\vitor\\Desktop\\wppGarmin\\WppGarminTest\\source\\WppGarminTestView.mc" id="19" lineNum="92" parent="globals/WppGarminTestView" pc="268436606" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\vitor\\Desktop\\wppGarmin\\WppGarminTest\\source\\WppGarminTestView.mc" id="19" lineNum="93" parent="globals/WppGarminTestView" pc="268436623" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\vitor\\Desktop\\wppGarmin\\WppGarminTest\\source\\WppGarminTestView.mc" id="19" lineNum="94" parent="globals/WppGarminTestView" pc="268436633" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\vitor\\Desktop\\wppGarmin\\WppGarminTest\\source\\WppGarminTestView.mc" id="19" lineNum="95" parent="globals/WppGarminTestView" pc="268436658" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\vitor\\Desktop\\wppGarmin\\WppGarminTest\\source\\WppGarminTestView.mc" id="19" lineNum="95" parent="globals/WppGarminTestView" pc="268436669" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\vitor\\Desktop\\wppGarmin\\WppGarminTest\\source\\WppGarminTestView.mc" id="19" lineNum="96" parent="globals/WppGarminTestView" pc="268436682" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\vitor\\Desktop\\wppGarmin\\WppGarminTest\\source\\WppGarminTestView.mc" id="19" lineNum="96" parent="globals/WppGarminTestView" pc="268436693" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\vitor\\Desktop\\wppGarmin\\WppGarminTest\\source\\WppGarminTestView.mc" id="19" lineNum="98" parent="globals/WppGarminTestView" pc="268436706" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\vitor\\Desktop\\wppGarmin\\WppGarminTest\\source\\WppGarminTestView.mc" id="19" lineNum="99" parent="globals/WppGarminTestView" pc="268436724" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\vitor\\Desktop\\wppGarmin\\WppGarminTest\\source\\WppGarminTestView.mc" id="19" lineNum="102" parent="globals/WppGarminTestView" pc="268436748" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\vitor\\Desktop\\wppGarmin\\WppGarminTest\\source\\WppGarminTestView.mc" id="19" lineNum="103" parent="globals/WppGarminTestView" pc="268436765" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\vitor\\Desktop\\wppGarmin\\WppGarminTest\\source\\WppGarminTestView.mc" id="19" lineNum="104" parent="globals/WppGarminTestView" pc="268436807" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\vitor\\Desktop\\wppGarmin\\WppGarminTest\\source\\WppGarminTestView.mc" id="19" lineNum="106" parent="globals/WppGarminTestView" pc="268436823" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\vitor\\Desktop\\wppGarmin\\WppGarminTest\\source\\WppGarminTestView.mc" id="19" lineNum="107" parent="globals/WppGarminTestView" pc="268436841" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\vitor\\Desktop\\wppGarmin\\WppGarminTest\\source\\WppGarminTestView.mc" id="19" lineNum="108" parent="globals/WppGarminTestView" pc="268436848" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\vitor\\Desktop\\wppGarmin\\WppGarminTest\\source\\WppGarminTestView.mc" id="19" lineNum="109" parent="globals/WppGarminTestView" pc="268436855" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\vitor\\Desktop\\wppGarmin\\WppGarminTest\\source\\WppGarminTestView.mc" id="19" lineNum="109" parent="globals/WppGarminTestView" pc="268436866" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\vitor\\Desktop\\wppGarmin\\WppGarminTest\\source\\WppGarminTestView.mc" id="19" lineNum="110" parent="globals/WppGarminTestView" pc="268436876" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\vitor\\Desktop\\wppGarmin\\WppGarminTest\\source\\WppGarminTestView.mc" id="19" lineNum="116" parent="globals/WppGarminTestView" pc="268436914" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\vitor\\Desktop\\wppGarmin\\WppGarminTest\\source\\WppGarminTestView.mc" id="19" lineNum="117" parent="globals/WppGarminTestView" pc="268436933" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\vitor\\Desktop\\wppGarmin\\WppGarminTest\\source\\WppGarminTestView.mc" id="19" lineNum="118" parent="globals/WppGarminTestView" pc="268436952" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\vitor\\Desktop\\wppGarmin\\WppGarminTest\\source\\WppGarminTestView.mc" id="19" lineNum="121" parent="globals/WppGarminTestView" pc="268436971" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\vitor\\Desktop\\wppGarmin\\WppGarminTest\\source\\WppGarminTestView.mc" id="19" lineNum="122" parent="globals/WppGarminTestView" pc="268436990" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\vitor\\Desktop\\wppGarmin\\WppGarminTest\\source\\WppGarminTestView.mc" id="19" lineNum="125" parent="globals/WppGarminTestView" pc="268437009" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\vitor\\Desktop\\wppGarmin\\WppGarminTest\\source\\WppGarminTestView.mc" id="19" lineNum="126" parent="globals/WppGarminTestView" pc="268437028" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\vitor\\Desktop\\wppGarmin\\WppGarminTest\\source\\WppGarminTestView.mc" id="19" lineNum="127" parent="globals/WppGarminTestView" pc="268437047" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\vitor\\Desktop\\wppGarmin\\WppGarminTest\\source\\WppGarminTestView.mc" id="19" lineNum="130" parent="globals/WppGarminTestView" pc="268437066" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\vitor\\Desktop\\wppGarmin\\WppGarminTest\\source\\WppGarminTestView.mc" id="19" lineNum="131" parent="globals/WppGarminTestView" pc="268437094" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\vitor\\Desktop\\wppGarmin\\WppGarminTest\\source\\WppGarminTestView.mc" id="19" lineNum="132" parent="globals/WppGarminTestView" pc="268437123" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\vitor\\Desktop\\wppGarmin\\WppGarminTest\\source\\WppGarminTestView.mc" id="19" lineNum="135" parent="globals/WppGarminTestView" pc="268437138" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\vitor\\Desktop\\wppGarmin\\WppGarminTest\\source\\BitmapIconDrawable.mc" id="20" lineNum="28" parent="globals/BitmapIconDrawable" pc="268437163" symbol="nextFrame"/>
+        <entry filename="C:\\Users\\vitor\\Desktop\\wppGarmin\\WppGarminTest\\source\\BitmapIconDrawable.mc" id="20" lineNum="29" parent="globals/BitmapIconDrawable" pc="268437165" symbol="nextFrame"/>
+        <entry filename="C:\\Users\\vitor\\Desktop\\wppGarmin\\WppGarminTest\\source\\BitmapIconDrawable.mc" id="20" lineNum="30" parent="globals/BitmapIconDrawable" pc="268437204" symbol="nextFrame"/>
+        <entry filename="C:\\Users\\vitor\\Desktop\\wppGarmin\\WppGarminTest\\source\\BitmapIconDrawable.mc" id="20" lineNum="31" parent="globals/BitmapIconDrawable" pc="268437226" symbol="nextFrame"/>
+        <entry filename="C:\\Users\\vitor\\Desktop\\wppGarmin\\WppGarminTest\\source\\BitmapIconDrawable.mc" id="20" lineNum="32" parent="globals/BitmapIconDrawable" pc="268437255" symbol="nextFrame"/>
+        <entry filename="C:\\Users\\vitor\\Desktop\\wppGarmin\\WppGarminTest\\source\\BitmapIconDrawable.mc" id="21" lineNum="10" parent="globals/BitmapIconDrawable" pc="268437275" symbol="initialize"/>
+        <entry filename="C:\\Users\\vitor\\Desktop\\wppGarmin\\WppGarminTest\\source\\BitmapIconDrawable.mc" id="21" lineNum="11" parent="globals/BitmapIconDrawable" pc="268437277" symbol="initialize"/>
+        <entry filename="C:\\Users\\vitor\\Desktop\\wppGarmin\\WppGarminTest\\source\\BitmapIconDrawable.mc" id="21" lineNum="12" parent="globals/BitmapIconDrawable" pc="268437293" symbol="initialize"/>
+        <entry filename="C:\\Users\\vitor\\Desktop\\wppGarmin\\WppGarminTest\\source\\BitmapIconDrawable.mc" id="21" lineNum="13" parent="globals/BitmapIconDrawable" pc="268437309" symbol="initialize"/>
+        <entry filename="C:\\Users\\vitor\\Desktop\\wppGarmin\\WppGarminTest\\source\\BitmapIconDrawable.mc" id="21" lineNum="17" parent="globals/BitmapIconDrawable" pc="268437322" symbol="initialize"/>
+        <entry filename="C:\\Users\\vitor\\Desktop\\wppGarmin\\WppGarminTest\\source\\BitmapIconDrawable.mc" id="21" lineNum="24" parent="globals/BitmapIconDrawable" pc="268437524" symbol="initialize"/>
+        <entry filename="C:\\Users\\vitor\\Desktop\\wppGarmin\\WppGarminTest\\source\\BitmapIconDrawable.mc" id="22" lineNum="37" parent="globals/BitmapIconDrawable" pc="268437545" symbol="draw"/>
+        <entry filename="C:\\Users\\vitor\\Desktop\\wppGarmin\\WppGarminTest\\source\\BitmapIconDrawable.mc" id="22" lineNum="39" parent="globals/BitmapIconDrawable" pc="268437549" symbol="draw"/>
+        <entry filename="C:\\Users\\vitor\\Desktop\\wppGarmin\\WppGarminTest\\source\\BitmapIconDrawable.mc" id="22" lineNum="39" parent="globals/BitmapIconDrawable" pc="268437561" symbol="draw"/>
+        <entry filename="C:\\Users\\vitor\\Desktop\\wppGarmin\\WppGarminTest\\source\\BitmapIconDrawable.mc" id="22" lineNum="41" parent="globals/BitmapIconDrawable" pc="268437565" symbol="draw"/>
+        <entry filename="C:\\Users\\vitor\\Desktop\\wppGarmin\\WppGarminTest\\source\\BitmapIconDrawable.mc" id="22" lineNum="42" parent="globals/BitmapIconDrawable" pc="268437584" symbol="draw"/>
+        <entry filename="C:\\Users\\vitor\\Desktop\\wppGarmin\\WppGarminTest\\source\\BitmapIconDrawable.mc" id="22" lineNum="43" parent="globals/BitmapIconDrawable" pc="268437591" symbol="draw"/>
+        <entry filename="c:\\Users\\vitor\\Desktop\\wppGarmin\\WppGarminTest\\bin\\gen\\006-B3869-00\\source\\Rez.mcgen" id="23" lineNum="22" parent="globals/Rez/Layouts" pc="268437625" symbol="WatchFace"/>
+        <entry filename="c:\\Users\\vitor\\Desktop\\wppGarmin\\WppGarminTest\\bin\\gen\\006-B3869-00\\source\\Rez.mcgen" id="23" lineNum="23" parent="globals/Rez/Layouts" pc="268437637" symbol="WatchFace"/>
+        <entry filename="c:\\Users\\vitor\\Desktop\\wppGarmin\\WppGarminTest\\bin\\gen\\006-B3869-00\\source\\Rez.mcgen" id="23" lineNum="24" parent="globals/Rez/Layouts" pc="268437678" symbol="WatchFace"/>
+        <entry filename="c:\\Users\\vitor\\Desktop\\wppGarmin\\WppGarminTest\\bin\\gen\\006-B3869-00\\source\\Rez.mcgen" id="23" lineNum="26" parent="globals/Rez/Layouts" pc="268437706" symbol="WatchFace"/>
+        <entry filename="c:\\Users\\vitor\\Desktop\\wppGarmin\\WppGarminTest\\bin\\gen\\006-B3869-00\\source\\Rez.mcgen" id="23" lineNum="28" parent="globals/Rez/Layouts" pc="268437831" symbol="WatchFace"/>
+        <entry filename="c:\\Users\\vitor\\Desktop\\wppGarmin\\WppGarminTest\\bin\\gen\\006-B3869-00\\source\\Rez.mcgen" id="23" lineNum="30" parent="globals/Rez/Layouts" pc="268437956" symbol="WatchFace"/>
+        <entry filename="c:\\Users\\vitor\\Desktop\\wppGarmin\\WppGarminTest\\bin\\gen\\006-B3869-00\\source\\Rez.mcgen" id="23" lineNum="32" parent="globals/Rez/Layouts" pc="268438081" symbol="WatchFace"/>
+        <entry filename="c:\\Users\\vitor\\Desktop\\wppGarmin\\WppGarminTest\\bin\\gen\\006-B3869-00\\source\\Rez.mcgen" id="23" lineNum="34" parent="globals/Rez/Layouts" pc="268438206" symbol="WatchFace"/>
+        <entry filename="c:\\Users\\vitor\\Desktop\\wppGarmin\\WppGarminTest\\bin\\gen\\006-B3869-00\\source\\Rez.mcgen" id="23" lineNum="36" parent="globals/Rez/Layouts" pc="268438331" symbol="WatchFace"/>
+        <entry filename="c:\\Users\\vitor\\Desktop\\wppGarmin\\WppGarminTest\\bin\\gen\\006-B3869-00\\source\\Rez.mcgen" id="23" lineNum="38" parent="globals/Rez/Layouts" pc="268438456" symbol="WatchFace"/>
+        <entry filename="c:\\Users\\vitor\\Desktop\\wppGarmin\\WppGarminTest\\bin\\gen\\006-B3869-00\\source\\Rez.mcgen" id="23" lineNum="40" parent="globals/Rez/Layouts" pc="268438581" symbol="WatchFace"/>
+        <entry filename="c:\\Users\\vitor\\Desktop\\wppGarmin\\WppGarminTest\\bin\\gen\\006-B3869-00\\source\\Rez.mcgen" id="23" lineNum="42" parent="globals/Rez/Layouts" pc="268438706" symbol="WatchFace"/>
+        <entry filename="c:\\Users\\vitor\\Desktop\\wppGarmin\\WppGarminTest\\bin\\gen\\006-B3869-00\\source\\Rez.mcgen" id="23" lineNum="44" parent="globals/Rez/Layouts" pc="268438828" symbol="WatchFace"/>
+        <entry filename="c:\\Users\\vitor\\Desktop\\wppGarmin\\WppGarminTest\\bin\\gen\\006-B3869-00\\source\\Rez.mcgen" id="23" lineNum="46" parent="globals/Rez/Layouts" pc="268438950" symbol="WatchFace"/>
+        <entry filename="c:\\Users\\vitor\\Desktop\\wppGarmin\\WppGarminTest\\bin\\gen\\006-B3869-00\\source\\Rez.mcgen" id="23" lineNum="48" parent="globals/Rez/Layouts" pc="268439023" symbol="WatchFace"/>
+        <entry filename="c:\\Users\\vitor\\Desktop\\wppGarmin\\WppGarminTest\\bin\\gen\\006-B3869-00\\source\\Rez.mcgen" id="23" lineNum="50" parent="globals/Rez/Layouts" pc="268439160" symbol="WatchFace"/>
+    </pcToLineNum>
+    <symbolTable>
+        <entry id="8388639" module="true" symbol="Graphics"/>
+        <entry id="8389346" symbol="text"/>
+        <entry id="7" object="true" symbol="BitmapIconDrawable"/>
+        <entry id="8388632" method="true" symbol="&lt;init&gt;"/>
+        <entry id="15" method="true" symbol="nextFrame"/>
+        <entry id="8389683" method="true" symbol="onSettingsChanged"/>
+        <entry field="true" id="29" symbol="ColorRed"/>
+        <entry field="true" id="32" symbol="MilitaryFormatTitle"/>
+        <entry id="8388924" module="true" symbol="Gregorian"/>
+        <entry field="true" id="8388611" module="true" symbol="Toybox"/>
+        <entry field="true" id="26" symbol="ColorBlue"/>
+        <entry field="true" id="23" symbol="AppName"/>
+        <entry id="8388633" module="true" symbol="ActivityMonitor"/>
+        <entry id="6" module="true" symbol="globals/Rez/Strings"/>
+        <entry id="8388772" module="true" object="true" symbol="Fonts"/>
+        <entry field="true" id="11" symbol="isAwake"/>
+        <entry id="8388631" module="true" symbol="Activity"/>
+        <entry id="8388648" module="true" symbol="WatchUi"/>
+        <entry id="2" module="true" symbol="globals/Rez"/>
+        <entry id="8389124" method="true" symbol="onUpdate"/>
+        <entry id="8389375" method="true" object="true" symbol="WatchFace"/>
+        <entry field="true" id="8389065" symbol="locY"/>
+        <entry field="true" id="8389064" symbol="locX"/>
+        <entry id="8391489" module="true" symbol="Weather"/>
+        <entry id="8388771" module="true" object="true" symbol="Drawables"/>
+        <entry id="8389348" symbol="font"/>
+        <entry id="8389275" method="true" symbol="getApp"/>
+        <entry field="true" id="27" symbol="ColorDarkGray"/>
+        <entry id="5" module="true" symbol="globals/Rez/Layouts"/>
+        <entry field="true" id="8389111" symbol="mY"/>
+        <entry field="true" id="8389110" symbol="mX"/>
+        <entry field="true" id="14" symbol="mFrames"/>
+        <entry id="8389122" method="true" symbol="onLayout"/>
+        <entry id="8389376" method="true" symbol="onEnterSleep"/>
+        <entry field="true" id="8389063" symbol="identifier"/>
+        <entry id="8389349" symbol="justification"/>
+        <entry field="true" id="30" symbol="ColorWhite"/>
+        <entry field="true" id="25" symbol="ColorBlack"/>
+        <entry field="true" id="13" symbol="mCurrentFrame"/>
+        <entry id="3" module="true" symbol="globals/Rez/Drawables"/>
+        <entry field="true" id="16" symbol="HeartIcon"/>
+        <entry id="8389377" method="true" symbol="onExitSleep"/>
+        <entry id="8388644" module="true" symbol="System"/>
+        <entry id="8388645" module="true" symbol="Time"/>
+        <entry id="8388769" module="true" object="true" symbol="Rez"/>
+        <entry id="8388640" module="true" symbol="Lang"/>
+        <entry id="8389068" method="true" symbol="draw"/>
+        <entry field="true" id="17" symbol="LauncherIcon"/>
+        <entry id="8388610" symbol="statics"/>
+        <entry id="9" object="true" symbol="WppGarminTestView"/>
+        <entry id="8389350" module="true" symbol="globals"/>
+        <entry field="true" id="24" symbol="BackgroundColorTitle"/>
+        <entry id="8388770" module="true" object="true" symbol="Strings"/>
+        <entry id="8390146" module="true" object="true" symbol="Background"/>
+        <entry id="8388702" method="true" symbol="initialize"/>
+        <entry id="8389279" method="true" symbol="onStart"/>
+        <entry field="true" id="22" symbol="MonofontoLarge"/>
+        <entry field="true" id="8388747" symbol="currentHeartRate"/>
+        <entry field="true" id="28" symbol="ColorLightGray"/>
+        <entry id="8389280" method="true" symbol="getInitialView"/>
+        <entry id="8389281" method="true" symbol="onStop"/>
+        <entry field="true" id="8389347" symbol="color"/>
+        <entry field="true" id="21" symbol="Vault3"/>
+        <entry field="true" id="20" symbol="Vault2"/>
+        <entry field="true" id="19" symbol="Vault1"/>
+        <entry field="true" id="18" symbol="Vault0"/>
+        <entry field="true" id="31" symbol="ForegroundColorTitle"/>
+        <entry id="8" object="true" symbol="WppGarminTestApp"/>
+        <entry id="10" module="true" symbol="Layouts"/>
+        <entry id="4" module="true" symbol="globals/Rez/Fonts"/>
+        <entry id="12" method="true" symbol="updateLabel"/>
+        <entry id="8388635" module="true" symbol="Application"/>
+        <entry field="true" id="8390079" symbol="y"/>
+        <entry field="true" id="8390078" symbol="x"/>
+    </symbolTable>
+    <localVars>
+        <entry endPc="268435715" name="dictionary" stackId="1" startPc="268435675"/>
+        <entry arg="true" endPc="268435773" name="dc" stackId="1" startPc="268435717"/>
+        <entry arg="true" endPc="268435846" name="dc" stackId="1" startPc="268435803"/>
+        <entry arg="true" endPc="268435900" name="id" stackId="1" startPc="268435847"/>
+        <entry arg="true" endPc="268435900" name="text" stackId="2" startPc="268435847"/>
+        <entry endPc="268435899" name="label" stackId="3" startPc="268435851"/>
+        <entry arg="true" endPc="268437162" name="dc" stackId="1" startPc="268435951"/>
+        <entry endPc="268437161" name="w" stackId="2" startPc="268435955"/>
+        <entry endPc="268437161" name="stats" stackId="3" startPc="268435955"/>
+        <entry endPc="268437161" name="battery" stackId="4" startPc="268435955"/>
+        <entry endPc="268437161" name="battString" stackId="5" startPc="268435955"/>
+        <entry endPc="268437161" name="activityInfo" stackId="6" startPc="268435955"/>
+        <entry endPc="268437161" name="steps" stackId="7" startPc="268435955"/>
+        <entry endPc="268437161" name="stepsString" stackId="8" startPc="268435955"/>
+        <entry endPc="268437161" name="calories" stackId="9" startPc="268435955"/>
+        <entry endPc="268437161" name="kcalString" stackId="10" startPc="268435955"/>
+        <entry endPc="268437161" name="tempString" stackId="11" startPc="268435955"/>
+        <entry endPc="268437161" name="weather" stackId="12" startPc="268435955"/>
+        <entry endPc="268437161" name="now" stackId="13" startPc="268435955"/>
+        <entry endPc="268437161" name="date" stackId="14" startPc="268435955"/>
+        <entry endPc="268437161" name="diasSemana" stackId="15" startPc="268435955"/>
+        <entry endPc="268437161" name="diaPtBr" stackId="16" startPc="268435955"/>
+        <entry endPc="268437161" name="dateString" stackId="17" startPc="268435955"/>
+        <entry endPc="268437161" name="clockTime" stackId="18" startPc="268435955"/>
+        <entry endPc="268437161" name="hours" stackId="19" startPc="268435955"/>
+        <entry endPc="268437161" name="hoursString" stackId="20" startPc="268435955"/>
+        <entry endPc="268437161" name="minutesString" stackId="21" startPc="268435955"/>
+        <entry endPc="268437161" name="info" stackId="22" startPc="268435955"/>
+        <entry endPc="268437161" name="hr" stackId="23" startPc="268435955"/>
+        <entry endPc="268437161" name="hpString" stackId="24" startPc="268435955"/>
+        <entry endPc="268436910" name="maxHp" stackId="25" startPc="268436841"/>
+        <entry endPc="268436910" name="pct" stackId="26" startPc="268436841"/>
+        <entry endPc="268437161" name="vaultDrawable" stackId="27" startPc="268435955"/>
+        <entry arg="true" endPc="268437544" name="params" stackId="1" startPc="268437275"/>
+        <entry arg="true" endPc="268437624" name="dc" stackId="1" startPc="268437545"/>
+        <entry endPc="268437623" name="img" stackId="2" startPc="268437549"/>
+        <entry arg="true" endPc="268439296" name="dc" stackId="1" startPc="268437625"/>
+        <entry endPc="268439296" name="local_Rez_Fonts_MonofontoLarge" stackId="2" startPc="268437637"/>
+        <entry endPc="268439296" name="rez_cmp_local_custom_drawable_11939594661139614796" stackId="3" startPc="268437637"/>
+        <entry endPc="268439296" name="rez_cmp_local_text_LblLeft" stackId="4" startPc="268437637"/>
+        <entry endPc="268439296" name="rez_cmp_local_text_ValLeft" stackId="5" startPc="268437637"/>
+        <entry endPc="268439296" name="rez_cmp_local_text_LblCenter" stackId="6" startPc="268437637"/>
+        <entry endPc="268439296" name="rez_cmp_local_text_ValCenter" stackId="7" startPc="268437637"/>
+        <entry endPc="268439296" name="rez_cmp_local_text_LblRight" stackId="8" startPc="268437637"/>
+        <entry endPc="268439296" name="rez_cmp_local_text_ValRight" stackId="9" startPc="268437637"/>
+        <entry endPc="268439296" name="rez_cmp_local_text_ValTemp" stackId="10" startPc="268437637"/>
+        <entry endPc="268439296" name="rez_cmp_local_text_ValDate" stackId="11" startPc="268437637"/>
+        <entry endPc="268439296" name="rez_cmp_local_text_HoursLabel" stackId="12" startPc="268437637"/>
+        <entry endPc="268439296" name="rez_cmp_local_text_MinutesLabel" stackId="13" startPc="268437637"/>
+        <entry endPc="268439296" name="rez_cmp_local_custom_drawable_VaultBoyDrawable" stackId="14" startPc="268437637"/>
+        <entry endPc="268439296" name="rez_cmp_local_text_HeartRateLabel" stackId="15" startPc="268437637"/>
+    </localVars>
+    <deviceInfo deviceVersion="bb3887dffaa22ce965b5fe681a1cee6986d833ca" partNumber="006-B3869-00"/>
+    <annotations>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="MilitaryFormatTitle"/>
+        <annotationEntry annotation="initialized" class="Drawables" module="globals/Rez" symbol="LauncherIcon"/>
+        <annotationEntry annotation="initialized" class="Fonts" module="globals/Rez" symbol="MonofontoLarge"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="ColorWhite"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="ForegroundColorTitle"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="ColorLightGray"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="AppName"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="ColorBlue"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="BackgroundColorTitle"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="ColorRed"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="ColorDarkGray"/>
+        <annotationEntry annotation="initialized" class="Drawables" module="globals/Rez" symbol="Vault2"/>
+        <annotationEntry annotation="initialized" class="Drawables" module="globals/Rez" symbol="Vault3"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="ColorBlack"/>
+        <annotationEntry annotation="initialized" class="Drawables" module="globals/Rez" symbol="HeartIcon"/>
+        <annotationEntry annotation="initialized" class="Drawables" module="globals/Rez" symbol="Vault0"/>
+        <annotationEntry annotation="initialized" class="Drawables" module="globals/Rez" symbol="Vault1"/>
+    </annotations>
+    <dataEntryOffsetMappings>
+        <dataEntry label="globals" offset="71" parentId="" symbolId="globals" type="module"/>
+        <dataEntry label="globals/WppGarminTestApp" offset="158" parentId="globals" symbolId="WppGarminTestApp" type="class"/>
+        <dataEntry label="globals/Background" offset="237" parentId="globals" symbolId="Background" type="class"/>
+        <dataEntry label="globals/Rez" offset="292" parentId="globals" symbolId="Rez" type="module"/>
+        <dataEntry label="globals/WppGarminTestView" offset="355" parentId="globals" symbolId="WppGarminTestView" type="class"/>
+        <dataEntry label="globals/BitmapIconDrawable" offset="450" parentId="globals" symbolId="BitmapIconDrawable" type="class"/>
+        <dataEntry label="globals/Rez/Drawables" offset="545" parentId="Rez" symbolId="Drawables" type="module"/>
+        <dataEntry label="globals/Rez/Layouts" offset="624" parentId="Rez" symbolId="Layouts" type="module"/>
+        <dataEntry label="globals/Rez/Fonts" offset="663" parentId="Rez" symbolId="Fonts" type="module"/>
+        <dataEntry label="globals/Rez/Strings" offset="702" parentId="Rez" symbolId="Strings" type="module"/>
+    </dataEntryOffsetMappings>
+    <functions>
+        <functionEntry accessMode="public" endPc="268435478" name="&lt;init&gt;" parent="WppGarminTestApp" startPc="268435460">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435504" name="getApp" startPc="268435479">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435523" name="&lt;init&gt;" parent="Background" startPc="268435505">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435547" name="&lt;init&gt;" parent="Rez" startPc="268435524">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435566" name="&lt;init&gt;" parent="WppGarminTestView" startPc="268435548">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435585" name="&lt;init&gt;" parent="BitmapIconDrawable" startPc="268435567">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435588" name="onStart" parent="WppGarminTestApp" startPc="268435586">
+            <param id="state"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435607" name="onSettingsChanged" parent="WppGarminTestApp" startPc="268435589">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435646" name="getInitialView" parent="WppGarminTestApp" startPc="268435608">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435667" name="initialize" parent="WppGarminTestApp" startPc="268435647">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435670" name="onStop" parent="WppGarminTestApp" startPc="268435668">
+            <param id="state"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435716" name="initialize" parent="Background" startPc="268435671">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435773" name="draw" parent="Background" startPc="268435717">
+            <param id="dc"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" name="&lt;init&gt;" parent="Drawables">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" name="&lt;init&gt;" parent="Layouts">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" name="&lt;init&gt;" parent="Fonts">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" name="&lt;init&gt;" parent="Strings">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435802" name="onExitSleep" parent="WppGarminTestView" startPc="268435774">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435846" name="onLayout" parent="WppGarminTestView" startPc="268435803">
+            <param id="dc"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435900" name="updateLabel" parent="WppGarminTestView" startPc="268435847">
+            <param id="id"/>
+            <param id="text"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435929" name="onEnterSleep" parent="WppGarminTestView" startPc="268435901">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435950" name="initialize" parent="WppGarminTestView" startPc="268435930">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268437162" name="onUpdate" parent="WppGarminTestView" startPc="268435951">
+            <param id="dc"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268437274" name="nextFrame" parent="BitmapIconDrawable" startPc="268437163">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268437544" name="initialize" parent="BitmapIconDrawable" startPc="268437275">
+            <param id="params"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268437624" name="draw" parent="BitmapIconDrawable" startPc="268437545">
+            <param id="dc"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268439296" name="WatchFace" parent="Layouts" startPc="268437625">
+            <param id="dc"/>
+            <documentation/>
+        </functionEntry>
+    </functions>
+</debugInfo>

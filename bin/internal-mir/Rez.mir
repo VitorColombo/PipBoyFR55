@@ -1,0 +1,2217 @@
+[ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 1; @symbol_importdef<0> = [Toybox,1,7,13]; @symbol_importdef<1> = [Lang,1,14,18]; ]
+import Toybox.Lang;
+[ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 2; @symbol_usingdef<0> = [Toybox,2,6,12]; @symbol_usingdef<1> = [WatchUi,2,13,20]; ]
+using Toybox.WatchUi;
+[ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 3; @symbol_usingdef<0> = [Toybox,3,6,12]; @symbol_usingdef<1> = [WatchUi,3,13,20]; @symbol_usingAlias = [Ui,3,24,26]; ]
+using Toybox.WatchUi as :Ui;
+[ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 4; @symbol_usingdef<0> = [Toybox,4,6,12]; @symbol_usingdef<1> = [Graphics,4,13,21]; ]
+using Toybox.Graphics;
+[ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 5; @symbol_usingdef<0> = [Toybox,5,6,12]; @symbol_usingdef<1> = [Graphics,5,13,21]; @symbol_usingAlias = [Gfx,5,25,28]; ]
+using Toybox.Graphics as :Gfx;
+[ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 7; @symbol_moduledef = [Rez,7,7,10]; ]
+module Rez {
+    [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 7; ]
+    <init> {
+    }
+    [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 8; @symbol_moduledef = [Drawables,8,11,20]; ]
+    module Drawables {
+        [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 8; ]
+        <init> {
+        }
+        [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 9; @position = 27; initialized = true; @symbol_vardef = [HeartIcon,9,27,36]; @symbol_type<0> = [ResourceId,9,40,50]; ]
+        var HeartIcon as ResourceId;
+        [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 10; @position = 27; initialized = true; @symbol_vardef = [Vault0,10,27,33]; @symbol_type<0> = [ResourceId,10,37,47]; ]
+        var Vault0 as ResourceId;
+        [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 11; @position = 27; initialized = true; @symbol_vardef = [Vault1,11,27,33]; @symbol_type<0> = [ResourceId,11,37,47]; ]
+        var Vault1 as ResourceId;
+        [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 12; @position = 27; initialized = true; @symbol_vardef = [Vault2,12,27,33]; @symbol_type<0> = [ResourceId,12,37,47]; ]
+        var Vault2 as ResourceId;
+        [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 13; @position = 27; initialized = true; @symbol_vardef = [Vault3,13,27,33]; @symbol_type<0> = [ResourceId,13,37,47]; ]
+        var Vault3 as ResourceId;
+        [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 14; @position = 27; initialized = true; @symbol_vardef = [LauncherIcon,14,27,39]; @symbol_type<0> = [ResourceId,14,43,53]; ]
+        var LauncherIcon as ResourceId;
+    }
+    [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 17; @symbol_moduledef = [Fonts,17,11,16]; ]
+    module Fonts {
+        [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 17; ]
+        <init> {
+        }
+        [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 18; @position = 27; initialized = true; @symbol_vardef = [MonofontoLarge,18,27,41]; @symbol_type<0> = [ResourceId,18,45,55]; ]
+        var MonofontoLarge as ResourceId;
+    }
+    [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 21; @symbol_moduledef = [Layouts,21,11,18]; ]
+    module Layouts {
+        [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 21; ]
+        <init> {
+        }
+        [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 22; @symbol_functiondef = [WatchFace,22,17,26]; @symbol_param<0> = [dc,22,27,29]; @symbol_param<0>_type<0> = [Graphics,22,33,41]; @symbol_param<0>_type<1> = [Dc,22,42,44]; @symbol_return<0> = [Array,22,49,54]; @symbol_return<1> = [WatchUi,22,55,62]; @symbol_return<2> = [Drawable,22,63,71]; ]
+        function WatchFace(dc as Graphics.Dc) as Array<WatchUi.Drawable> {
+c__Users_vitor_Desktop_wppGarmin_WppGarminTest_bin_gen_006_B3869_00_source_Rez_mcgen_22_73_51_8_start:
+[ "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen" 23 12 ]
+            [ "c__Users_vitor_Desktop_wppGarmin_WppGarminTest_bin_gen_006_B3869_00_source_Rez_mcgen_22_73_51_8_start" "c__Users_vitor_Desktop_wppGarmin_WppGarminTest_bin_gen_006_B3869_00_source_Rez_mcgen_22_73_51_8_stop" ]
+            %local_Rez_Fonts_MonofontoLarge.1 = local;
+            symbol [ local_Rez_Fonts_MonofontoLarge %local_Rez_Fonts_MonofontoLarge.1 23 16 46 ];
+            symbol [ WatchUi %tmp.1 23 50 57 ];
+            %tmp.1 = getm $.Toybox.WatchUi;
+            symbol [ loadResource %tmp.2 23 58 70 ];
+            %tmp.2 = getv function %tmp.1 :loadResource;
+            symbol [ $ %tmp.3 23 71 72 ];
+            %tmp.3 = getm $;
+            symbol [ Rez %tmp.4 23 73 76 ];
+            %tmp.4 = getv %tmp.3 :Rez;
+            symbol [ Fonts %tmp.5 23 77 82 ];
+            %tmp.5 = getv %tmp.4 :Fonts;
+            symbol [ MonofontoLarge %tmp.6 23 83 97 ];
+            %tmp.6 = getv %tmp.5 :MonofontoLarge;
+            %tmp.7 = invoke %tmp.1 %tmp.2(%tmp.6);
+            %tmp.8 = as %tmp.7 WatchUi.FontResource;
+            symbol [ WatchUi %tmp.8 23 102 109 ];
+            symbol [ FontResource %tmp.8 23 110 122 ];
+            lputv %local_Rez_Fonts_MonofontoLarge.1 %tmp.8;
+            symbol [ local_Rez_Fonts_MonofontoLarge %local_Rez_Fonts_MonofontoLarge.1 23 16 46 ];
+[ "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen" 24 12 ]
+            [ "c__Users_vitor_Desktop_wppGarmin_WppGarminTest_bin_gen_006_B3869_00_source_Rez_mcgen_22_73_51_8_start" "c__Users_vitor_Desktop_wppGarmin_WppGarminTest_bin_gen_006_B3869_00_source_Rez_mcgen_22_73_51_8_stop" ]
+            %rez_cmp_local_custom_drawable_11939594661139614796.2 = local;
+            symbol [ rez_cmp_local_custom_drawable_11939594661139614796 %rez_cmp_local_custom_drawable_11939594661139614796.2 24 16 66 ];
+            symbol [ Background %tmp.12 24 73 83 ];
+            %tmp.12 = getv ? :Background;
+            %tmp.9 = newc %tmp.12 ();
+            lputv %rez_cmp_local_custom_drawable_11939594661139614796.2 %tmp.9;
+            symbol [ rez_cmp_local_custom_drawable_11939594661139614796 %rez_cmp_local_custom_drawable_11939594661139614796.2 24 16 66 ];
+[ "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen" 26 12 ]
+            [ "c__Users_vitor_Desktop_wppGarmin_WppGarminTest_bin_gen_006_B3869_00_source_Rez_mcgen_22_73_51_8_start" "c__Users_vitor_Desktop_wppGarmin_WppGarminTest_bin_gen_006_B3869_00_source_Rez_mcgen_22_73_51_8_stop" ]
+            %rez_cmp_local_text_LblLeft.3 = local;
+            symbol [ rez_cmp_local_text_LblLeft %rez_cmp_local_text_LblLeft.3 26 16 42 ];
+            symbol [ WatchUi %tmp.15 26 49 56 ];
+            %tmp.15 = getm $.Toybox.WatchUi;
+            symbol [ Text %tmp.16 26 57 61 ];
+            %tmp.16 = getv function ? %tmp.15 :Text;
+            %tmp.17 = newd 7;
+            %tmp.19 = const :identifier;
+            symbol [ identifier %tmp.19 26 64 74 const ];
+            %tmp.20 = "LblLeft";
+            %tmp.21 = dup %tmp.17;
+            %tmp.22 = aputv %tmp.21 %tmp.19 %tmp.20;
+            %tmp.24 = const :color;
+            symbol [ color %tmp.24 26 88 93 const ];
+            symbol [ Graphics %tmp.25 26 95 103 ];
+            %tmp.25 = getm $.Toybox.Graphics;
+            symbol [ COLOR_GREEN %tmp.26 26 104 115 ];
+            %tmp.26 = getv %tmp.25 :COLOR_GREEN;
+            %tmp.27 = dup %tmp.22;
+            %tmp.28 = aputv %tmp.27 %tmp.24 %tmp.26;
+            %tmp.30 = const :locX;
+            symbol [ locX %tmp.30 26 118 122 const ];
+            %tmp.31 = 50;
+            %tmp.32 = dup %tmp.28;
+            %tmp.33 = aputv %tmp.32 %tmp.30 %tmp.31;
+            %tmp.35 = const :locY;
+            symbol [ locY %tmp.35 26 129 133 const ];
+            %tmp.36 = 20;
+            %tmp.37 = dup %tmp.33;
+            %tmp.38 = aputv %tmp.37 %tmp.35 %tmp.36;
+            %tmp.40 = const :text;
+            symbol [ text %tmp.40 26 140 144 const ];
+            %tmp.41 = "PWR";
+            %tmp.42 = dup %tmp.38;
+            %tmp.43 = aputv %tmp.42 %tmp.40 %tmp.41;
+            %tmp.45 = const :justification;
+            symbol [ justification %tmp.45 26 154 167 const ];
+            symbol [ Graphics %tmp.46 26 169 177 ];
+            %tmp.46 = getm $.Toybox.Graphics;
+            symbol [ TEXT_JUSTIFY_CENTER %tmp.47 26 178 197 ];
+            %tmp.47 = getv %tmp.46 :TEXT_JUSTIFY_CENTER;
+            %tmp.48 = dup %tmp.43;
+            %tmp.49 = aputv %tmp.48 %tmp.45 %tmp.47;
+            %tmp.51 = const :font;
+            symbol [ font %tmp.51 26 200 204 const ];
+            symbol [ Graphics %tmp.52 26 206 214 ];
+            %tmp.52 = getm $.Toybox.Graphics;
+            symbol [ FONT_XTINY %tmp.53 26 215 225 ];
+            %tmp.53 = getv %tmp.52 :FONT_XTINY;
+            %tmp.54 = dup %tmp.49;
+            %tmp.55 = aputv %tmp.54 %tmp.51 %tmp.53;
+            %tmp.13 = newc %tmp.16 (%tmp.55);
+            lputv %rez_cmp_local_text_LblLeft.3 %tmp.13;
+            symbol [ rez_cmp_local_text_LblLeft %rez_cmp_local_text_LblLeft.3 26 16 42 ];
+[ "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen" 28 12 ]
+            [ "c__Users_vitor_Desktop_wppGarmin_WppGarminTest_bin_gen_006_B3869_00_source_Rez_mcgen_22_73_51_8_start" "c__Users_vitor_Desktop_wppGarmin_WppGarminTest_bin_gen_006_B3869_00_source_Rez_mcgen_22_73_51_8_stop" ]
+            %rez_cmp_local_text_ValLeft.4 = local;
+            symbol [ rez_cmp_local_text_ValLeft %rez_cmp_local_text_ValLeft.4 28 16 42 ];
+            symbol [ WatchUi %tmp.58 28 49 56 ];
+            %tmp.58 = getm $.Toybox.WatchUi;
+            symbol [ Text %tmp.59 28 57 61 ];
+            %tmp.59 = getv function ? %tmp.58 :Text;
+            %tmp.60 = newd 7;
+            %tmp.62 = const :identifier;
+            symbol [ identifier %tmp.62 28 64 74 const ];
+            %tmp.63 = "ValLeft";
+            %tmp.64 = dup %tmp.60;
+            %tmp.65 = aputv %tmp.64 %tmp.62 %tmp.63;
+            %tmp.67 = const :color;
+            symbol [ color %tmp.67 28 88 93 const ];
+            symbol [ Graphics %tmp.68 28 95 103 ];
+            %tmp.68 = getm $.Toybox.Graphics;
+            symbol [ COLOR_GREEN %tmp.69 28 104 115 ];
+            %tmp.69 = getv %tmp.68 :COLOR_GREEN;
+            %tmp.70 = dup %tmp.65;
+            %tmp.71 = aputv %tmp.70 %tmp.67 %tmp.69;
+            %tmp.73 = const :locX;
+            symbol [ locX %tmp.73 28 118 122 const ];
+            %tmp.74 = 50;
+            %tmp.75 = dup %tmp.71;
+            %tmp.76 = aputv %tmp.75 %tmp.73 %tmp.74;
+            %tmp.78 = const :locY;
+            symbol [ locY %tmp.78 28 129 133 const ];
+            %tmp.79 = 40;
+            %tmp.80 = dup %tmp.76;
+            %tmp.81 = aputv %tmp.80 %tmp.78 %tmp.79;
+            %tmp.83 = const :text;
+            symbol [ text %tmp.83 28 140 144 const ];
+            %tmp.84 = "--";
+            %tmp.85 = dup %tmp.81;
+            %tmp.86 = aputv %tmp.85 %tmp.83 %tmp.84;
+            %tmp.88 = const :justification;
+            symbol [ justification %tmp.88 28 153 166 const ];
+            symbol [ Graphics %tmp.89 28 168 176 ];
+            %tmp.89 = getm $.Toybox.Graphics;
+            symbol [ TEXT_JUSTIFY_CENTER %tmp.90 28 177 196 ];
+            %tmp.90 = getv %tmp.89 :TEXT_JUSTIFY_CENTER;
+            %tmp.91 = dup %tmp.86;
+            %tmp.92 = aputv %tmp.91 %tmp.88 %tmp.90;
+            %tmp.94 = const :font;
+            symbol [ font %tmp.94 28 199 203 const ];
+            symbol [ Graphics %tmp.95 28 205 213 ];
+            %tmp.95 = getm $.Toybox.Graphics;
+            symbol [ FONT_XTINY %tmp.96 28 214 224 ];
+            %tmp.96 = getv %tmp.95 :FONT_XTINY;
+            %tmp.97 = dup %tmp.92;
+            %tmp.98 = aputv %tmp.97 %tmp.94 %tmp.96;
+            %tmp.56 = newc %tmp.59 (%tmp.98);
+            lputv %rez_cmp_local_text_ValLeft.4 %tmp.56;
+            symbol [ rez_cmp_local_text_ValLeft %rez_cmp_local_text_ValLeft.4 28 16 42 ];
+[ "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen" 30 12 ]
+            [ "c__Users_vitor_Desktop_wppGarmin_WppGarminTest_bin_gen_006_B3869_00_source_Rez_mcgen_22_73_51_8_start" "c__Users_vitor_Desktop_wppGarmin_WppGarminTest_bin_gen_006_B3869_00_source_Rez_mcgen_22_73_51_8_stop" ]
+            %rez_cmp_local_text_LblCenter.5 = local;
+            symbol [ rez_cmp_local_text_LblCenter %rez_cmp_local_text_LblCenter.5 30 16 44 ];
+            symbol [ WatchUi %tmp.101 30 51 58 ];
+            %tmp.101 = getm $.Toybox.WatchUi;
+            symbol [ Text %tmp.102 30 59 63 ];
+            %tmp.102 = getv function ? %tmp.101 :Text;
+            %tmp.103 = newd 7;
+            %tmp.105 = const :identifier;
+            symbol [ identifier %tmp.105 30 66 76 const ];
+            %tmp.106 = "LblCenter";
+            %tmp.107 = dup %tmp.103;
+            %tmp.108 = aputv %tmp.107 %tmp.105 %tmp.106;
+            %tmp.110 = const :color;
+            symbol [ color %tmp.110 30 92 97 const ];
+            symbol [ Graphics %tmp.111 30 99 107 ];
+            %tmp.111 = getm $.Toybox.Graphics;
+            symbol [ COLOR_GREEN %tmp.112 30 108 119 ];
+            %tmp.112 = getv %tmp.111 :COLOR_GREEN;
+            %tmp.113 = dup %tmp.108;
+            %tmp.114 = aputv %tmp.113 %tmp.110 %tmp.112;
+            %tmp.116 = const :locX;
+            symbol [ locX %tmp.116 30 122 126 const ];
+            %tmp.117 = 104;
+            %tmp.118 = dup %tmp.114;
+            %tmp.119 = aputv %tmp.118 %tmp.116 %tmp.117;
+            %tmp.121 = const :locY;
+            symbol [ locY %tmp.121 30 134 138 const ];
+            %tmp.122 = 10;
+            %tmp.123 = dup %tmp.119;
+            %tmp.124 = aputv %tmp.123 %tmp.121 %tmp.122;
+            %tmp.126 = const :text;
+            symbol [ text %tmp.126 30 145 149 const ];
+            %tmp.127 = "STEPS";
+            %tmp.128 = dup %tmp.124;
+            %tmp.129 = aputv %tmp.128 %tmp.126 %tmp.127;
+            %tmp.131 = const :justification;
+            symbol [ justification %tmp.131 30 161 174 const ];
+            symbol [ Graphics %tmp.132 30 176 184 ];
+            %tmp.132 = getm $.Toybox.Graphics;
+            symbol [ TEXT_JUSTIFY_CENTER %tmp.133 30 185 204 ];
+            %tmp.133 = getv %tmp.132 :TEXT_JUSTIFY_CENTER;
+            %tmp.134 = dup %tmp.129;
+            %tmp.135 = aputv %tmp.134 %tmp.131 %tmp.133;
+            %tmp.137 = const :font;
+            symbol [ font %tmp.137 30 207 211 const ];
+            symbol [ Graphics %tmp.138 30 213 221 ];
+            %tmp.138 = getm $.Toybox.Graphics;
+            symbol [ FONT_XTINY %tmp.139 30 222 232 ];
+            %tmp.139 = getv %tmp.138 :FONT_XTINY;
+            %tmp.140 = dup %tmp.135;
+            %tmp.141 = aputv %tmp.140 %tmp.137 %tmp.139;
+            %tmp.99 = newc %tmp.102 (%tmp.141);
+            lputv %rez_cmp_local_text_LblCenter.5 %tmp.99;
+            symbol [ rez_cmp_local_text_LblCenter %rez_cmp_local_text_LblCenter.5 30 16 44 ];
+[ "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen" 32 12 ]
+            [ "c__Users_vitor_Desktop_wppGarmin_WppGarminTest_bin_gen_006_B3869_00_source_Rez_mcgen_22_73_51_8_start" "c__Users_vitor_Desktop_wppGarmin_WppGarminTest_bin_gen_006_B3869_00_source_Rez_mcgen_22_73_51_8_stop" ]
+            %rez_cmp_local_text_ValCenter.6 = local;
+            symbol [ rez_cmp_local_text_ValCenter %rez_cmp_local_text_ValCenter.6 32 16 44 ];
+            symbol [ WatchUi %tmp.144 32 51 58 ];
+            %tmp.144 = getm $.Toybox.WatchUi;
+            symbol [ Text %tmp.145 32 59 63 ];
+            %tmp.145 = getv function ? %tmp.144 :Text;
+            %tmp.146 = newd 7;
+            %tmp.148 = const :identifier;
+            symbol [ identifier %tmp.148 32 66 76 const ];
+            %tmp.149 = "ValCenter";
+            %tmp.150 = dup %tmp.146;
+            %tmp.151 = aputv %tmp.150 %tmp.148 %tmp.149;
+            %tmp.153 = const :color;
+            symbol [ color %tmp.153 32 92 97 const ];
+            symbol [ Graphics %tmp.154 32 99 107 ];
+            %tmp.154 = getm $.Toybox.Graphics;
+            symbol [ COLOR_GREEN %tmp.155 32 108 119 ];
+            %tmp.155 = getv %tmp.154 :COLOR_GREEN;
+            %tmp.156 = dup %tmp.151;
+            %tmp.157 = aputv %tmp.156 %tmp.153 %tmp.155;
+            %tmp.159 = const :locX;
+            symbol [ locX %tmp.159 32 122 126 const ];
+            %tmp.160 = 104;
+            %tmp.161 = dup %tmp.157;
+            %tmp.162 = aputv %tmp.161 %tmp.159 %tmp.160;
+            %tmp.164 = const :locY;
+            symbol [ locY %tmp.164 32 134 138 const ];
+            %tmp.165 = 30;
+            %tmp.166 = dup %tmp.162;
+            %tmp.167 = aputv %tmp.166 %tmp.164 %tmp.165;
+            %tmp.169 = const :text;
+            symbol [ text %tmp.169 32 145 149 const ];
+            %tmp.170 = "0";
+            %tmp.171 = dup %tmp.167;
+            %tmp.172 = aputv %tmp.171 %tmp.169 %tmp.170;
+            %tmp.174 = const :justification;
+            symbol [ justification %tmp.174 32 157 170 const ];
+            symbol [ Graphics %tmp.175 32 172 180 ];
+            %tmp.175 = getm $.Toybox.Graphics;
+            symbol [ TEXT_JUSTIFY_CENTER %tmp.176 32 181 200 ];
+            %tmp.176 = getv %tmp.175 :TEXT_JUSTIFY_CENTER;
+            %tmp.177 = dup %tmp.172;
+            %tmp.178 = aputv %tmp.177 %tmp.174 %tmp.176;
+            %tmp.180 = const :font;
+            symbol [ font %tmp.180 32 203 207 const ];
+            symbol [ Graphics %tmp.181 32 209 217 ];
+            %tmp.181 = getm $.Toybox.Graphics;
+            symbol [ FONT_XTINY %tmp.182 32 218 228 ];
+            %tmp.182 = getv %tmp.181 :FONT_XTINY;
+            %tmp.183 = dup %tmp.178;
+            %tmp.184 = aputv %tmp.183 %tmp.180 %tmp.182;
+            %tmp.142 = newc %tmp.145 (%tmp.184);
+            lputv %rez_cmp_local_text_ValCenter.6 %tmp.142;
+            symbol [ rez_cmp_local_text_ValCenter %rez_cmp_local_text_ValCenter.6 32 16 44 ];
+[ "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen" 34 12 ]
+            [ "c__Users_vitor_Desktop_wppGarmin_WppGarminTest_bin_gen_006_B3869_00_source_Rez_mcgen_22_73_51_8_start" "c__Users_vitor_Desktop_wppGarmin_WppGarminTest_bin_gen_006_B3869_00_source_Rez_mcgen_22_73_51_8_stop" ]
+            %rez_cmp_local_text_LblRight.7 = local;
+            symbol [ rez_cmp_local_text_LblRight %rez_cmp_local_text_LblRight.7 34 16 43 ];
+            symbol [ WatchUi %tmp.187 34 50 57 ];
+            %tmp.187 = getm $.Toybox.WatchUi;
+            symbol [ Text %tmp.188 34 58 62 ];
+            %tmp.188 = getv function ? %tmp.187 :Text;
+            %tmp.189 = newd 7;
+            %tmp.191 = const :identifier;
+            symbol [ identifier %tmp.191 34 65 75 const ];
+            %tmp.192 = "LblRight";
+            %tmp.193 = dup %tmp.189;
+            %tmp.194 = aputv %tmp.193 %tmp.191 %tmp.192;
+            %tmp.196 = const :color;
+            symbol [ color %tmp.196 34 90 95 const ];
+            symbol [ Graphics %tmp.197 34 97 105 ];
+            %tmp.197 = getm $.Toybox.Graphics;
+            symbol [ COLOR_GREEN %tmp.198 34 106 117 ];
+            %tmp.198 = getv %tmp.197 :COLOR_GREEN;
+            %tmp.199 = dup %tmp.194;
+            %tmp.200 = aputv %tmp.199 %tmp.196 %tmp.198;
+            %tmp.202 = const :locX;
+            symbol [ locX %tmp.202 34 120 124 const ];
+            %tmp.203 = 158;
+            %tmp.204 = dup %tmp.200;
+            %tmp.205 = aputv %tmp.204 %tmp.202 %tmp.203;
+            %tmp.207 = const :locY;
+            symbol [ locY %tmp.207 34 132 136 const ];
+            %tmp.208 = 20;
+            %tmp.209 = dup %tmp.205;
+            %tmp.210 = aputv %tmp.209 %tmp.207 %tmp.208;
+            %tmp.212 = const :text;
+            symbol [ text %tmp.212 34 143 147 const ];
+            %tmp.213 = "KCAL";
+            %tmp.214 = dup %tmp.210;
+            %tmp.215 = aputv %tmp.214 %tmp.212 %tmp.213;
+            %tmp.217 = const :justification;
+            symbol [ justification %tmp.217 34 158 171 const ];
+            symbol [ Graphics %tmp.218 34 173 181 ];
+            %tmp.218 = getm $.Toybox.Graphics;
+            symbol [ TEXT_JUSTIFY_CENTER %tmp.219 34 182 201 ];
+            %tmp.219 = getv %tmp.218 :TEXT_JUSTIFY_CENTER;
+            %tmp.220 = dup %tmp.215;
+            %tmp.221 = aputv %tmp.220 %tmp.217 %tmp.219;
+            %tmp.223 = const :font;
+            symbol [ font %tmp.223 34 204 208 const ];
+            symbol [ Graphics %tmp.224 34 210 218 ];
+            %tmp.224 = getm $.Toybox.Graphics;
+            symbol [ FONT_XTINY %tmp.225 34 219 229 ];
+            %tmp.225 = getv %tmp.224 :FONT_XTINY;
+            %tmp.226 = dup %tmp.221;
+            %tmp.227 = aputv %tmp.226 %tmp.223 %tmp.225;
+            %tmp.185 = newc %tmp.188 (%tmp.227);
+            lputv %rez_cmp_local_text_LblRight.7 %tmp.185;
+            symbol [ rez_cmp_local_text_LblRight %rez_cmp_local_text_LblRight.7 34 16 43 ];
+[ "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen" 36 12 ]
+            [ "c__Users_vitor_Desktop_wppGarmin_WppGarminTest_bin_gen_006_B3869_00_source_Rez_mcgen_22_73_51_8_start" "c__Users_vitor_Desktop_wppGarmin_WppGarminTest_bin_gen_006_B3869_00_source_Rez_mcgen_22_73_51_8_stop" ]
+            %rez_cmp_local_text_ValRight.8 = local;
+            symbol [ rez_cmp_local_text_ValRight %rez_cmp_local_text_ValRight.8 36 16 43 ];
+            symbol [ WatchUi %tmp.230 36 50 57 ];
+            %tmp.230 = getm $.Toybox.WatchUi;
+            symbol [ Text %tmp.231 36 58 62 ];
+            %tmp.231 = getv function ? %tmp.230 :Text;
+            %tmp.232 = newd 7;
+            %tmp.234 = const :identifier;
+            symbol [ identifier %tmp.234 36 65 75 const ];
+            %tmp.235 = "ValRight";
+            %tmp.236 = dup %tmp.232;
+            %tmp.237 = aputv %tmp.236 %tmp.234 %tmp.235;
+            %tmp.239 = const :color;
+            symbol [ color %tmp.239 36 90 95 const ];
+            symbol [ Graphics %tmp.240 36 97 105 ];
+            %tmp.240 = getm $.Toybox.Graphics;
+            symbol [ COLOR_GREEN %tmp.241 36 106 117 ];
+            %tmp.241 = getv %tmp.240 :COLOR_GREEN;
+            %tmp.242 = dup %tmp.237;
+            %tmp.243 = aputv %tmp.242 %tmp.239 %tmp.241;
+            %tmp.245 = const :locX;
+            symbol [ locX %tmp.245 36 120 124 const ];
+            %tmp.246 = 158;
+            %tmp.247 = dup %tmp.243;
+            %tmp.248 = aputv %tmp.247 %tmp.245 %tmp.246;
+            %tmp.250 = const :locY;
+            symbol [ locY %tmp.250 36 132 136 const ];
+            %tmp.251 = 40;
+            %tmp.252 = dup %tmp.248;
+            %tmp.253 = aputv %tmp.252 %tmp.250 %tmp.251;
+            %tmp.255 = const :text;
+            symbol [ text %tmp.255 36 143 147 const ];
+            %tmp.256 = "--";
+            %tmp.257 = dup %tmp.253;
+            %tmp.258 = aputv %tmp.257 %tmp.255 %tmp.256;
+            %tmp.260 = const :justification;
+            symbol [ justification %tmp.260 36 156 169 const ];
+            symbol [ Graphics %tmp.261 36 171 179 ];
+            %tmp.261 = getm $.Toybox.Graphics;
+            symbol [ TEXT_JUSTIFY_CENTER %tmp.262 36 180 199 ];
+            %tmp.262 = getv %tmp.261 :TEXT_JUSTIFY_CENTER;
+            %tmp.263 = dup %tmp.258;
+            %tmp.264 = aputv %tmp.263 %tmp.260 %tmp.262;
+            %tmp.266 = const :font;
+            symbol [ font %tmp.266 36 202 206 const ];
+            symbol [ Graphics %tmp.267 36 208 216 ];
+            %tmp.267 = getm $.Toybox.Graphics;
+            symbol [ FONT_XTINY %tmp.268 36 217 227 ];
+            %tmp.268 = getv %tmp.267 :FONT_XTINY;
+            %tmp.269 = dup %tmp.264;
+            %tmp.270 = aputv %tmp.269 %tmp.266 %tmp.268;
+            %tmp.228 = newc %tmp.231 (%tmp.270);
+            lputv %rez_cmp_local_text_ValRight.8 %tmp.228;
+            symbol [ rez_cmp_local_text_ValRight %rez_cmp_local_text_ValRight.8 36 16 43 ];
+[ "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen" 38 12 ]
+            [ "c__Users_vitor_Desktop_wppGarmin_WppGarminTest_bin_gen_006_B3869_00_source_Rez_mcgen_22_73_51_8_start" "c__Users_vitor_Desktop_wppGarmin_WppGarminTest_bin_gen_006_B3869_00_source_Rez_mcgen_22_73_51_8_stop" ]
+            %rez_cmp_local_text_ValTemp.9 = local;
+            symbol [ rez_cmp_local_text_ValTemp %rez_cmp_local_text_ValTemp.9 38 16 42 ];
+            symbol [ WatchUi %tmp.273 38 49 56 ];
+            %tmp.273 = getm $.Toybox.WatchUi;
+            symbol [ Text %tmp.274 38 57 61 ];
+            %tmp.274 = getv function ? %tmp.273 :Text;
+            %tmp.275 = newd 7;
+            %tmp.277 = const :identifier;
+            symbol [ identifier %tmp.277 38 64 74 const ];
+            %tmp.278 = "ValTemp";
+            %tmp.279 = dup %tmp.275;
+            %tmp.280 = aputv %tmp.279 %tmp.277 %tmp.278;
+            %tmp.282 = const :color;
+            symbol [ color %tmp.282 38 88 93 const ];
+            symbol [ Graphics %tmp.283 38 95 103 ];
+            %tmp.283 = getm $.Toybox.Graphics;
+            symbol [ COLOR_GREEN %tmp.284 38 104 115 ];
+            %tmp.284 = getv %tmp.283 :COLOR_GREEN;
+            %tmp.285 = dup %tmp.280;
+            %tmp.286 = aputv %tmp.285 %tmp.282 %tmp.284;
+            %tmp.288 = const :locX;
+            symbol [ locX %tmp.288 38 118 122 const ];
+            %tmp.289 = 25;
+            %tmp.290 = dup %tmp.286;
+            %tmp.291 = aputv %tmp.290 %tmp.288 %tmp.289;
+            %tmp.293 = const :locY;
+            symbol [ locY %tmp.293 38 129 133 const ];
+            %tmp.294 = 85;
+            %tmp.295 = dup %tmp.291;
+            %tmp.296 = aputv %tmp.295 %tmp.293 %tmp.294;
+            %tmp.298 = const :text;
+            symbol [ text %tmp.298 38 140 144 const ];
+            %tmp.299 = "--";
+            %tmp.300 = dup %tmp.296;
+            %tmp.301 = aputv %tmp.300 %tmp.298 %tmp.299;
+            %tmp.303 = const :justification;
+            symbol [ justification %tmp.303 38 153 166 const ];
+            symbol [ Graphics %tmp.304 38 168 176 ];
+            %tmp.304 = getm $.Toybox.Graphics;
+            symbol [ TEXT_JUSTIFY_CENTER %tmp.305 38 177 196 ];
+            %tmp.305 = getv %tmp.304 :TEXT_JUSTIFY_CENTER;
+            %tmp.306 = dup %tmp.301;
+            %tmp.307 = aputv %tmp.306 %tmp.303 %tmp.305;
+            %tmp.309 = const :font;
+            symbol [ font %tmp.309 38 199 203 const ];
+            symbol [ Graphics %tmp.310 38 205 213 ];
+            %tmp.310 = getm $.Toybox.Graphics;
+            symbol [ FONT_TINY %tmp.311 38 214 223 ];
+            %tmp.311 = getv %tmp.310 :FONT_TINY;
+            %tmp.312 = dup %tmp.307;
+            %tmp.313 = aputv %tmp.312 %tmp.309 %tmp.311;
+            %tmp.271 = newc %tmp.274 (%tmp.313);
+            lputv %rez_cmp_local_text_ValTemp.9 %tmp.271;
+            symbol [ rez_cmp_local_text_ValTemp %rez_cmp_local_text_ValTemp.9 38 16 42 ];
+[ "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen" 40 12 ]
+            [ "c__Users_vitor_Desktop_wppGarmin_WppGarminTest_bin_gen_006_B3869_00_source_Rez_mcgen_22_73_51_8_start" "c__Users_vitor_Desktop_wppGarmin_WppGarminTest_bin_gen_006_B3869_00_source_Rez_mcgen_22_73_51_8_stop" ]
+            %rez_cmp_local_text_ValDate.10 = local;
+            symbol [ rez_cmp_local_text_ValDate %rez_cmp_local_text_ValDate.10 40 16 42 ];
+            symbol [ WatchUi %tmp.316 40 49 56 ];
+            %tmp.316 = getm $.Toybox.WatchUi;
+            symbol [ Text %tmp.317 40 57 61 ];
+            %tmp.317 = getv function ? %tmp.316 :Text;
+            %tmp.318 = newd 7;
+            %tmp.320 = const :identifier;
+            symbol [ identifier %tmp.320 40 64 74 const ];
+            %tmp.321 = "ValDate";
+            %tmp.322 = dup %tmp.318;
+            %tmp.323 = aputv %tmp.322 %tmp.320 %tmp.321;
+            %tmp.325 = const :color;
+            symbol [ color %tmp.325 40 88 93 const ];
+            symbol [ Graphics %tmp.326 40 95 103 ];
+            %tmp.326 = getm $.Toybox.Graphics;
+            symbol [ COLOR_GREEN %tmp.327 40 104 115 ];
+            %tmp.327 = getv %tmp.326 :COLOR_GREEN;
+            %tmp.328 = dup %tmp.323;
+            %tmp.329 = aputv %tmp.328 %tmp.325 %tmp.327;
+            %tmp.331 = const :locX;
+            symbol [ locX %tmp.331 40 118 122 const ];
+            %tmp.332 = 30;
+            %tmp.333 = dup %tmp.329;
+            %tmp.334 = aputv %tmp.333 %tmp.331 %tmp.332;
+            %tmp.336 = const :locY;
+            symbol [ locY %tmp.336 40 129 133 const ];
+            %tmp.337 = 120;
+            %tmp.338 = dup %tmp.334;
+            %tmp.339 = aputv %tmp.338 %tmp.336 %tmp.337;
+            %tmp.341 = const :text;
+            symbol [ text %tmp.341 40 141 145 const ];
+            %tmp.342 = "--";
+            %tmp.343 = dup %tmp.339;
+            %tmp.344 = aputv %tmp.343 %tmp.341 %tmp.342;
+            %tmp.346 = const :justification;
+            symbol [ justification %tmp.346 40 154 167 const ];
+            symbol [ Graphics %tmp.347 40 169 177 ];
+            %tmp.347 = getm $.Toybox.Graphics;
+            symbol [ TEXT_JUSTIFY_CENTER %tmp.348 40 178 197 ];
+            %tmp.348 = getv %tmp.347 :TEXT_JUSTIFY_CENTER;
+            %tmp.349 = dup %tmp.344;
+            %tmp.350 = aputv %tmp.349 %tmp.346 %tmp.348;
+            %tmp.352 = const :font;
+            symbol [ font %tmp.352 40 200 204 const ];
+            symbol [ Graphics %tmp.353 40 206 214 ];
+            %tmp.353 = getm $.Toybox.Graphics;
+            symbol [ FONT_XTINY %tmp.354 40 215 225 ];
+            %tmp.354 = getv %tmp.353 :FONT_XTINY;
+            %tmp.355 = dup %tmp.350;
+            %tmp.356 = aputv %tmp.355 %tmp.352 %tmp.354;
+            %tmp.314 = newc %tmp.317 (%tmp.356);
+            lputv %rez_cmp_local_text_ValDate.10 %tmp.314;
+            symbol [ rez_cmp_local_text_ValDate %rez_cmp_local_text_ValDate.10 40 16 42 ];
+[ "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen" 42 12 ]
+            [ "c__Users_vitor_Desktop_wppGarmin_WppGarminTest_bin_gen_006_B3869_00_source_Rez_mcgen_22_73_51_8_start" "c__Users_vitor_Desktop_wppGarmin_WppGarminTest_bin_gen_006_B3869_00_source_Rez_mcgen_22_73_51_8_stop" ]
+            %rez_cmp_local_text_HoursLabel.11 = local;
+            symbol [ rez_cmp_local_text_HoursLabel %rez_cmp_local_text_HoursLabel.11 42 16 45 ];
+            symbol [ WatchUi %tmp.359 42 52 59 ];
+            %tmp.359 = getm $.Toybox.WatchUi;
+            symbol [ Text %tmp.360 42 60 64 ];
+            %tmp.360 = getv function ? %tmp.359 :Text;
+            %tmp.361 = newd 7;
+            %tmp.363 = const :identifier;
+            symbol [ identifier %tmp.363 42 67 77 const ];
+            %tmp.364 = "HoursLabel";
+            %tmp.365 = dup %tmp.361;
+            %tmp.366 = aputv %tmp.365 %tmp.363 %tmp.364;
+            %tmp.368 = const :color;
+            symbol [ color %tmp.368 42 94 99 const ];
+            symbol [ Graphics %tmp.369 42 101 109 ];
+            %tmp.369 = getm $.Toybox.Graphics;
+            symbol [ COLOR_GREEN %tmp.370 42 110 121 ];
+            %tmp.370 = getv %tmp.369 :COLOR_GREEN;
+            %tmp.371 = dup %tmp.366;
+            %tmp.372 = aputv %tmp.371 %tmp.368 %tmp.370;
+            %tmp.374 = const :locX;
+            symbol [ locX %tmp.374 42 124 128 const ];
+            %tmp.375 = 115;
+            %tmp.376 = dup %tmp.372;
+            %tmp.377 = aputv %tmp.376 %tmp.374 %tmp.375;
+            %tmp.379 = const :locY;
+            symbol [ locY %tmp.379 42 136 140 const ];
+            %tmp.380 = 65;
+            %tmp.381 = dup %tmp.377;
+            %tmp.382 = aputv %tmp.381 %tmp.379 %tmp.380;
+            %tmp.384 = const :text;
+            symbol [ text %tmp.384 42 147 151 const ];
+            %tmp.385 = "22";
+            %tmp.386 = dup %tmp.382;
+            %tmp.387 = aputv %tmp.386 %tmp.384 %tmp.385;
+            %tmp.389 = const :justification;
+            symbol [ justification %tmp.389 42 160 173 const ];
+            symbol [ Graphics %tmp.390 42 175 183 ];
+            %tmp.390 = getm $.Toybox.Graphics;
+            symbol [ TEXT_JUSTIFY_RIGHT %tmp.391 42 184 202 ];
+            %tmp.391 = getv %tmp.390 :TEXT_JUSTIFY_RIGHT;
+            %tmp.392 = dup %tmp.387;
+            %tmp.393 = aputv %tmp.392 %tmp.389 %tmp.391;
+            %tmp.395 = const :font;
+            symbol [ font %tmp.395 42 205 209 const ];
+            %tmp.396 = lgetv %local_Rez_Fonts_MonofontoLarge.1;
+            symbol [ local_Rez_Fonts_MonofontoLarge %tmp.396 42 211 241 ];
+            %tmp.397 = dup %tmp.393;
+            %tmp.398 = aputv %tmp.397 %tmp.395 %tmp.396;
+            %tmp.357 = newc %tmp.360 (%tmp.398);
+            lputv %rez_cmp_local_text_HoursLabel.11 %tmp.357;
+            symbol [ rez_cmp_local_text_HoursLabel %rez_cmp_local_text_HoursLabel.11 42 16 45 ];
+[ "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen" 44 12 ]
+            [ "c__Users_vitor_Desktop_wppGarmin_WppGarminTest_bin_gen_006_B3869_00_source_Rez_mcgen_22_73_51_8_start" "c__Users_vitor_Desktop_wppGarmin_WppGarminTest_bin_gen_006_B3869_00_source_Rez_mcgen_22_73_51_8_stop" ]
+            %rez_cmp_local_text_MinutesLabel.12 = local;
+            symbol [ rez_cmp_local_text_MinutesLabel %rez_cmp_local_text_MinutesLabel.12 44 16 47 ];
+            symbol [ WatchUi %tmp.401 44 54 61 ];
+            %tmp.401 = getm $.Toybox.WatchUi;
+            symbol [ Text %tmp.402 44 62 66 ];
+            %tmp.402 = getv function ? %tmp.401 :Text;
+            %tmp.403 = newd 7;
+            %tmp.405 = const :identifier;
+            symbol [ identifier %tmp.405 44 69 79 const ];
+            %tmp.406 = "MinutesLabel";
+            %tmp.407 = dup %tmp.403;
+            %tmp.408 = aputv %tmp.407 %tmp.405 %tmp.406;
+            %tmp.410 = const :color;
+            symbol [ color %tmp.410 44 98 103 const ];
+            symbol [ Graphics %tmp.411 44 105 113 ];
+            %tmp.411 = getm $.Toybox.Graphics;
+            symbol [ COLOR_GREEN %tmp.412 44 114 125 ];
+            %tmp.412 = getv %tmp.411 :COLOR_GREEN;
+            %tmp.413 = dup %tmp.408;
+            %tmp.414 = aputv %tmp.413 %tmp.410 %tmp.412;
+            %tmp.416 = const :locX;
+            symbol [ locX %tmp.416 44 128 132 const ];
+            %tmp.417 = 115;
+            %tmp.418 = dup %tmp.414;
+            %tmp.419 = aputv %tmp.418 %tmp.416 %tmp.417;
+            %tmp.421 = const :locY;
+            symbol [ locY %tmp.421 44 140 144 const ];
+            %tmp.422 = 115;
+            %tmp.423 = dup %tmp.419;
+            %tmp.424 = aputv %tmp.423 %tmp.421 %tmp.422;
+            %tmp.426 = const :text;
+            symbol [ text %tmp.426 44 152 156 const ];
+            %tmp.427 = "08";
+            %tmp.428 = dup %tmp.424;
+            %tmp.429 = aputv %tmp.428 %tmp.426 %tmp.427;
+            %tmp.431 = const :justification;
+            symbol [ justification %tmp.431 44 165 178 const ];
+            symbol [ Graphics %tmp.432 44 180 188 ];
+            %tmp.432 = getm $.Toybox.Graphics;
+            symbol [ TEXT_JUSTIFY_RIGHT %tmp.433 44 189 207 ];
+            %tmp.433 = getv %tmp.432 :TEXT_JUSTIFY_RIGHT;
+            %tmp.434 = dup %tmp.429;
+            %tmp.435 = aputv %tmp.434 %tmp.431 %tmp.433;
+            %tmp.437 = const :font;
+            symbol [ font %tmp.437 44 210 214 const ];
+            %tmp.438 = lgetv %local_Rez_Fonts_MonofontoLarge.1;
+            symbol [ local_Rez_Fonts_MonofontoLarge %tmp.438 44 216 246 ];
+            %tmp.439 = dup %tmp.435;
+            %tmp.440 = aputv %tmp.439 %tmp.437 %tmp.438;
+            %tmp.399 = newc %tmp.402 (%tmp.440);
+            lputv %rez_cmp_local_text_MinutesLabel.12 %tmp.399;
+            symbol [ rez_cmp_local_text_MinutesLabel %rez_cmp_local_text_MinutesLabel.12 44 16 47 ];
+[ "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen" 46 12 ]
+            [ "c__Users_vitor_Desktop_wppGarmin_WppGarminTest_bin_gen_006_B3869_00_source_Rez_mcgen_22_73_51_8_start" "c__Users_vitor_Desktop_wppGarmin_WppGarminTest_bin_gen_006_B3869_00_source_Rez_mcgen_22_73_51_8_stop" ]
+            %rez_cmp_local_custom_drawable_VaultBoyDrawable.13 = local;
+            symbol [ rez_cmp_local_custom_drawable_VaultBoyDrawable %rez_cmp_local_custom_drawable_VaultBoyDrawable.13 46 16 62 ];
+            symbol [ BitmapIconDrawable %tmp.444 46 69 87 ];
+            %tmp.444 = getv ? :BitmapIconDrawable;
+            %tmp.445 = newd 3;
+            %tmp.447 = const :identifier;
+            symbol [ identifier %tmp.447 46 90 100 const ];
+            %tmp.448 = "VaultBoyDrawable";
+            %tmp.449 = dup %tmp.445;
+            %tmp.450 = aputv %tmp.449 %tmp.447 %tmp.448;
+            %tmp.452 = const :x;
+            symbol [ x %tmp.452 46 123 124 const ];
+            %tmp.453 = 110;
+            %tmp.454 = dup %tmp.450;
+            %tmp.455 = aputv %tmp.454 %tmp.452 %tmp.453;
+            %tmp.457 = const :y;
+            symbol [ y %tmp.457 46 132 133 const ];
+            %tmp.458 = 60;
+            %tmp.459 = dup %tmp.455;
+            %tmp.460 = aputv %tmp.459 %tmp.457 %tmp.458;
+            %tmp.441 = newc %tmp.444 (%tmp.460);
+            lputv %rez_cmp_local_custom_drawable_VaultBoyDrawable.13 %tmp.441;
+            symbol [ rez_cmp_local_custom_drawable_VaultBoyDrawable %rez_cmp_local_custom_drawable_VaultBoyDrawable.13 46 16 62 ];
+[ "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen" 48 12 ]
+            [ "c__Users_vitor_Desktop_wppGarmin_WppGarminTest_bin_gen_006_B3869_00_source_Rez_mcgen_22_73_51_8_start" "c__Users_vitor_Desktop_wppGarmin_WppGarminTest_bin_gen_006_B3869_00_source_Rez_mcgen_22_73_51_8_stop" ]
+            %rez_cmp_local_text_HeartRateLabel.14 = local;
+            symbol [ rez_cmp_local_text_HeartRateLabel %rez_cmp_local_text_HeartRateLabel.14 48 16 49 ];
+            symbol [ WatchUi %tmp.463 48 56 63 ];
+            %tmp.463 = getm $.Toybox.WatchUi;
+            symbol [ Text %tmp.464 48 64 68 ];
+            %tmp.464 = getv function ? %tmp.463 :Text;
+            %tmp.465 = newd 7;
+            %tmp.467 = const :identifier;
+            symbol [ identifier %tmp.467 48 71 81 const ];
+            %tmp.468 = "HeartRateLabel";
+            %tmp.469 = dup %tmp.465;
+            %tmp.470 = aputv %tmp.469 %tmp.467 %tmp.468;
+            %tmp.472 = const :color;
+            symbol [ color %tmp.472 48 102 107 const ];
+            symbol [ Graphics %tmp.473 48 109 117 ];
+            %tmp.473 = getm $.Toybox.Graphics;
+            symbol [ COLOR_GREEN %tmp.474 48 118 129 ];
+            %tmp.474 = getv %tmp.473 :COLOR_GREEN;
+            %tmp.475 = dup %tmp.470;
+            %tmp.476 = aputv %tmp.475 %tmp.472 %tmp.474;
+            %tmp.478 = const :locX;
+            symbol [ locX %tmp.478 48 132 136 const ];
+            %tmp.479 = lgetv %dc;
+            symbol [ dc %tmp.479 48 139 141 ];
+            symbol [ getWidth %tmp.480 48 142 150 ];
+            %tmp.480 = getv function %tmp.479 :getWidth;
+            %tmp.481 = invoke %tmp.479 %tmp.480();
+            %tmp.482 = 0.5;
+            %tmp.483 = mul %tmp.481 %tmp.482;
+            %tmp.484 = dup %tmp.476;
+            %tmp.485 = aputv %tmp.484 %tmp.478 %tmp.483;
+            %tmp.487 = const :locY;
+            symbol [ locY %tmp.487 48 162 166 const ];
+            %tmp.488 = 174;
+            %tmp.489 = dup %tmp.485;
+            %tmp.490 = aputv %tmp.489 %tmp.487 %tmp.488;
+            %tmp.492 = const :text;
+            symbol [ text %tmp.492 48 174 178 const ];
+            %tmp.493 = "HP --/--";
+            %tmp.494 = dup %tmp.490;
+            %tmp.495 = aputv %tmp.494 %tmp.492 %tmp.493;
+            %tmp.497 = const :justification;
+            symbol [ justification %tmp.497 48 193 206 const ];
+            symbol [ Graphics %tmp.498 48 208 216 ];
+            %tmp.498 = getm $.Toybox.Graphics;
+            symbol [ TEXT_JUSTIFY_CENTER %tmp.499 48 217 236 ];
+            %tmp.499 = getv %tmp.498 :TEXT_JUSTIFY_CENTER;
+            %tmp.500 = dup %tmp.495;
+            %tmp.501 = aputv %tmp.500 %tmp.497 %tmp.499;
+            %tmp.503 = const :font;
+            symbol [ font %tmp.503 48 239 243 const ];
+            symbol [ Graphics %tmp.504 48 245 253 ];
+            %tmp.504 = getm $.Toybox.Graphics;
+            symbol [ FONT_TINY %tmp.505 48 254 263 ];
+            %tmp.505 = getv %tmp.504 :FONT_TINY;
+            %tmp.506 = dup %tmp.501;
+            %tmp.507 = aputv %tmp.506 %tmp.503 %tmp.505;
+            %tmp.461 = newc %tmp.464 (%tmp.507);
+            lputv %rez_cmp_local_text_HeartRateLabel.14 %tmp.461;
+            symbol [ rez_cmp_local_text_HeartRateLabel %rez_cmp_local_text_HeartRateLabel.14 48 16 49 ];
+[ "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen" 50 12 ]
+            %tmp.508 = newa 13 Array<WatchUi.Drawable>;
+            symbol [ Array %tmp.508 50 452 457 ];
+            symbol [ WatchUi %tmp.508 50 458 465 ];
+            symbol [ Drawable %tmp.508 50 466 474 ];
+            %tmp.509 = lgetv %rez_cmp_local_custom_drawable_11939594661139614796.2;
+            symbol [ rez_cmp_local_custom_drawable_11939594661139614796 %tmp.509 50 20 70 ];
+            %tmp.510 = dup %tmp.508;
+            %tmp.511 = aputv %tmp.510 0 %tmp.509;
+            %tmp.512 = lgetv %rez_cmp_local_text_LblLeft.3;
+            symbol [ rez_cmp_local_text_LblLeft %tmp.512 50 72 98 ];
+            %tmp.513 = dup %tmp.511;
+            %tmp.514 = aputv %tmp.513 1 %tmp.512;
+            %tmp.515 = lgetv %rez_cmp_local_text_ValLeft.4;
+            symbol [ rez_cmp_local_text_ValLeft %tmp.515 50 100 126 ];
+            %tmp.516 = dup %tmp.514;
+            %tmp.517 = aputv %tmp.516 2 %tmp.515;
+            %tmp.518 = lgetv %rez_cmp_local_text_LblCenter.5;
+            symbol [ rez_cmp_local_text_LblCenter %tmp.518 50 128 156 ];
+            %tmp.519 = dup %tmp.517;
+            %tmp.520 = aputv %tmp.519 3 %tmp.518;
+            %tmp.521 = lgetv %rez_cmp_local_text_ValCenter.6;
+            symbol [ rez_cmp_local_text_ValCenter %tmp.521 50 158 186 ];
+            %tmp.522 = dup %tmp.520;
+            %tmp.523 = aputv %tmp.522 4 %tmp.521;
+            %tmp.524 = lgetv %rez_cmp_local_text_LblRight.7;
+            symbol [ rez_cmp_local_text_LblRight %tmp.524 50 188 215 ];
+            %tmp.525 = dup %tmp.523;
+            %tmp.526 = aputv %tmp.525 5 %tmp.524;
+            %tmp.527 = lgetv %rez_cmp_local_text_ValRight.8;
+            symbol [ rez_cmp_local_text_ValRight %tmp.527 50 217 244 ];
+            %tmp.528 = dup %tmp.526;
+            %tmp.529 = aputv %tmp.528 6 %tmp.527;
+            %tmp.530 = lgetv %rez_cmp_local_text_ValTemp.9;
+            symbol [ rez_cmp_local_text_ValTemp %tmp.530 50 246 272 ];
+            %tmp.531 = dup %tmp.529;
+            %tmp.532 = aputv %tmp.531 7 %tmp.530;
+            %tmp.533 = lgetv %rez_cmp_local_text_ValDate.10;
+            symbol [ rez_cmp_local_text_ValDate %tmp.533 50 274 300 ];
+            %tmp.534 = dup %tmp.532;
+            %tmp.535 = aputv %tmp.534 8 %tmp.533;
+            %tmp.536 = lgetv %rez_cmp_local_text_HoursLabel.11;
+            symbol [ rez_cmp_local_text_HoursLabel %tmp.536 50 302 331 ];
+            %tmp.537 = dup %tmp.535;
+            %tmp.538 = aputv %tmp.537 9 %tmp.536;
+            %tmp.539 = lgetv %rez_cmp_local_text_MinutesLabel.12;
+            symbol [ rez_cmp_local_text_MinutesLabel %tmp.539 50 333 364 ];
+            %tmp.540 = dup %tmp.538;
+            %tmp.541 = aputv %tmp.540 10 %tmp.539;
+            %tmp.542 = lgetv %rez_cmp_local_custom_drawable_VaultBoyDrawable.13;
+            symbol [ rez_cmp_local_custom_drawable_VaultBoyDrawable %tmp.542 50 366 412 ];
+            %tmp.543 = dup %tmp.541;
+            %tmp.544 = aputv %tmp.543 11 %tmp.542;
+            %tmp.545 = lgetv %rez_cmp_local_text_HeartRateLabel.14;
+            symbol [ rez_cmp_local_text_HeartRateLabel %tmp.545 50 414 447 ];
+            %tmp.546 = dup %tmp.544;
+            %tmp.547 = aputv %tmp.546 12 %tmp.545;
+            ret %tmp.547;
+c__Users_vitor_Desktop_wppGarmin_WppGarminTest_bin_gen_006_B3869_00_source_Rez_mcgen_22_73_51_8_stop:
+        }
+    }
+    [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 54; @symbol_moduledef = [Strings,54,11,18]; ]
+    module Strings {
+        [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 54; ]
+        <init> {
+        }
+        [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 55; @position = 27; initialized = true; @symbol_vardef = [ColorLightGray,55,27,41]; @symbol_type<0> = [ResourceId,55,45,55]; ]
+        var ColorLightGray as ResourceId;
+        [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 56; @position = 27; initialized = true; @symbol_vardef = [ColorBlue,56,27,36]; @symbol_type<0> = [ResourceId,56,40,50]; ]
+        var ColorBlue as ResourceId;
+        [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 57; @position = 27; initialized = true; @symbol_vardef = [ColorRed,57,27,35]; @symbol_type<0> = [ResourceId,57,39,49]; ]
+        var ColorRed as ResourceId;
+        [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 58; @position = 27; initialized = true; @symbol_vardef = [ForegroundColorTitle,58,27,47]; @symbol_type<0> = [ResourceId,58,51,61]; ]
+        var ForegroundColorTitle as ResourceId;
+        [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 59; @position = 27; initialized = true; @symbol_vardef = [BackgroundColorTitle,59,27,47]; @symbol_type<0> = [ResourceId,59,51,61]; ]
+        var BackgroundColorTitle as ResourceId;
+        [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 60; @position = 27; initialized = true; @symbol_vardef = [ColorDarkGray,60,27,40]; @symbol_type<0> = [ResourceId,60,44,54]; ]
+        var ColorDarkGray as ResourceId;
+        [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 61; @position = 27; initialized = true; @symbol_vardef = [MilitaryFormatTitle,61,27,46]; @symbol_type<0> = [ResourceId,61,50,60]; ]
+        var MilitaryFormatTitle as ResourceId;
+        [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 62; @position = 27; initialized = true; @symbol_vardef = [ColorBlack,62,27,37]; @symbol_type<0> = [ResourceId,62,41,51]; ]
+        var ColorBlack as ResourceId;
+        [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 63; @position = 27; initialized = true; @symbol_vardef = [ColorWhite,63,27,37]; @symbol_type<0> = [ResourceId,63,41,51]; ]
+        var ColorWhite as ResourceId;
+        [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 64; @position = 27; initialized = true; @symbol_vardef = [AppName,64,27,34]; @symbol_type<0> = [ResourceId,64,38,48]; ]
+        var AppName as ResourceId;
+    }
+    [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 67; @symbol_moduledef = [Styles,67,11,17]; ]
+    module Styles {
+        [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 67; ]
+        <init> {
+        }
+        [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 68; @symbol_moduledef = [prompt_font_enhanced_readability__body_with_title,68,15,64]; ]
+        module prompt_font_enhanced_readability__body_with_title {
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 68; ]
+            <init> {
+            }
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 69; @position = 18; @symbol_constdef = [exclude,69,18,25]; @symbol_type<0> = [Boolean,69,29,36]; ]
+            const exclude as Boolean = true;
+        }
+        [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 72; @symbol_moduledef = [system_size__menu_header,72,15,39]; ]
+        module system_size__menu_header {
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 72; ]
+            <init> {
+            }
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 73; @position = 18; @symbol_constdef = [width,73,18,23]; @symbol_type<0> = [Number,73,27,33]; ]
+            const width as Number = 208;
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 74; @position = 18; @symbol_constdef = [height,74,18,24]; @symbol_type<0> = [Number,74,28,34]; ]
+            const height as Number = 65;
+        }
+        [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 77; @symbol_moduledef = [system_loc__hint_button_left_bottom,77,15,50]; ]
+        module system_loc__hint_button_left_bottom {
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 77; ]
+            <init> {
+            }
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 78; @position = 18; @symbol_constdef = [x,78,18,19]; @symbol_type<0> = [Number,78,23,29]; ]
+            const x as Number = 11;
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 79; @position = 18; @symbol_constdef = [y,79,18,19]; @symbol_type<0> = [Number,79,23,29]; ]
+            const y as Number = 138;
+        }
+        [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 82; @symbol_moduledef = [prompt_font_enhanced_readability__body_no_title,82,15,62]; ]
+        module prompt_font_enhanced_readability__body_no_title {
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 82; ]
+            <init> {
+            }
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 83; @position = 18; @symbol_constdef = [exclude,83,18,25]; @symbol_type<0> = [Boolean,83,29,36]; ]
+            const exclude as Boolean = true;
+        }
+        [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 86; @symbol_moduledef = [prompt_loc__body_no_title,86,15,40]; ]
+        module prompt_loc__body_no_title {
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 86; ]
+            <init> {
+            }
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 87; @position = 18; @symbol_constdef = [x,87,18,19]; @symbol_type<0> = [Number,87,23,29]; ]
+            const x as Number = 21;
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 88; @position = 18; @symbol_constdef = [y,88,18,19]; @symbol_type<0> = [Number,88,23,29]; ]
+            const y as Number = 21;
+        }
+        [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 91; @symbol_moduledef = [system_icon_dark__about,91,15,38]; ]
+        module system_icon_dark__about {
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 91; ]
+            <init> {
+            }
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 92; @position = 18; @symbol_constdef = [filename,92,18,26]; @symbol_type<0> = [String,92,30,36]; ]
+            const filename as String = "C:\\Users\\vitor\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\fr55\\system_icon_dark__about.svg";
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 93; @position = 18; @symbol_constdef = [compress,93,18,26]; @symbol_type<0> = [String,93,30,36]; ]
+            const compress as String = "true";
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 94; @position = 18; @symbol_constdef = [dithering,94,18,27]; @symbol_type<0> = [String,94,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 95; @position = 18; @symbol_constdef = [automaticPalette,95,18,34]; @symbol_type<0> = [String,95,38,44]; ]
+            const automaticPalette as String = "true";
+        }
+        [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 98; @symbol_moduledef = [system_icon_light__question,98,15,42]; ]
+        module system_icon_light__question {
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 98; ]
+            <init> {
+            }
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 99; @position = 18; @symbol_constdef = [filename,99,18,26]; @symbol_type<0> = [String,99,30,36]; ]
+            const filename as String = "C:\\Users\\vitor\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\fr55\\system_icon_light__question.svg";
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 100; @position = 18; @symbol_constdef = [dithering,100,18,27]; @symbol_type<0> = [String,100,31,37]; ]
+            const dithering as String = "none";
+        }
+        [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 103; @symbol_moduledef = [system_loc__hint_button_left_top,103,15,47]; ]
+        module system_loc__hint_button_left_top {
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 103; ]
+            <init> {
+            }
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 104; @position = 18; @symbol_constdef = [exclude,104,18,25]; @symbol_type<0> = [Boolean,104,29,36]; ]
+            const exclude as Boolean = true;
+        }
+        [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 107; @symbol_moduledef = [prompt_font__title,107,15,33]; ]
+        module prompt_font__title {
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 107; ]
+            <init> {
+[ "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen" 108 18 ]
+                symbol [ Graphics %tmp.548 108 34 42 ];
+                %tmp.548 = getm $.Toybox.Graphics;
+                symbol [ TEXT_JUSTIFY_CENTER %tmp.549 108 43 62 ];
+                %tmp.549 = getv %tmp.548 :TEXT_JUSTIFY_CENTER;
+                symbol [ Graphics %tmp.550 108 63 71 ];
+                %tmp.550 = getm $.Toybox.Graphics;
+                symbol [ TEXT_JUSTIFY_VCENTER %tmp.551 108 72 92 ];
+                %tmp.551 = getv %tmp.550 :TEXT_JUSTIFY_VCENTER;
+                %tmp.552 = bitor %tmp.549 %tmp.551;
+                putv self :justification %tmp.552;
+[ "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen" 109 18 ]
+                symbol [ Graphics %tmp.553 109 25 33 ];
+                %tmp.553 = getm $.Toybox.Graphics;
+                symbol [ FONT_XTINY %tmp.554 109 34 44 ];
+                %tmp.554 = getv %tmp.553 :FONT_XTINY;
+                putv self :font %tmp.554;
+            }
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 108; @position = 18; @symbol_constdef = [justification,108,18,31]; ]
+            const justification;
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 109; @position = 18; @symbol_constdef = [font,109,18,22]; ]
+            const font;
+        }
+        [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 112; @symbol_moduledef = [system_icon_dark__discard,112,15,40]; ]
+        module system_icon_dark__discard {
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 112; ]
+            <init> {
+            }
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 113; @position = 18; @symbol_constdef = [filename,113,18,26]; @symbol_type<0> = [String,113,30,36]; ]
+            const filename as String = "C:\\Users\\vitor\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\fr55\\system_icon_dark__discard.svg";
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 114; @position = 18; @symbol_constdef = [compress,114,18,26]; @symbol_type<0> = [String,114,30,36]; ]
+            const compress as String = "true";
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 115; @position = 18; @symbol_constdef = [dithering,115,18,27]; @symbol_type<0> = [String,115,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 116; @position = 18; @symbol_constdef = [automaticPalette,116,18,34]; @symbol_type<0> = [String,116,38,44]; ]
+            const automaticPalette as String = "true";
+        }
+        [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 119; @symbol_moduledef = [system_size__menu_item,119,15,37]; ]
+        module system_size__menu_item {
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 119; ]
+            <init> {
+            }
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 120; @position = 18; @symbol_constdef = [width,120,18,23]; @symbol_type<0> = [Number,120,27,33]; ]
+            const width as Number = 208;
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 121; @position = 18; @symbol_constdef = [height,121,18,24]; @symbol_type<0> = [Number,121,28,34]; ]
+            const height as Number = 54;
+        }
+        [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 124; @symbol_moduledef = [system_color_dark__text,124,15,38]; ]
+        module system_color_dark__text {
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 124; ]
+            <init> {
+[ "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen" 126 18 ]
+                symbol [ Graphics %tmp.555 126 31 39 ];
+                %tmp.555 = getm $.Toybox.Graphics;
+                symbol [ COLOR_TRANSPARENT %tmp.556 126 40 57 ];
+                %tmp.556 = getv %tmp.555 :COLOR_TRANSPARENT;
+                putv self :background %tmp.556;
+            }
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 125; @position = 18; @symbol_constdef = [color,125,18,23]; @symbol_type<0> = [Number,125,27,33]; ]
+            const color as Number = 0xFFFFFF;
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 126; @position = 18; @symbol_constdef = [background,126,18,28]; ]
+            const background;
+        }
+        [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 129; @symbol_moduledef = [system_icon_destructive__discard,129,15,47]; ]
+        module system_icon_destructive__discard {
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 129; ]
+            <init> {
+            }
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 130; @position = 18; @symbol_constdef = [filename,130,18,26]; @symbol_type<0> = [String,130,30,36]; ]
+            const filename as String = "C:\\Users\\vitor\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\fr55\\system_icon_destructive__discard.svg";
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 131; @position = 18; @symbol_constdef = [dithering,131,18,27]; @symbol_type<0> = [String,131,31,37]; ]
+            const dithering as String = "none";
+        }
+        [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 134; @symbol_moduledef = [system_icon_dark__hint_action_menu,134,15,49]; ]
+        module system_icon_dark__hint_action_menu {
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 134; ]
+            <init> {
+            }
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 135; @position = 18; @symbol_constdef = [filename,135,18,26]; @symbol_type<0> = [String,135,30,36]; ]
+            const filename as String = "C:\\Users\\vitor\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\fr55\\system_icon_dark__hint_button_right_top.svg";
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 136; @position = 18; @symbol_constdef = [dithering,136,18,27]; @symbol_type<0> = [String,136,31,37]; ]
+            const dithering as String = "none";
+        }
+        [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 139; @symbol_moduledef = [prompt_size__title,139,15,33]; ]
+        module prompt_size__title {
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 139; ]
+            <init> {
+            }
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 140; @position = 18; @symbol_constdef = [width,140,18,23]; @symbol_type<0> = [Number,140,27,33]; ]
+            const width as Number = 166;
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 141; @position = 18; @symbol_constdef = [height,141,18,24]; @symbol_type<0> = [Number,141,28,34]; ]
+            const height as Number = 38;
+        }
+        [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 144; @symbol_moduledef = [confirmation_font__body,144,15,38]; ]
+        module confirmation_font__body {
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 144; ]
+            <init> {
+[ "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen" 145 18 ]
+                symbol [ Graphics %tmp.557 145 34 42 ];
+                %tmp.557 = getm $.Toybox.Graphics;
+                symbol [ TEXT_JUSTIFY_CENTER %tmp.558 145 43 62 ];
+                %tmp.558 = getv %tmp.557 :TEXT_JUSTIFY_CENTER;
+                symbol [ Graphics %tmp.559 145 63 71 ];
+                %tmp.559 = getm $.Toybox.Graphics;
+                symbol [ TEXT_JUSTIFY_VCENTER %tmp.560 145 72 92 ];
+                %tmp.560 = getv %tmp.559 :TEXT_JUSTIFY_VCENTER;
+                %tmp.561 = bitor %tmp.558 %tmp.560;
+                putv self :justification %tmp.561;
+[ "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen" 146 18 ]
+                symbol [ Graphics %tmp.562 146 25 33 ];
+                %tmp.562 = getm $.Toybox.Graphics;
+                symbol [ FONT_TINY %tmp.563 146 34 43 ];
+                %tmp.563 = getv %tmp.562 :FONT_TINY;
+                putv self :font %tmp.563;
+            }
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 145; @position = 18; @symbol_constdef = [justification,145,18,31]; ]
+            const justification;
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 146; @position = 18; @symbol_constdef = [font,146,18,22]; ]
+            const font;
+        }
+        [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 149; @symbol_moduledef = [system_color_dark__background,149,15,44]; ]
+        module system_color_dark__background {
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 149; ]
+            <init> {
+            }
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 150; @position = 18; @symbol_constdef = [color,150,18,23]; @symbol_type<0> = [Number,150,27,33]; ]
+            const color as Number = 0x000000;
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 151; @position = 18; @symbol_constdef = [background,151,18,28]; @symbol_type<0> = [Number,151,32,38]; ]
+            const background as Number = 0x000000;
+        }
+        [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 154; @symbol_moduledef = [system_icon_destructive__hint_button_left_top,154,15,60]; ]
+        module system_icon_destructive__hint_button_left_top {
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 154; ]
+            <init> {
+            }
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 155; @position = 18; @symbol_constdef = [filename,155,18,26]; @symbol_type<0> = [String,155,30,36]; ]
+            const filename as String = "C:\\Users\\vitor\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\fr55\\system_icon_destructive__hint_button_left_top.svg";
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 156; @position = 18; @symbol_constdef = [dithering,156,18,27]; @symbol_type<0> = [String,156,31,37]; ]
+            const dithering as String = "none";
+        }
+        [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 159; @symbol_moduledef = [system_size__launch_icon,159,15,39]; ]
+        module system_size__launch_icon {
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 159; ]
+            <init> {
+            }
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 160; @position = 18; @symbol_constdef = [scaleX,160,18,24]; @symbol_type<0> = [Number,160,28,34]; ]
+            const scaleX as Number = 35;
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 161; @position = 18; @symbol_constdef = [scaleY,161,18,24]; @symbol_type<0> = [Number,161,28,34]; ]
+            const scaleY as Number = 35;
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 162; @position = 18; @symbol_constdef = [scaleRelativeTo,162,18,33]; @symbol_type<0> = [String,162,37,43]; ]
+            const scaleRelativeTo as String = "screen";
+        }
+        [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 165; @symbol_moduledef = [confirmation_input__confirm,165,15,42]; ]
+        module confirmation_input__confirm {
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 165; ]
+            <init> {
+[ "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen" 166 18 ]
+                symbol [ WatchUi %tmp.564 166 27 34 ];
+                %tmp.564 = getm $.Toybox.WatchUi;
+                symbol [ KEY_ENTER %tmp.565 166 35 44 ];
+                %tmp.565 = getv %tmp.564 :KEY_ENTER;
+                putv self :button %tmp.565;
+            }
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 166; @position = 18; @symbol_constdef = [button,166,18,24]; ]
+            const button;
+        }
+        [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 169; @symbol_moduledef = [prompt_font__body_with_title,169,15,43]; ]
+        module prompt_font__body_with_title {
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 169; ]
+            <init> {
+[ "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen" 170 18 ]
+                symbol [ Graphics %tmp.566 170 34 42 ];
+                %tmp.566 = getm $.Toybox.Graphics;
+                symbol [ TEXT_JUSTIFY_CENTER %tmp.567 170 43 62 ];
+                %tmp.567 = getv %tmp.566 :TEXT_JUSTIFY_CENTER;
+                putv self :justification %tmp.567;
+[ "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen" 171 18 ]
+                symbol [ Graphics %tmp.568 171 25 33 ];
+                %tmp.568 = getm $.Toybox.Graphics;
+                symbol [ FONT_TINY %tmp.569 171 34 43 ];
+                %tmp.569 = getv %tmp.568 :FONT_TINY;
+                putv self :font %tmp.569;
+            }
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 170; @position = 18; @symbol_constdef = [justification,170,18,31]; ]
+            const justification;
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 171; @position = 18; @symbol_constdef = [font,171,18,22]; ]
+            const font;
+        }
+        [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 174; @symbol_moduledef = [confirmation_loc__body,174,15,37]; ]
+        module confirmation_loc__body {
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 174; ]
+            <init> {
+            }
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 175; @position = 18; @symbol_constdef = [x,175,18,19]; @symbol_type<0> = [Number,175,23,29]; ]
+            const x as Number = 42;
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 176; @position = 18; @symbol_constdef = [y,176,18,19]; @symbol_type<0> = [Number,176,23,29]; ]
+            const y as Number = 42;
+        }
+        [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 179; @symbol_moduledef = [system_icon_destructive__hint_button_left_bottom,179,15,63]; ]
+        module system_icon_destructive__hint_button_left_bottom {
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 179; ]
+            <init> {
+            }
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 180; @position = 18; @symbol_constdef = [filename,180,18,26]; @symbol_type<0> = [String,180,30,36]; ]
+            const filename as String = "C:\\Users\\vitor\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\fr55\\system_icon_destructive__hint_button_left_bottom.svg";
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 181; @position = 18; @symbol_constdef = [dithering,181,18,27]; @symbol_type<0> = [String,181,31,37]; ]
+            const dithering as String = "none";
+        }
+        [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 184; @symbol_moduledef = [prompt_color_dark__background,184,15,44]; ]
+        module prompt_color_dark__background {
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 184; ]
+            <init> {
+            }
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 185; @position = 18; @symbol_constdef = [color,185,18,23]; @symbol_type<0> = [Number,185,27,33]; ]
+            const color as Number = 0x000000;
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 186; @position = 18; @symbol_constdef = [background,186,18,28]; @symbol_type<0> = [Number,186,32,38]; ]
+            const background as Number = 0x000000;
+        }
+        [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 189; @symbol_moduledef = [system_icon_destructive__hint_action_menu,189,15,56]; ]
+        module system_icon_destructive__hint_action_menu {
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 189; ]
+            <init> {
+            }
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 190; @position = 18; @symbol_constdef = [filename,190,18,26]; @symbol_type<0> = [String,190,30,36]; ]
+            const filename as String = "C:\\Users\\vitor\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\fr55\\system_icon_destructive__hint_button_right_top.svg";
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 191; @position = 18; @symbol_constdef = [dithering,191,18,27]; @symbol_type<0> = [String,191,31,37]; ]
+            const dithering as String = "none";
+        }
+        [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 194; @symbol_moduledef = [system_loc__hint_action_menu,194,15,43]; ]
+        module system_loc__hint_action_menu {
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 194; ]
+            <init> {
+            }
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 195; @position = 18; @symbol_constdef = [x,195,18,19]; @symbol_type<0> = [Number,195,23,29]; ]
+            const x as Number = 175;
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 196; @position = 18; @symbol_constdef = [y,196,18,19]; @symbol_type<0> = [Number,196,23,29]; ]
+            const y as Number = 33;
+        }
+        [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 199; @symbol_moduledef = [confirmation_icon__hint_confirm,199,15,46]; ]
+        module confirmation_icon__hint_confirm {
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 199; ]
+            <init> {
+            }
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 200; @position = 18; @symbol_constdef = [filename,200,18,26]; @symbol_type<0> = [String,200,30,36]; ]
+            const filename as String = "C:\\Users\\vitor\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\fr55\\confirmation_icon__hint_completion.svg";
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 201; @position = 18; @symbol_constdef = [dithering,201,18,27]; @symbol_type<0> = [String,201,31,37]; ]
+            const dithering as String = "none";
+        }
+        [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 204; @symbol_moduledef = [system_loc__hint_button_left_middle,204,15,50]; ]
+        module system_loc__hint_button_left_middle {
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 204; ]
+            <init> {
+            }
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 205; @position = 18; @symbol_constdef = [x,205,18,19]; @symbol_type<0> = [Number,205,23,29]; ]
+            const x as Number = 4;
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 206; @position = 18; @symbol_constdef = [y,206,18,19]; @symbol_type<0> = [Number,206,23,29]; ]
+            const y as Number = 88;
+        }
+        [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 209; @symbol_moduledef = [prompt_size__body_no_title,209,15,41]; ]
+        module prompt_size__body_no_title {
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 209; ]
+            <init> {
+            }
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 210; @position = 18; @symbol_constdef = [width,210,18,23]; @symbol_type<0> = [Number,210,27,33]; ]
+            const width as Number = 166;
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 211; @position = 18; @symbol_constdef = [height,211,18,24]; @symbol_type<0> = [Number,211,28,34]; ]
+            const height as Number = 166;
+        }
+        [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 214; @symbol_moduledef = [system_icon_light__hint_button_left_top,214,15,54]; ]
+        module system_icon_light__hint_button_left_top {
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 214; ]
+            <init> {
+            }
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 215; @position = 18; @symbol_constdef = [filename,215,18,26]; @symbol_type<0> = [String,215,30,36]; ]
+            const filename as String = "C:\\Users\\vitor\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\fr55\\system_icon_light__hint_button_left_top.svg";
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 216; @position = 18; @symbol_constdef = [dithering,216,18,27]; @symbol_type<0> = [String,216,31,37]; ]
+            const dithering as String = "none";
+        }
+        [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 219; @symbol_moduledef = [prompt_color_light__background,219,15,45]; ]
+        module prompt_color_light__background {
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 219; ]
+            <init> {
+            }
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 220; @position = 18; @symbol_constdef = [color,220,18,23]; @symbol_type<0> = [Number,220,27,33]; ]
+            const color as Number = 0xFFFFFF;
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 221; @position = 18; @symbol_constdef = [background,221,18,28]; @symbol_type<0> = [Number,221,32,38]; ]
+            const background as Number = 0xFFFFFF;
+        }
+        [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 224; @symbol_moduledef = [confirmation_input__delete,224,15,41]; ]
+        module confirmation_input__delete {
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 224; ]
+            <init> {
+[ "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen" 225 18 ]
+                symbol [ WatchUi %tmp.570 225 27 34 ];
+                %tmp.570 = getm $.Toybox.WatchUi;
+                symbol [ KEY_ENTER %tmp.571 225 35 44 ];
+                %tmp.571 = getv %tmp.570 :KEY_ENTER;
+                putv self :button %tmp.571;
+            }
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 225; @position = 18; @symbol_constdef = [button,225,18,24]; ]
+            const button;
+        }
+        [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 228; @symbol_moduledef = [system_icon_dark__hint_button_left_top,228,15,53]; ]
+        module system_icon_dark__hint_button_left_top {
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 228; ]
+            <init> {
+            }
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 229; @position = 18; @symbol_constdef = [filename,229,18,26]; @symbol_type<0> = [String,229,30,36]; ]
+            const filename as String = "C:\\Users\\vitor\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\fr55\\system_icon_dark__hint_button_left_top.svg";
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 230; @position = 18; @symbol_constdef = [dithering,230,18,27]; @symbol_type<0> = [String,230,31,37]; ]
+            const dithering as String = "none";
+        }
+        [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 233; @symbol_moduledef = [system_input__action_menu,233,15,40]; ]
+        module system_input__action_menu {
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 233; ]
+            <init> {
+[ "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen" 234 18 ]
+                symbol [ WatchUi %tmp.572 234 27 34 ];
+                %tmp.572 = getm $.Toybox.WatchUi;
+                symbol [ KEY_ENTER %tmp.573 234 35 44 ];
+                %tmp.573 = getv %tmp.572 :KEY_ENTER;
+                putv self :button %tmp.573;
+            }
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 234; @position = 18; @symbol_constdef = [button,234,18,24]; ]
+            const button;
+        }
+        [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 237; @symbol_moduledef = [system_icon_light__save,237,15,38]; ]
+        module system_icon_light__save {
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 237; ]
+            <init> {
+            }
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 238; @position = 18; @symbol_constdef = [filename,238,18,26]; @symbol_type<0> = [String,238,30,36]; ]
+            const filename as String = "C:\\Users\\vitor\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\fr55\\system_icon_light__save.svg";
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 239; @position = 18; @symbol_constdef = [dithering,239,18,27]; @symbol_type<0> = [String,239,31,37]; ]
+            const dithering as String = "none";
+        }
+        [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 242; @symbol_moduledef = [prompt_color_light__body,242,15,39]; ]
+        module prompt_color_light__body {
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 242; ]
+            <init> {
+[ "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen" 244 18 ]
+                symbol [ Graphics %tmp.574 244 31 39 ];
+                %tmp.574 = getm $.Toybox.Graphics;
+                symbol [ COLOR_TRANSPARENT %tmp.575 244 40 57 ];
+                %tmp.575 = getv %tmp.574 :COLOR_TRANSPARENT;
+                putv self :background %tmp.575;
+            }
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 243; @position = 18; @symbol_constdef = [color,243,18,23]; @symbol_type<0> = [Number,243,27,33]; ]
+            const color as Number = 0x000000;
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 244; @position = 18; @symbol_constdef = [background,244,18,28]; ]
+            const background;
+        }
+        [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 247; @symbol_moduledef = [system_loc__subwindow,247,15,36]; ]
+        module system_loc__subwindow {
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 247; ]
+            <init> {
+            }
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 248; @position = 18; @symbol_constdef = [exclude,248,18,25]; @symbol_type<0> = [Boolean,248,29,36]; ]
+            const exclude as Boolean = true;
+        }
+        [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 251; @symbol_moduledef = [system_icon_light__warning,251,15,41]; ]
+        module system_icon_light__warning {
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 251; ]
+            <init> {
+            }
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 252; @position = 18; @symbol_constdef = [filename,252,18,26]; @symbol_type<0> = [String,252,30,36]; ]
+            const filename as String = "C:\\Users\\vitor\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\fr55\\system_icon_light__warning.svg";
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 253; @position = 18; @symbol_constdef = [dithering,253,18,27]; @symbol_type<0> = [String,253,31,37]; ]
+            const dithering as String = "none";
+        }
+        [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 256; @symbol_moduledef = [confirmation_color_light__body,256,15,45]; ]
+        module confirmation_color_light__body {
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 256; ]
+            <init> {
+[ "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen" 258 18 ]
+                symbol [ Graphics %tmp.576 258 31 39 ];
+                %tmp.576 = getm $.Toybox.Graphics;
+                symbol [ COLOR_TRANSPARENT %tmp.577 258 40 57 ];
+                %tmp.577 = getv %tmp.576 :COLOR_TRANSPARENT;
+                putv self :background %tmp.577;
+            }
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 257; @position = 18; @symbol_constdef = [color,257,18,23]; @symbol_type<0> = [Number,257,27,33]; ]
+            const color as Number = 0x000000;
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 258; @position = 18; @symbol_constdef = [background,258,18,28]; ]
+            const background;
+        }
+        [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 261; @symbol_moduledef = [confirmation_icon_light__hint_keep,261,15,49]; ]
+        module confirmation_icon_light__hint_keep {
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 261; ]
+            <init> {
+            }
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 262; @position = 18; @symbol_constdef = [filename,262,18,26]; @symbol_type<0> = [String,262,30,36]; ]
+            const filename as String = "C:\\Users\\vitor\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\fr55\\confirmation_icon__hint_keep.svg";
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 263; @position = 18; @symbol_constdef = [dithering,263,18,27]; @symbol_type<0> = [String,263,31,37]; ]
+            const dithering as String = "none";
+        }
+        [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 266; @symbol_moduledef = [activity_color_light__background,266,15,47]; ]
+        module activity_color_light__background {
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 266; ]
+            <init> {
+            }
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 267; @position = 18; @symbol_constdef = [color,267,18,23]; @symbol_type<0> = [Number,267,27,33]; ]
+            const color as Number = 0xFFFFFF;
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 268; @position = 18; @symbol_constdef = [background,268,18,28]; @symbol_type<0> = [Number,268,32,38]; ]
+            const background as Number = 0xFFFFFF;
+        }
+        [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 271; @symbol_moduledef = [system_icon_positive__hint_button_right_top,271,15,58]; ]
+        module system_icon_positive__hint_button_right_top {
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 271; ]
+            <init> {
+            }
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 272; @position = 18; @symbol_constdef = [filename,272,18,26]; @symbol_type<0> = [String,272,30,36]; ]
+            const filename as String = "C:\\Users\\vitor\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\fr55\\system_icon_positive__hint_button_right_top.svg";
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 273; @position = 18; @symbol_constdef = [dithering,273,18,27]; @symbol_type<0> = [String,273,31,37]; ]
+            const dithering as String = "none";
+        }
+        [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 276; @symbol_moduledef = [system_size__screen,276,15,34]; ]
+        module system_size__screen {
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 276; ]
+            <init> {
+            }
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 277; @position = 18; @symbol_constdef = [width,277,18,23]; @symbol_type<0> = [Number,277,27,33]; ]
+            const width as Number = 208;
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 278; @position = 18; @symbol_constdef = [height,278,18,24]; @symbol_type<0> = [Number,278,28,34]; ]
+            const height as Number = 208;
+        }
+        [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 281; @symbol_moduledef = [system_icon_destructive__hint_button_right_bottom,281,15,64]; ]
+        module system_icon_destructive__hint_button_right_bottom {
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 281; ]
+            <init> {
+            }
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 282; @position = 18; @symbol_constdef = [filename,282,18,26]; @symbol_type<0> = [String,282,30,36]; ]
+            const filename as String = "C:\\Users\\vitor\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\fr55\\system_icon_destructive__hint_button_right_bottom.svg";
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 283; @position = 18; @symbol_constdef = [dithering,283,18,27]; @symbol_type<0> = [String,283,31,37]; ]
+            const dithering as String = "none";
+        }
+        [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 286; @symbol_moduledef = [system_color_light__background,286,15,45]; ]
+        module system_color_light__background {
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 286; ]
+            <init> {
+            }
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 287; @position = 18; @symbol_constdef = [color,287,18,23]; @symbol_type<0> = [Number,287,27,33]; ]
+            const color as Number = 0xFFFFFF;
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 288; @position = 18; @symbol_constdef = [background,288,18,28]; @symbol_type<0> = [Number,288,32,38]; ]
+            const background as Number = 0xFFFFFF;
+        }
+        [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 291; @symbol_moduledef = [system_icon_destructive__hint_button_right_top,291,15,61]; ]
+        module system_icon_destructive__hint_button_right_top {
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 291; ]
+            <init> {
+            }
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 292; @position = 18; @symbol_constdef = [filename,292,18,26]; @symbol_type<0> = [String,292,30,36]; ]
+            const filename as String = "C:\\Users\\vitor\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\fr55\\system_icon_destructive__hint_button_right_top.svg";
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 293; @position = 18; @symbol_constdef = [dithering,293,18,27]; @symbol_type<0> = [String,293,31,37]; ]
+            const dithering as String = "none";
+        }
+        [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 296; @symbol_moduledef = [confirmation_loc__hint_confirm,296,15,45]; ]
+        module confirmation_loc__hint_confirm {
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 296; ]
+            <init> {
+            }
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 297; @position = 18; @symbol_constdef = [x,297,18,19]; @symbol_type<0> = [Number,297,23,29]; ]
+            const x as Number = 169;
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 298; @position = 18; @symbol_constdef = [y,298,18,19]; @symbol_type<0> = [Number,298,23,29]; ]
+            const y as Number = 42;
+        }
+        [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 301; @symbol_moduledef = [activity_color_dark__text,301,15,40]; ]
+        module activity_color_dark__text {
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 301; ]
+            <init> {
+[ "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen" 303 18 ]
+                symbol [ Graphics %tmp.578 303 31 39 ];
+                %tmp.578 = getm $.Toybox.Graphics;
+                symbol [ COLOR_TRANSPARENT %tmp.579 303 40 57 ];
+                %tmp.579 = getv %tmp.578 :COLOR_TRANSPARENT;
+                putv self :background %tmp.579;
+            }
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 302; @position = 18; @symbol_constdef = [color,302,18,23]; @symbol_type<0> = [Number,302,27,33]; ]
+            const color as Number = 0xFFFFFF;
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 303; @position = 18; @symbol_constdef = [background,303,18,28]; ]
+            const background;
+        }
+        [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 306; @symbol_moduledef = [confirmation_input__keep,306,15,39]; ]
+        module confirmation_input__keep {
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 306; ]
+            <init> {
+[ "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen" 307 18 ]
+                symbol [ WatchUi %tmp.580 307 27 34 ];
+                %tmp.580 = getm $.Toybox.WatchUi;
+                symbol [ KEY_DOWN %tmp.581 307 35 43 ];
+                %tmp.581 = getv %tmp.580 :KEY_DOWN;
+                putv self :button %tmp.581;
+            }
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 307; @position = 18; @symbol_constdef = [button,307,18,24]; ]
+            const button;
+        }
+        [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 310; @symbol_moduledef = [prompt_loc__body_with_title,310,15,42]; ]
+        module prompt_loc__body_with_title {
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 310; ]
+            <init> {
+            }
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 311; @position = 18; @symbol_constdef = [x,311,18,19]; @symbol_type<0> = [Number,311,23,29]; ]
+            const x as Number = 21;
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 312; @position = 18; @symbol_constdef = [y,312,18,19]; @symbol_type<0> = [Number,312,23,29]; ]
+            const y as Number = 63;
+        }
+        [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 315; @symbol_moduledef = [system_icon_dark__search,315,15,39]; ]
+        module system_icon_dark__search {
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 315; ]
+            <init> {
+            }
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 316; @position = 18; @symbol_constdef = [filename,316,18,26]; @symbol_type<0> = [String,316,30,36]; ]
+            const filename as String = "C:\\Users\\vitor\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\fr55\\system_icon_dark__search.svg";
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 317; @position = 18; @symbol_constdef = [compress,317,18,26]; @symbol_type<0> = [String,317,30,36]; ]
+            const compress as String = "true";
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 318; @position = 18; @symbol_constdef = [dithering,318,18,27]; @symbol_type<0> = [String,318,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 319; @position = 18; @symbol_constdef = [automaticPalette,319,18,34]; @symbol_type<0> = [String,319,38,44]; ]
+            const automaticPalette as String = "true";
+        }
+        [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 322; @symbol_moduledef = [activity_color_light__text,322,15,41]; ]
+        module activity_color_light__text {
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 322; ]
+            <init> {
+[ "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen" 324 18 ]
+                symbol [ Graphics %tmp.582 324 31 39 ];
+                %tmp.582 = getm $.Toybox.Graphics;
+                symbol [ COLOR_TRANSPARENT %tmp.583 324 40 57 ];
+                %tmp.583 = getv %tmp.582 :COLOR_TRANSPARENT;
+                putv self :background %tmp.583;
+            }
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 323; @position = 18; @symbol_constdef = [color,323,18,23]; @symbol_type<0> = [Number,323,27,33]; ]
+            const color as Number = 0x000000;
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 324; @position = 18; @symbol_constdef = [background,324,18,28]; ]
+            const background;
+        }
+        [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 327; @symbol_moduledef = [confirmation_icon__hint_keep,327,15,43]; ]
+        module confirmation_icon__hint_keep {
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 327; ]
+            <init> {
+            }
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 328; @position = 18; @symbol_constdef = [filename,328,18,26]; @symbol_type<0> = [String,328,30,36]; ]
+            const filename as String = "C:\\Users\\vitor\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\fr55\\confirmation_icon__hint_keep.svg";
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 329; @position = 18; @symbol_constdef = [dithering,329,18,27]; @symbol_type<0> = [String,329,31,37]; ]
+            const dithering as String = "none";
+        }
+        [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 332; @symbol_moduledef = [system_icon_dark__save,332,15,37]; ]
+        module system_icon_dark__save {
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 332; ]
+            <init> {
+            }
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 333; @position = 18; @symbol_constdef = [filename,333,18,26]; @symbol_type<0> = [String,333,30,36]; ]
+            const filename as String = "C:\\Users\\vitor\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\fr55\\system_icon_dark__save.svg";
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 334; @position = 18; @symbol_constdef = [compress,334,18,26]; @symbol_type<0> = [String,334,30,36]; ]
+            const compress as String = "true";
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 335; @position = 18; @symbol_constdef = [dithering,335,18,27]; @symbol_type<0> = [String,335,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 336; @position = 18; @symbol_constdef = [automaticPalette,336,18,34]; @symbol_type<0> = [String,336,38,44]; ]
+            const automaticPalette as String = "true";
+        }
+        [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 339; @symbol_moduledef = [system_icon_destructive__hint_button_left_middle,339,15,63]; ]
+        module system_icon_destructive__hint_button_left_middle {
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 339; ]
+            <init> {
+            }
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 340; @position = 18; @symbol_constdef = [filename,340,18,26]; @symbol_type<0> = [String,340,30,36]; ]
+            const filename as String = "C:\\Users\\vitor\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\fr55\\system_icon_destructive__hint_button_left_middle.svg";
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 341; @position = 18; @symbol_constdef = [dithering,341,18,27]; @symbol_type<0> = [String,341,31,37]; ]
+            const dithering as String = "none";
+        }
+        [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 344; @symbol_moduledef = [system_icon_light__search,344,15,40]; ]
+        module system_icon_light__search {
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 344; ]
+            <init> {
+            }
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 345; @position = 18; @symbol_constdef = [filename,345,18,26]; @symbol_type<0> = [String,345,30,36]; ]
+            const filename as String = "C:\\Users\\vitor\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\fr55\\system_icon_light__search.svg";
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 346; @position = 18; @symbol_constdef = [dithering,346,18,27]; @symbol_type<0> = [String,346,31,37]; ]
+            const dithering as String = "none";
+        }
+        [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 349; @symbol_moduledef = [system_icon_dark__hint_button_left_bottom,349,15,56]; ]
+        module system_icon_dark__hint_button_left_bottom {
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 349; ]
+            <init> {
+            }
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 350; @position = 18; @symbol_constdef = [filename,350,18,26]; @symbol_type<0> = [String,350,30,36]; ]
+            const filename as String = "C:\\Users\\vitor\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\fr55\\system_icon_dark__hint_button_left_bottom.svg";
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 351; @position = 18; @symbol_constdef = [dithering,351,18,27]; @symbol_type<0> = [String,351,31,37]; ]
+            const dithering as String = "none";
+        }
+        [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 354; @symbol_moduledef = [system_icon_positive__hint_button_left_top,354,15,57]; ]
+        module system_icon_positive__hint_button_left_top {
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 354; ]
+            <init> {
+            }
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 355; @position = 18; @symbol_constdef = [filename,355,18,26]; @symbol_type<0> = [String,355,30,36]; ]
+            const filename as String = "C:\\Users\\vitor\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\fr55\\system_icon_positive__hint_button_left_top.svg";
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 356; @position = 18; @symbol_constdef = [dithering,356,18,27]; @symbol_type<0> = [String,356,31,37]; ]
+            const dithering as String = "none";
+        }
+        [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 359; @symbol_moduledef = [system_loc__hint_button_right_bottom,359,15,51]; ]
+        module system_loc__hint_button_right_bottom {
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 359; ]
+            <init> {
+            }
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 360; @position = 18; @symbol_constdef = [x,360,18,19]; @symbol_type<0> = [Number,360,23,29]; ]
+            const x as Number = 178;
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 361; @position = 18; @symbol_constdef = [y,361,18,19]; @symbol_type<0> = [Number,361,23,29]; ]
+            const y as Number = 137;
+        }
+        [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 364; @symbol_moduledef = [confirmation_icon_dark__hint_reject,364,15,50]; ]
+        module confirmation_icon_dark__hint_reject {
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 364; ]
+            <init> {
+            }
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 365; @position = 18; @symbol_constdef = [filename,365,18,26]; @symbol_type<0> = [String,365,30,36]; ]
+            const filename as String = "C:\\Users\\vitor\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\fr55\\confirmation_icon__hint_reject.svg";
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 366; @position = 18; @symbol_constdef = [dithering,366,18,27]; @symbol_type<0> = [String,366,31,37]; ]
+            const dithering as String = "none";
+        }
+        [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 369; @symbol_moduledef = [confirmation_color_dark__body,369,15,44]; ]
+        module confirmation_color_dark__body {
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 369; ]
+            <init> {
+[ "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen" 371 18 ]
+                symbol [ Graphics %tmp.584 371 31 39 ];
+                %tmp.584 = getm $.Toybox.Graphics;
+                symbol [ COLOR_TRANSPARENT %tmp.585 371 40 57 ];
+                %tmp.585 = getv %tmp.584 :COLOR_TRANSPARENT;
+                putv self :background %tmp.585;
+            }
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 370; @position = 18; @symbol_constdef = [color,370,18,23]; @symbol_type<0> = [Number,370,27,33]; ]
+            const color as Number = 0xFFFFFF;
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 371; @position = 18; @symbol_constdef = [background,371,18,28]; ]
+            const background;
+        }
+        [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 374; @symbol_moduledef = [confirmation_icon_light__hint_confirm,374,15,52]; ]
+        module confirmation_icon_light__hint_confirm {
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 374; ]
+            <init> {
+            }
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 375; @position = 18; @symbol_constdef = [filename,375,18,26]; @symbol_type<0> = [String,375,30,36]; ]
+            const filename as String = "C:\\Users\\vitor\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\fr55\\confirmation_icon__hint_completion.svg";
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 376; @position = 18; @symbol_constdef = [dithering,376,18,27]; @symbol_type<0> = [String,376,31,37]; ]
+            const dithering as String = "none";
+        }
+        [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 379; @symbol_moduledef = [prompt_color_dark__title,379,15,39]; ]
+        module prompt_color_dark__title {
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 379; ]
+            <init> {
+[ "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen" 381 18 ]
+                symbol [ Graphics %tmp.586 381 31 39 ];
+                %tmp.586 = getm $.Toybox.Graphics;
+                symbol [ COLOR_TRANSPARENT %tmp.587 381 40 57 ];
+                %tmp.587 = getv %tmp.586 :COLOR_TRANSPARENT;
+                putv self :background %tmp.587;
+            }
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 380; @position = 18; @symbol_constdef = [color,380,18,23]; @symbol_type<0> = [Number,380,27,33]; ]
+            const color as Number = 0xFFFFFF;
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 381; @position = 18; @symbol_constdef = [background,381,18,28]; ]
+            const background;
+        }
+        [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 384; @symbol_moduledef = [system_icon_destructive__cancel,384,15,46]; ]
+        module system_icon_destructive__cancel {
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 384; ]
+            <init> {
+            }
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 385; @position = 18; @symbol_constdef = [filename,385,18,26]; @symbol_type<0> = [String,385,30,36]; ]
+            const filename as String = "C:\\Users\\vitor\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\fr55\\system_icon_destructive__cancel.svg";
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 386; @position = 18; @symbol_constdef = [dithering,386,18,27]; @symbol_type<0> = [String,386,31,37]; ]
+            const dithering as String = "none";
+        }
+        [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 389; @symbol_moduledef = [system_icon_light__hint_button_right_bottom,389,15,58]; ]
+        module system_icon_light__hint_button_right_bottom {
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 389; ]
+            <init> {
+            }
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 390; @position = 18; @symbol_constdef = [filename,390,18,26]; @symbol_type<0> = [String,390,30,36]; ]
+            const filename as String = "C:\\Users\\vitor\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\fr55\\system_icon_light__hint_button_right_bottom.svg";
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 391; @position = 18; @symbol_constdef = [dithering,391,18,27]; @symbol_type<0> = [String,391,31,37]; ]
+            const dithering as String = "none";
+        }
+        [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 394; @symbol_moduledef = [prompt_loc__title,394,15,32]; ]
+        module prompt_loc__title {
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 394; ]
+            <init> {
+            }
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 395; @position = 18; @symbol_constdef = [x,395,18,19]; @symbol_type<0> = [Number,395,23,29]; ]
+            const x as Number = 21;
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 396; @position = 18; @symbol_constdef = [y,396,18,19]; @symbol_type<0> = [Number,396,23,29]; ]
+            const y as Number = 15;
+        }
+        [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 399; @symbol_moduledef = [confirmation_font_enhanced_readability__body,399,15,59]; ]
+        module confirmation_font_enhanced_readability__body {
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 399; ]
+            <init> {
+            }
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 400; @position = 18; @symbol_constdef = [exclude,400,18,25]; @symbol_type<0> = [Boolean,400,29,36]; ]
+            const exclude as Boolean = true;
+        }
+        [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 403; @symbol_moduledef = [prompt_color_light__title,403,15,40]; ]
+        module prompt_color_light__title {
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 403; ]
+            <init> {
+[ "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen" 405 18 ]
+                symbol [ Graphics %tmp.588 405 31 39 ];
+                %tmp.588 = getm $.Toybox.Graphics;
+                symbol [ COLOR_TRANSPARENT %tmp.589 405 40 57 ];
+                %tmp.589 = getv %tmp.588 :COLOR_TRANSPARENT;
+                putv self :background %tmp.589;
+            }
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 404; @position = 18; @symbol_constdef = [color,404,18,23]; @symbol_type<0> = [Number,404,27,33]; ]
+            const color as Number = 0x000000;
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 405; @position = 18; @symbol_constdef = [background,405,18,28]; ]
+            const background;
+        }
+        [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 408; @symbol_moduledef = [system_icon_dark__hint_button_right_top,408,15,54]; ]
+        module system_icon_dark__hint_button_right_top {
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 408; ]
+            <init> {
+            }
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 409; @position = 18; @symbol_constdef = [filename,409,18,26]; @symbol_type<0> = [String,409,30,36]; ]
+            const filename as String = "C:\\Users\\vitor\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\fr55\\system_icon_dark__hint_button_right_top.svg";
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 410; @position = 18; @symbol_constdef = [dithering,410,18,27]; @symbol_type<0> = [String,410,31,37]; ]
+            const dithering as String = "none";
+        }
+        [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 413; @symbol_moduledef = [system_icon_dark__hint_button_left_middle,413,15,56]; ]
+        module system_icon_dark__hint_button_left_middle {
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 413; ]
+            <init> {
+            }
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 414; @position = 18; @symbol_constdef = [filename,414,18,26]; @symbol_type<0> = [String,414,30,36]; ]
+            const filename as String = "C:\\Users\\vitor\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\fr55\\system_icon_dark__hint_button_left_middle.svg";
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 415; @position = 18; @symbol_constdef = [dithering,415,18,27]; @symbol_type<0> = [String,415,31,37]; ]
+            const dithering as String = "none";
+        }
+        [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 418; @symbol_moduledef = [confirmation_icon_dark__hint_keep,418,15,48]; ]
+        module confirmation_icon_dark__hint_keep {
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 418; ]
+            <init> {
+            }
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 419; @position = 18; @symbol_constdef = [filename,419,18,26]; @symbol_type<0> = [String,419,30,36]; ]
+            const filename as String = "C:\\Users\\vitor\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\fr55\\confirmation_icon__hint_keep.svg";
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 420; @position = 18; @symbol_constdef = [dithering,420,18,27]; @symbol_type<0> = [String,420,31,37]; ]
+            const dithering as String = "none";
+        }
+        [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 423; @symbol_moduledef = [system_icon_light__cancel,423,15,40]; ]
+        module system_icon_light__cancel {
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 423; ]
+            <init> {
+            }
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 424; @position = 18; @symbol_constdef = [filename,424,18,26]; @symbol_type<0> = [String,424,30,36]; ]
+            const filename as String = "C:\\Users\\vitor\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\fr55\\system_icon_light__cancel.svg";
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 425; @position = 18; @symbol_constdef = [dithering,425,18,27]; @symbol_type<0> = [String,425,31,37]; ]
+            const dithering as String = "none";
+        }
+        [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 428; @symbol_moduledef = [confirmation_icon_light__hint_reject,428,15,51]; ]
+        module confirmation_icon_light__hint_reject {
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 428; ]
+            <init> {
+            }
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 429; @position = 18; @symbol_constdef = [filename,429,18,26]; @symbol_type<0> = [String,429,30,36]; ]
+            const filename as String = "C:\\Users\\vitor\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\fr55\\confirmation_icon__hint_reject.svg";
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 430; @position = 18; @symbol_constdef = [dithering,430,18,27]; @symbol_type<0> = [String,430,31,37]; ]
+            const dithering as String = "none";
+        }
+        [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 433; @symbol_moduledef = [system_icon_light__about,433,15,39]; ]
+        module system_icon_light__about {
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 433; ]
+            <init> {
+            }
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 434; @position = 18; @symbol_constdef = [filename,434,18,26]; @symbol_type<0> = [String,434,30,36]; ]
+            const filename as String = "C:\\Users\\vitor\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\fr55\\system_icon_light__about.svg";
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 435; @position = 18; @symbol_constdef = [dithering,435,18,27]; @symbol_type<0> = [String,435,31,37]; ]
+            const dithering as String = "none";
+        }
+        [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 438; @symbol_moduledef = [system_size__toast_icon,438,15,38]; ]
+        module system_size__toast_icon {
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 438; ]
+            <init> {
+            }
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 439; @position = 18; @symbol_constdef = [scaleX,439,18,24]; @symbol_type<0> = [Number,439,28,34]; ]
+            const scaleX as Number = 21;
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 440; @position = 18; @symbol_constdef = [scaleY,440,18,24]; @symbol_type<0> = [Number,440,28,34]; ]
+            const scaleY as Number = 21;
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 441; @position = 18; @symbol_constdef = [scaleRelativeTo,441,18,33]; @symbol_type<0> = [String,441,37,43]; ]
+            const scaleRelativeTo as String = "screen";
+        }
+        [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 444; @symbol_moduledef = [system_icon_dark__hint_button_right_middle,444,15,57]; ]
+        module system_icon_dark__hint_button_right_middle {
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 444; ]
+            <init> {
+            }
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 445; @position = 18; @symbol_constdef = [exclude,445,18,25]; @symbol_type<0> = [Boolean,445,29,36]; ]
+            const exclude as Boolean = true;
+        }
+        [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 448; @symbol_moduledef = [confirmation_icon__hint_reject,448,15,45]; ]
+        module confirmation_icon__hint_reject {
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 448; ]
+            <init> {
+            }
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 449; @position = 18; @symbol_constdef = [filename,449,18,26]; @symbol_type<0> = [String,449,30,36]; ]
+            const filename as String = "C:\\Users\\vitor\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\fr55\\confirmation_icon__hint_reject.svg";
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 450; @position = 18; @symbol_constdef = [dithering,450,18,27]; @symbol_type<0> = [String,450,31,37]; ]
+            const dithering as String = "none";
+        }
+        [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 453; @symbol_moduledef = [system_icon_light__hint_action_menu,453,15,50]; ]
+        module system_icon_light__hint_action_menu {
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 453; ]
+            <init> {
+            }
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 454; @position = 18; @symbol_constdef = [filename,454,18,26]; @symbol_type<0> = [String,454,30,36]; ]
+            const filename as String = "C:\\Users\\vitor\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\fr55\\system_icon_light__hint_button_right_top.svg";
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 455; @position = 18; @symbol_constdef = [dithering,455,18,27]; @symbol_type<0> = [String,455,31,37]; ]
+            const dithering as String = "none";
+        }
+        [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 458; @symbol_moduledef = [system_icon_light__hint_button_right_middle,458,15,58]; ]
+        module system_icon_light__hint_button_right_middle {
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 458; ]
+            <init> {
+            }
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 459; @position = 18; @symbol_constdef = [exclude,459,18,25]; @symbol_type<0> = [Boolean,459,29,36]; ]
+            const exclude as Boolean = true;
+        }
+        [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 462; @symbol_moduledef = [system_icon_destructive__hint_button_right_middle,462,15,64]; ]
+        module system_icon_destructive__hint_button_right_middle {
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 462; ]
+            <init> {
+            }
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 463; @position = 18; @symbol_constdef = [exclude,463,18,25]; @symbol_type<0> = [Boolean,463,29,36]; ]
+            const exclude as Boolean = true;
+        }
+        [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 466; @symbol_moduledef = [confirmation_loc__hint_reject,466,15,44]; ]
+        module confirmation_loc__hint_reject {
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 466; ]
+            <init> {
+            }
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 467; @position = 18; @symbol_constdef = [x,467,18,19]; @symbol_type<0> = [Number,467,23,29]; ]
+            const x as Number = 10;
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 468; @position = 18; @symbol_constdef = [y,468,18,19]; @symbol_type<0> = [Number,468,23,29]; ]
+            const y as Number = 139;
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 469; @position = 18; @symbol_constdef = [horizontalJustification,469,18,41]; @symbol_type<0> = [String,469,45,51]; ]
+            const horizontalJustification as String = "left";
+        }
+        [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 472; @symbol_moduledef = [confirmation_icon_dark__hint_delete,472,15,50]; ]
+        module confirmation_icon_dark__hint_delete {
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 472; ]
+            <init> {
+            }
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 473; @position = 18; @symbol_constdef = [filename,473,18,26]; @symbol_type<0> = [String,473,30,36]; ]
+            const filename as String = "C:\\Users\\vitor\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\fr55\\confirmation_icon__hint_delete.svg";
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 474; @position = 18; @symbol_constdef = [dithering,474,18,27]; @symbol_type<0> = [String,474,31,37]; ]
+            const dithering as String = "none";
+        }
+        [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 477; @symbol_moduledef = [activity_color_dark__background,477,15,46]; ]
+        module activity_color_dark__background {
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 477; ]
+            <init> {
+            }
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 478; @position = 18; @symbol_constdef = [color,478,18,23]; @symbol_type<0> = [Number,478,27,33]; ]
+            const color as Number = 0x000000;
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 479; @position = 18; @symbol_constdef = [background,479,18,28]; @symbol_type<0> = [Number,479,32,38]; ]
+            const background as Number = 0x000000;
+        }
+        [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 482; @symbol_moduledef = [system_icon_light__hint_button_left_bottom,482,15,57]; ]
+        module system_icon_light__hint_button_left_bottom {
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 482; ]
+            <init> {
+            }
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 483; @position = 18; @symbol_constdef = [filename,483,18,26]; @symbol_type<0> = [String,483,30,36]; ]
+            const filename as String = "C:\\Users\\vitor\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\fr55\\system_icon_light__hint_button_left_bottom.svg";
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 484; @position = 18; @symbol_constdef = [dithering,484,18,27]; @symbol_type<0> = [String,484,31,37]; ]
+            const dithering as String = "none";
+        }
+        [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 487; @symbol_moduledef = [system_icon_positive__hint_button_left_middle,487,15,60]; ]
+        module system_icon_positive__hint_button_left_middle {
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 487; ]
+            <init> {
+            }
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 488; @position = 18; @symbol_constdef = [filename,488,18,26]; @symbol_type<0> = [String,488,30,36]; ]
+            const filename as String = "C:\\Users\\vitor\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\fr55\\system_icon_positive__hint_button_left_middle.svg";
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 489; @position = 18; @symbol_constdef = [dithering,489,18,27]; @symbol_type<0> = [String,489,31,37]; ]
+            const dithering as String = "none";
+        }
+        [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 492; @symbol_moduledef = [system_size__menu_icon,492,15,37]; ]
+        module system_size__menu_icon {
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 492; ]
+            <init> {
+            }
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 493; @position = 18; @symbol_constdef = [scaleX,493,18,24]; @symbol_type<0> = [Number,493,28,34]; ]
+            const scaleX as Number = 35;
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 494; @position = 18; @symbol_constdef = [scaleY,494,18,24]; @symbol_type<0> = [Number,494,28,34]; ]
+            const scaleY as Number = 35;
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 495; @position = 18; @symbol_constdef = [scaleRelativeTo,495,18,33]; @symbol_type<0> = [String,495,37,43]; ]
+            const scaleRelativeTo as String = "screen";
+        }
+        [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 498; @symbol_moduledef = [system_icon_destructive__warning,498,15,47]; ]
+        module system_icon_destructive__warning {
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 498; ]
+            <init> {
+            }
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 499; @position = 18; @symbol_constdef = [filename,499,18,26]; @symbol_type<0> = [String,499,30,36]; ]
+            const filename as String = "C:\\Users\\vitor\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\fr55\\system_icon_destructive__warning.svg";
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 500; @position = 18; @symbol_constdef = [dithering,500,18,27]; @symbol_type<0> = [String,500,31,37]; ]
+            const dithering as String = "none";
+        }
+        [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 503; @symbol_moduledef = [system_loc__hint_button_right_middle,503,15,51]; ]
+        module system_loc__hint_button_right_middle {
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 503; ]
+            <init> {
+            }
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 504; @position = 18; @symbol_constdef = [exclude,504,18,25]; @symbol_type<0> = [Boolean,504,29,36]; ]
+            const exclude as Boolean = true;
+        }
+        [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 507; @symbol_moduledef = [system_icon_dark__cancel,507,15,39]; ]
+        module system_icon_dark__cancel {
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 507; ]
+            <init> {
+            }
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 508; @position = 18; @symbol_constdef = [filename,508,18,26]; @symbol_type<0> = [String,508,30,36]; ]
+            const filename as String = "C:\\Users\\vitor\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\fr55\\system_icon_dark__cancel.svg";
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 509; @position = 18; @symbol_constdef = [compress,509,18,26]; @symbol_type<0> = [String,509,30,36]; ]
+            const compress as String = "true";
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 510; @position = 18; @symbol_constdef = [dithering,510,18,27]; @symbol_type<0> = [String,510,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 511; @position = 18; @symbol_constdef = [automaticPalette,511,18,34]; @symbol_type<0> = [String,511,38,44]; ]
+            const automaticPalette as String = "true";
+        }
+        [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 514; @symbol_moduledef = [prompt_size__body_with_title,514,15,43]; ]
+        module prompt_size__body_with_title {
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 514; ]
+            <init> {
+            }
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 515; @position = 18; @symbol_constdef = [width,515,18,23]; @symbol_type<0> = [Number,515,27,33]; ]
+            const width as Number = 166;
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 516; @position = 18; @symbol_constdef = [height,516,18,24]; @symbol_type<0> = [Number,516,28,34]; ]
+            const height as Number = 125;
+        }
+        [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 519; @symbol_moduledef = [system_loc__hint_button_right_top,519,15,48]; ]
+        module system_loc__hint_button_right_top {
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 519; ]
+            <init> {
+            }
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 520; @position = 18; @symbol_constdef = [x,520,18,19]; @symbol_type<0> = [Number,520,23,29]; ]
+            const x as Number = 175;
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 521; @position = 18; @symbol_constdef = [y,521,18,19]; @symbol_type<0> = [Number,521,23,29]; ]
+            const y as Number = 33;
+        }
+        [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 524; @symbol_moduledef = [system_color_light__text,524,15,39]; ]
+        module system_color_light__text {
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 524; ]
+            <init> {
+[ "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen" 526 18 ]
+                symbol [ Graphics %tmp.590 526 31 39 ];
+                %tmp.590 = getm $.Toybox.Graphics;
+                symbol [ COLOR_TRANSPARENT %tmp.591 526 40 57 ];
+                %tmp.591 = getv %tmp.590 :COLOR_TRANSPARENT;
+                putv self :background %tmp.591;
+            }
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 525; @position = 18; @symbol_constdef = [color,525,18,23]; @symbol_type<0> = [Number,525,27,33]; ]
+            const color as Number = 0x000000;
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 526; @position = 18; @symbol_constdef = [background,526,18,28]; ]
+            const background;
+        }
+        [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 529; @symbol_moduledef = [system_icon_light__check,529,15,39]; ]
+        module system_icon_light__check {
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 529; ]
+            <init> {
+            }
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 530; @position = 18; @symbol_constdef = [filename,530,18,26]; @symbol_type<0> = [String,530,30,36]; ]
+            const filename as String = "C:\\Users\\vitor\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\fr55\\system_icon_light__check.svg";
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 531; @position = 18; @symbol_constdef = [dithering,531,18,27]; @symbol_type<0> = [String,531,31,37]; ]
+            const dithering as String = "none";
+        }
+        [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 534; @symbol_moduledef = [confirmation_input__reject,534,15,41]; ]
+        module confirmation_input__reject {
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 534; ]
+            <init> {
+[ "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen" 535 18 ]
+                symbol [ WatchUi %tmp.592 535 27 34 ];
+                %tmp.592 = getm $.Toybox.WatchUi;
+                symbol [ KEY_DOWN %tmp.593 535 35 43 ];
+                %tmp.593 = getv %tmp.592 :KEY_DOWN;
+                putv self :button %tmp.593;
+            }
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 535; @position = 18; @symbol_constdef = [button,535,18,24]; ]
+            const button;
+        }
+        [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 538; @symbol_moduledef = [system_icon_light__revert,538,15,40]; ]
+        module system_icon_light__revert {
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 538; ]
+            <init> {
+            }
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 539; @position = 18; @symbol_constdef = [filename,539,18,26]; @symbol_type<0> = [String,539,30,36]; ]
+            const filename as String = "C:\\Users\\vitor\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\fr55\\system_icon_light__revert.svg";
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 540; @position = 18; @symbol_constdef = [dithering,540,18,27]; @symbol_type<0> = [String,540,31,37]; ]
+            const dithering as String = "none";
+        }
+        [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 543; @symbol_moduledef = [system_size__subwindow,543,15,37]; ]
+        module system_size__subwindow {
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 543; ]
+            <init> {
+            }
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 544; @position = 18; @symbol_constdef = [exclude,544,18,25]; @symbol_type<0> = [Boolean,544,29,36]; ]
+            const exclude as Boolean = true;
+        }
+        [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 547; @symbol_moduledef = [system_icon_positive__hint_button_left_bottom,547,15,60]; ]
+        module system_icon_positive__hint_button_left_bottom {
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 547; ]
+            <init> {
+            }
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 548; @position = 18; @symbol_constdef = [filename,548,18,26]; @symbol_type<0> = [String,548,30,36]; ]
+            const filename as String = "C:\\Users\\vitor\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\fr55\\system_icon_positive__hint_button_left_bottom.svg";
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 549; @position = 18; @symbol_constdef = [dithering,549,18,27]; @symbol_type<0> = [String,549,31,37]; ]
+            const dithering as String = "none";
+        }
+        [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 552; @symbol_moduledef = [system_icon_dark__check,552,15,38]; ]
+        module system_icon_dark__check {
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 552; ]
+            <init> {
+            }
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 553; @position = 18; @symbol_constdef = [filename,553,18,26]; @symbol_type<0> = [String,553,30,36]; ]
+            const filename as String = "C:\\Users\\vitor\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\fr55\\system_icon_dark__check.svg";
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 554; @position = 18; @symbol_constdef = [compress,554,18,26]; @symbol_type<0> = [String,554,30,36]; ]
+            const compress as String = "true";
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 555; @position = 18; @symbol_constdef = [dithering,555,18,27]; @symbol_type<0> = [String,555,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 556; @position = 18; @symbol_constdef = [automaticPalette,556,18,34]; @symbol_type<0> = [String,556,38,44]; ]
+            const automaticPalette as String = "true";
+        }
+        [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 559; @symbol_moduledef = [confirmation_loc__hint_keep,559,15,42]; ]
+        module confirmation_loc__hint_keep {
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 559; ]
+            <init> {
+            }
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 560; @position = 18; @symbol_constdef = [x,560,18,19]; @symbol_type<0> = [Number,560,23,29]; ]
+            const x as Number = 10;
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 561; @position = 18; @symbol_constdef = [y,561,18,19]; @symbol_type<0> = [Number,561,23,29]; ]
+            const y as Number = 139;
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 562; @position = 18; @symbol_constdef = [horizontalJustification,562,18,41]; @symbol_type<0> = [String,562,45,51]; ]
+            const horizontalJustification as String = "left";
+        }
+        [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 565; @symbol_moduledef = [confirmation_loc__hint_delete,565,15,44]; ]
+        module confirmation_loc__hint_delete {
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 565; ]
+            <init> {
+            }
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 566; @position = 18; @symbol_constdef = [x,566,18,19]; @symbol_type<0> = [Number,566,23,29]; ]
+            const x as Number = 169;
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 567; @position = 18; @symbol_constdef = [y,567,18,19]; @symbol_type<0> = [Number,567,23,29]; ]
+            const y as Number = 42;
+        }
+        [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 570; @symbol_moduledef = [system_icon_positive__hint_action_menu,570,15,53]; ]
+        module system_icon_positive__hint_action_menu {
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 570; ]
+            <init> {
+            }
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 571; @position = 18; @symbol_constdef = [filename,571,18,26]; @symbol_type<0> = [String,571,30,36]; ]
+            const filename as String = "C:\\Users\\vitor\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\fr55\\system_icon_positive__hint_button_right_top.svg";
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 572; @position = 18; @symbol_constdef = [dithering,572,18,27]; @symbol_type<0> = [String,572,31,37]; ]
+            const dithering as String = "none";
+        }
+        [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 575; @symbol_moduledef = [system_icon_positive__hint_button_right_middle,575,15,61]; ]
+        module system_icon_positive__hint_button_right_middle {
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 575; ]
+            <init> {
+            }
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 576; @position = 18; @symbol_constdef = [exclude,576,18,25]; @symbol_type<0> = [Boolean,576,29,36]; ]
+            const exclude as Boolean = true;
+        }
+        [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 579; @symbol_moduledef = [system_icon_light__hint_button_left_middle,579,15,57]; ]
+        module system_icon_light__hint_button_left_middle {
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 579; ]
+            <init> {
+            }
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 580; @position = 18; @symbol_constdef = [filename,580,18,26]; @symbol_type<0> = [String,580,30,36]; ]
+            const filename as String = "C:\\Users\\vitor\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\fr55\\system_icon_light__hint_button_left_middle.svg";
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 581; @position = 18; @symbol_constdef = [dithering,581,18,27]; @symbol_type<0> = [String,581,31,37]; ]
+            const dithering as String = "none";
+        }
+        [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 584; @symbol_moduledef = [system_icon_dark__hint_button_right_bottom,584,15,57]; ]
+        module system_icon_dark__hint_button_right_bottom {
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 584; ]
+            <init> {
+            }
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 585; @position = 18; @symbol_constdef = [filename,585,18,26]; @symbol_type<0> = [String,585,30,36]; ]
+            const filename as String = "C:\\Users\\vitor\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\fr55\\system_icon_dark__hint_button_right_bottom.svg";
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 586; @position = 18; @symbol_constdef = [dithering,586,18,27]; @symbol_type<0> = [String,586,31,37]; ]
+            const dithering as String = "none";
+        }
+        [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 589; @symbol_moduledef = [system_icon_positive__hint_button_right_bottom,589,15,61]; ]
+        module system_icon_positive__hint_button_right_bottom {
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 589; ]
+            <init> {
+            }
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 590; @position = 18; @symbol_constdef = [filename,590,18,26]; @symbol_type<0> = [String,590,30,36]; ]
+            const filename as String = "C:\\Users\\vitor\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\fr55\\system_icon_positive__hint_button_right_bottom.svg";
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 591; @position = 18; @symbol_constdef = [dithering,591,18,27]; @symbol_type<0> = [String,591,31,37]; ]
+            const dithering as String = "none";
+        }
+        [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 594; @symbol_moduledef = [system_icon_dark__revert,594,15,39]; ]
+        module system_icon_dark__revert {
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 594; ]
+            <init> {
+            }
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 595; @position = 18; @symbol_constdef = [filename,595,18,26]; @symbol_type<0> = [String,595,30,36]; ]
+            const filename as String = "C:\\Users\\vitor\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\fr55\\system_icon_dark__revert.svg";
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 596; @position = 18; @symbol_constdef = [compress,596,18,26]; @symbol_type<0> = [String,596,30,36]; ]
+            const compress as String = "true";
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 597; @position = 18; @symbol_constdef = [dithering,597,18,27]; @symbol_type<0> = [String,597,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 598; @position = 18; @symbol_constdef = [automaticPalette,598,18,34]; @symbol_type<0> = [String,598,38,44]; ]
+            const automaticPalette as String = "true";
+        }
+        [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 601; @symbol_moduledef = [confirmation_icon_light__hint_delete,601,15,51]; ]
+        module confirmation_icon_light__hint_delete {
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 601; ]
+            <init> {
+            }
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 602; @position = 18; @symbol_constdef = [filename,602,18,26]; @symbol_type<0> = [String,602,30,36]; ]
+            const filename as String = "C:\\Users\\vitor\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\fr55\\confirmation_icon__hint_delete.svg";
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 603; @position = 18; @symbol_constdef = [dithering,603,18,27]; @symbol_type<0> = [String,603,31,37]; ]
+            const dithering as String = "none";
+        }
+        [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 606; @symbol_moduledef = [system_icon_dark__question,606,15,41]; ]
+        module system_icon_dark__question {
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 606; ]
+            <init> {
+            }
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 607; @position = 18; @symbol_constdef = [filename,607,18,26]; @symbol_type<0> = [String,607,30,36]; ]
+            const filename as String = "C:\\Users\\vitor\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\fr55\\system_icon_dark__question.svg";
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 608; @position = 18; @symbol_constdef = [compress,608,18,26]; @symbol_type<0> = [String,608,30,36]; ]
+            const compress as String = "true";
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 609; @position = 18; @symbol_constdef = [dithering,609,18,27]; @symbol_type<0> = [String,609,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 610; @position = 18; @symbol_constdef = [automaticPalette,610,18,34]; @symbol_type<0> = [String,610,38,44]; ]
+            const automaticPalette as String = "true";
+        }
+        [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 613; @symbol_moduledef = [system_icon_light__discard,613,15,41]; ]
+        module system_icon_light__discard {
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 613; ]
+            <init> {
+            }
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 614; @position = 18; @symbol_constdef = [filename,614,18,26]; @symbol_type<0> = [String,614,30,36]; ]
+            const filename as String = "C:\\Users\\vitor\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\fr55\\system_icon_light__discard.svg";
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 615; @position = 18; @symbol_constdef = [dithering,615,18,27]; @symbol_type<0> = [String,615,31,37]; ]
+            const dithering as String = "none";
+        }
+        [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 618; @symbol_moduledef = [device_info,618,15,26]; ]
+        module device_info {
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 618; ]
+            <init> {
+[ "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen" 620 18 ]
+                symbol [ Toybox %tmp.595 620 32 38 ];
+                %tmp.595 = getv ? :Toybox;
+                symbol [ System %tmp.596 620 39 45 ];
+                %tmp.596 = getv %tmp.595 :System;
+                symbol [ SCREEN_SHAPE_ROUND %tmp.597 620 46 64 ];
+                %tmp.597 = getv %tmp.596 :SCREEN_SHAPE_ROUND;
+                putv self :screenShape %tmp.597;
+            }
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 619; @position = 18; @symbol_constdef = [screenWidth,619,18,29]; @symbol_type<0> = [Number,619,33,39]; ]
+            const screenWidth as Number = 208;
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 620; @position = 18; @symbol_constdef = [screenShape,620,18,29]; ]
+            const screenShape;
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 621; @position = 18; @symbol_constdef = [hasNightMode,621,18,30]; @symbol_type<0> = [Boolean,621,34,41]; ]
+            const hasNightMode as Boolean = false;
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 622; @position = 18; @symbol_constdef = [hasGpu,622,18,24]; @symbol_type<0> = [Boolean,622,28,35]; ]
+            const hasGpu as Boolean = false;
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 623; @position = 18; @symbol_constdef = [screenHeight,623,18,30]; @symbol_type<0> = [Number,623,34,40]; ]
+            const screenHeight as Number = 208;
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 624; @position = 18; @symbol_constdef = [hasTouchScreen,624,18,32]; @symbol_type<0> = [Boolean,624,36,43]; ]
+            const hasTouchScreen as Boolean = true;
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 625; @position = 18; @symbol_constdef = [hasEnhancedReadabilityMode,625,18,44]; @symbol_type<0> = [Boolean,625,48,55]; ]
+            const hasEnhancedReadabilityMode as Boolean = false;
+        }
+        [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 628; @symbol_moduledef = [confirmation_icon_dark__hint_confirm,628,15,51]; ]
+        module confirmation_icon_dark__hint_confirm {
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 628; ]
+            <init> {
+            }
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 629; @position = 18; @symbol_constdef = [filename,629,18,26]; @symbol_type<0> = [String,629,30,36]; ]
+            const filename as String = "C:\\Users\\vitor\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\fr55\\confirmation_icon__hint_completion.svg";
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 630; @position = 18; @symbol_constdef = [dithering,630,18,27]; @symbol_type<0> = [String,630,31,37]; ]
+            const dithering as String = "none";
+        }
+        [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 633; @symbol_moduledef = [prompt_font__body_no_title,633,15,41]; ]
+        module prompt_font__body_no_title {
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 633; ]
+            <init> {
+[ "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen" 634 18 ]
+                symbol [ Graphics %tmp.598 634 34 42 ];
+                %tmp.598 = getm $.Toybox.Graphics;
+                symbol [ TEXT_JUSTIFY_CENTER %tmp.599 634 43 62 ];
+                %tmp.599 = getv %tmp.598 :TEXT_JUSTIFY_CENTER;
+                symbol [ Graphics %tmp.600 634 63 71 ];
+                %tmp.600 = getm $.Toybox.Graphics;
+                symbol [ TEXT_JUSTIFY_VCENTER %tmp.601 634 72 92 ];
+                %tmp.601 = getv %tmp.600 :TEXT_JUSTIFY_VCENTER;
+                %tmp.602 = bitor %tmp.599 %tmp.601;
+                putv self :justification %tmp.602;
+[ "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen" 635 18 ]
+                symbol [ Graphics %tmp.603 635 25 33 ];
+                %tmp.603 = getm $.Toybox.Graphics;
+                symbol [ FONT_TINY %tmp.604 635 34 43 ];
+                %tmp.604 = getv %tmp.603 :FONT_TINY;
+                putv self :font %tmp.604;
+            }
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 634; @position = 18; @symbol_constdef = [justification,634,18,31]; ]
+            const justification;
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 635; @position = 18; @symbol_constdef = [font,635,18,22]; ]
+            const font;
+        }
+        [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 638; @symbol_moduledef = [prompt_size__title_icon,638,15,38]; ]
+        module prompt_size__title_icon {
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 638; ]
+            <init> {
+            }
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 639; @position = 18; @symbol_constdef = [scaleX,639,18,24]; @symbol_type<0> = [Float,639,28,33]; ]
+            const scaleX as Float = 0.1539;
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 640; @position = 18; @symbol_constdef = [scaleRelativeTo,640,18,33]; @symbol_type<0> = [String,640,37,43]; ]
+            const scaleRelativeTo as String = "screen";
+        }
+        [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 643; @symbol_moduledef = [system_icon_dark__warning,643,15,40]; ]
+        module system_icon_dark__warning {
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 643; ]
+            <init> {
+            }
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 644; @position = 18; @symbol_constdef = [filename,644,18,26]; @symbol_type<0> = [String,644,30,36]; ]
+            const filename as String = "C:\\Users\\vitor\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\fr55\\system_icon_dark__warning.svg";
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 645; @position = 18; @symbol_constdef = [compress,645,18,26]; @symbol_type<0> = [String,645,30,36]; ]
+            const compress as String = "true";
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 646; @position = 18; @symbol_constdef = [dithering,646,18,27]; @symbol_type<0> = [String,646,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 647; @position = 18; @symbol_constdef = [automaticPalette,647,18,34]; @symbol_type<0> = [String,647,38,44]; ]
+            const automaticPalette as String = "true";
+        }
+        [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 650; @symbol_moduledef = [prompt_loc__title_icon,650,15,37]; ]
+        module prompt_loc__title_icon {
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 650; ]
+            <init> {
+            }
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 651; @position = 18; @symbol_constdef = [x,651,18,19]; @symbol_type<0> = [Number,651,23,29]; ]
+            const x as Number = 104;
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 652; @position = 18; @symbol_constdef = [y,652,18,19]; @symbol_type<0> = [Number,652,23,29]; ]
+            const y as Number = 31;
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 653; @position = 18; @symbol_constdef = [horizontalJustification,653,18,41]; @symbol_type<0> = [String,653,45,51]; ]
+            const horizontalJustification as String = "center";
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 654; @position = 18; @symbol_constdef = [verticalJustification,654,18,39]; @symbol_type<0> = [String,654,43,49]; ]
+            const verticalJustification as String = "center";
+        }
+        [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 657; @symbol_moduledef = [prompt_font_enhanced_readability__title,657,15,54]; ]
+        module prompt_font_enhanced_readability__title {
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 657; ]
+            <init> {
+            }
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 658; @position = 18; @symbol_constdef = [exclude,658,18,25]; @symbol_type<0> = [Boolean,658,29,36]; ]
+            const exclude as Boolean = true;
+        }
+        [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 661; @symbol_moduledef = [prompt_color_dark__body,661,15,38]; ]
+        module prompt_color_dark__body {
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 661; ]
+            <init> {
+[ "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen" 663 18 ]
+                symbol [ Graphics %tmp.605 663 31 39 ];
+                %tmp.605 = getm $.Toybox.Graphics;
+                symbol [ COLOR_TRANSPARENT %tmp.606 663 40 57 ];
+                %tmp.606 = getv %tmp.605 :COLOR_TRANSPARENT;
+                putv self :background %tmp.606;
+            }
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 662; @position = 18; @symbol_constdef = [color,662,18,23]; @symbol_type<0> = [Number,662,27,33]; ]
+            const color as Number = 0xFFFFFF;
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 663; @position = 18; @symbol_constdef = [background,663,18,28]; ]
+            const background;
+        }
+        [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 666; @symbol_moduledef = [confirmation_icon__hint_delete,666,15,45]; ]
+        module confirmation_icon__hint_delete {
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 666; ]
+            <init> {
+            }
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 667; @position = 18; @symbol_constdef = [filename,667,18,26]; @symbol_type<0> = [String,667,30,36]; ]
+            const filename as String = "C:\\Users\\vitor\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\fr55\\confirmation_icon__hint_delete.svg";
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 668; @position = 18; @symbol_constdef = [dithering,668,18,27]; @symbol_type<0> = [String,668,31,37]; ]
+            const dithering as String = "none";
+        }
+        [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 671; @symbol_moduledef = [system_icon_light__hint_button_right_top,671,15,55]; ]
+        module system_icon_light__hint_button_right_top {
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 671; ]
+            <init> {
+            }
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 672; @position = 18; @symbol_constdef = [filename,672,18,26]; @symbol_type<0> = [String,672,30,36]; ]
+            const filename as String = "C:\\Users\\vitor\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\fr55\\system_icon_light__hint_button_right_top.svg";
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 673; @position = 18; @symbol_constdef = [dithering,673,18,27]; @symbol_type<0> = [String,673,31,37]; ]
+            const dithering as String = "none";
+        }
+        [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 676; @symbol_moduledef = [confirmation_size__body,676,15,38]; ]
+        module confirmation_size__body {
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 676; ]
+            <init> {
+            }
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 677; @position = 18; @symbol_constdef = [width,677,18,23]; @symbol_type<0> = [Number,677,27,33]; ]
+            const width as Number = 125;
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 678; @position = 18; @symbol_constdef = [height,678,18,24]; @symbol_type<0> = [Number,678,28,34]; ]
+            const height as Number = 125;
+        }
+        [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 681; @symbol_moduledef = [system_icon_positive__check,681,15,42]; ]
+        module system_icon_positive__check {
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 681; ]
+            <init> {
+            }
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 682; @position = 18; @symbol_constdef = [filename,682,18,26]; @symbol_type<0> = [String,682,30,36]; ]
+            const filename as String = "C:\\Users\\vitor\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\fr55\\system_icon_positive__check.svg";
+            [ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 683; @position = 18; @symbol_constdef = [dithering,683,18,27]; @symbol_type<0> = [String,683,31,37]; ]
+            const dithering as String = "none";
+        }
+    }
+}
+[ @file = "c:\Users\vitor\Desktop\wppGarmin\WppGarminTest\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 1; ]
+<init> {
+}

@@ -1,0 +1,9 @@
+<drawables xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://developer.garmin.com/downloads/connect-iq/resources.xsd">
+    <bitmap id="LauncherIcon" filename="launcher_icon.svg" dithering="none" />
+    <bitmap id="HeartIcon" filename="../images/heart_icon.png" /> 
+    <bitmap id="Vault0" filename="../images/v_00.png" /> 
+    <bitmap id="Vault1" filename="../images/v_01.png" /> 
+    <bitmap id="Vault2" filename="../images/v_02.png" /> 
+    <bitmap id="Vault3" filename="../images/v_03.png" /> 
+    
+</drawables>
