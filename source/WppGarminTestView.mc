@@ -36,59 +36,43 @@ class WppGarminTestView extends WatchUi.WatchFace {
         dc.setColor(Graphics.COLOR_BLACK, Graphics.COLOR_BLACK);
         dc.clear();
 
-        // --- DESENHO DO HUD ---
         dc.setColor(Graphics.COLOR_GREEN, Graphics.COLOR_TRANSPARENT);
         dc.setPenWidth(1);
 
         var w = dc.getWidth();
         
-        // Linhas verticais do cabeçalho
         dc.drawLine(78, 15, 78, 55);  
         dc.drawLine(130, 15, 130, 55); 
-        // Linha horizontal
         dc.drawLine(10, 55, w - 10, 55);
 
-        // Barra de HP
         dc.drawRectangle(40, 172, 128, 20);
         
-        // ================== NOVAS LÓGICAS ==================
 
-        // 1. ESQUERDA: BATERIA (PWR)
         var stats = System.getSystemStats();
         var battery = stats.battery;
         var battString = battery.format("%d") + "%";
 
-        // 2. CENTRO: PASSOS (STEPS)
         var activityInfo = ActivityMonitor.getInfo();
         var steps = (activityInfo != null) ? activityInfo.steps : 0;
         var stepsString = steps.toString();
 
-        // 3. DIREITA: CALORIAS (RADS)
         var calories = (activityInfo != null) ? activityInfo.calories : 0;
         var kcalString = calories.toString();
 
-        // 4. TEMPERATURA (Lateral)
         var tempString = "--";
         var weather = Weather.getCurrentConditions();
         if (weather != null && weather.temperature != null) {
             tempString = weather.temperature.format("%d") + "°";
         }
 
-// 5. DATA (Lateral) - EM PORTUGUÊS
         var now = Time.now();
-        // Mudamos para FORMAT_SHORT para pegar o número do dia (1=Domingo, 2=Segunda...)
         var date = Gregorian.info(now, Time.FORMAT_SHORT); 
 
-        // Lista manual de dias em PT-BR
         var diasSemana = ["DOM", "SEG", "TER", "QUA", "QUI", "SEX", "SAB"];
         
-        // O Garmin retorna 1 para Domingo, mas o array começa no índice 0.
-        // Então fazemos (dia - 1) para pegar o texto certo.
         var diaPtBr = diasSemana[date.day_of_week - 1];
 
-        // Formata: "QUA 23"
         var dateString = Lang.format("$1$ $2$", [diaPtBr, date.day]);
-        // 6. HORA
         var clockTime = System.getClockTime();
         var hours = clockTime.hour;
         if (!System.getDeviceSettings().is24Hour) {
@@ -98,7 +82,6 @@ class WppGarminTestView extends WatchUi.WatchFace {
         var hoursString = hours.format("%02d");
         var minutesString = clockTime.min.format("%02d");
 
-        // 7. HP (Heart Rate)
         var info = Activity.getActivityInfo();
         var hr = (info has :currentHeartRate && info.currentHeartRate != null) ? info.currentHeartRate : "--";
         var hpString = "HP " + hr + "/190"; 
@@ -110,23 +93,17 @@ class WppGarminTestView extends WatchUi.WatchFace {
             dc.fillRectangle(42, 174, 124 * pct, 16);
         }
 
-        // ================== ATUALIZAÇÃO ==================
+        updateLabel("ValLeft", battString);
+        updateLabel("ValCenter", stepsString);
+        updateLabel("ValRight", kcalString);
 
-        // Topo
-        updateLabel("ValLeft", battString);   // Bateria
-        updateLabel("ValCenter", stepsString); // Passos
-        updateLabel("ValRight", kcalString);  // Calorias
-
-        // Lateral
         updateLabel("ValTemp", tempString);
         updateLabel("ValDate", dateString);
 
-        // Centro
         updateLabel("HoursLabel", hoursString);
         updateLabel("MinutesLabel", minutesString);
         updateLabel("HeartRateLabel", hpString);
 
-        // Animação
         var vaultDrawable = View.findDrawableById("VaultBoyDrawable");
         if (vaultDrawable != null && isAwake && vaultDrawable has :nextFrame) {
              (vaultDrawable as BitmapIconDrawable).nextFrame();
